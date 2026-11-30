@@ -170,8 +170,8 @@
    "freshness": "15~90일",
    "weekday_kst": "수",
    "hour_kst": 8,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 1,
+   "rank_change": "="
   },
   {
    "videoId": "6ZvM3SmEjQg",
@@ -259,8 +259,8 @@
    "freshness": "15~90일",
    "weekday_kst": "화",
    "hour_kst": 20,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 3,
+   "rank_change": "⬆1"
   },
   {
    "videoId": "wMTdcaMrC9s",
@@ -346,8 +346,8 @@
    "freshness": "15~90일",
    "weekday_kst": "화",
    "hour_kst": 20,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 4,
+   "rank_change": "⬆1"
   },
   {
    "videoId": "WyKT6Qzl4L8",
@@ -419,8 +419,8 @@
    "freshness": "14일 이내",
    "weekday_kst": "일",
    "hour_kst": 20,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 5,
+   "rank_change": "⬆1"
   },
   {
    "videoId": "M2LZnGgMFno",
@@ -522,8 +522,8 @@
    "freshness": "15~90일",
    "weekday_kst": "일",
    "hour_kst": 21,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 6,
+   "rank_change": "⬆1"
   },
   {
    "videoId": "1pPyeLPIlco",
@@ -595,8 +595,8 @@
    "freshness": "15~90일",
    "weekday_kst": "목",
    "hour_kst": 20,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 7,
+   "rank_change": "⬆1"
   },
   {
    "videoId": "aIF0l4RD6F8",
@@ -668,8 +668,8 @@
    "freshness": "14일 이내",
    "weekday_kst": "토",
    "hour_kst": 19,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 8,
+   "rank_change": "⬆1"
   },
   {
    "videoId": "7OX8Q5fGt5Y",
@@ -768,8 +768,8 @@
    "freshness": "15~90일",
    "weekday_kst": "일",
    "hour_kst": 21,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 10,
+   "rank_change": "⬆2"
   },
   {
    "videoId": "YKDGkBAX_18",
@@ -848,8 +848,8 @@
    "freshness": "15~90일",
    "weekday_kst": "목",
    "hour_kst": 20,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 11,
+   "rank_change": "⬆2"
   },
   {
    "videoId": "_VUMngGcI6U",
@@ -913,8 +913,8 @@
    "freshness": "15~90일",
    "weekday_kst": "화",
    "hour_kst": 19,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 12,
+   "rank_change": "⬆2"
   },
   {
    "videoId": "T2NqoPHpXcA",
@@ -990,8 +990,8 @@
    "freshness": "15~90일",
    "weekday_kst": "월",
    "hour_kst": 19,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 13,
+   "rank_change": "⬆2"
   },
   {
    "videoId": "7kr9XfuiGcc",
@@ -1062,8 +1062,8 @@
    "freshness": "15~90일",
    "weekday_kst": "화",
    "hour_kst": 20,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 14,
+   "rank_change": "⬆2"
   },
   {
    "videoId": "IwI5qkUAIx8",
@@ -1144,8 +1144,8 @@
    "freshness": "15~90일",
    "weekday_kst": "화",
    "hour_kst": 20,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 15,
+   "rank_change": "⬆2"
   },
   {
    "videoId": "-S-qv4DsoDw",
@@ -1229,8 +1229,8 @@
    "freshness": "14일 이내",
    "weekday_kst": "목",
    "hour_kst": 20,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 18,
+   "rank_change": "⬆4"
   },
   {
    "videoId": "jFYvVCAzT9c",
@@ -1315,8 +1315,8 @@
    "freshness": "15~90일",
    "weekday_kst": "일",
    "hour_kst": 20,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 17,
+   "rank_change": "⬆2"
   },
   {
    "videoId": "KvycMYGwolk",
@@ -1378,8 +1378,8 @@
    "freshness": "15~90일",
    "weekday_kst": "일",
    "hour_kst": 19,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 19,
+   "rank_change": "⬆3"
   },
   {
    "videoId": "YXwqTpy2pBM",
@@ -1443,8 +1443,8 @@
    "freshness": "15~90일",
    "weekday_kst": "월",
    "hour_kst": 8,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 20,
+   "rank_change": "⬆3"
   },
   {
    "videoId": "iBRddnTy2VI",
@@ -1607,8 +1607,8 @@
    "freshness": "15~90일",
    "weekday_kst": "일",
    "hour_kst": 20,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 21,
+   "rank_change": "⬆2"
   },
   {
    "videoId": "g98UyViCA2M",
@@ -1746,8 +1746,8 @@
    "freshness": "15~90일",
    "weekday_kst": "화",
    "hour_kst": 19,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 23,
+   "rank_change": "⬆3"
   },
   {
    "videoId": "e_AV_TQs9-k",
@@ -1870,8 +1870,8 @@
    "freshness": "15~90일",
    "weekday_kst": "월",
    "hour_kst": 6,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 25,
+   "rank_change": "⬆4"
   },
   {
    "videoId": "FU1gxou3Ph0",
@@ -2006,8 +2006,8 @@
    "freshness": "15~90일",
    "weekday_kst": "월",
    "hour_kst": 8,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 26,
+   "rank_change": "⬆4"
   },
   {
    "videoId": "7a-qXDke6IU",
@@ -2084,8 +2084,8 @@
    "freshness": "15~90일",
    "weekday_kst": "목",
    "hour_kst": 6,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 27,
+   "rank_change": "⬆4"
   },
   {
    "videoId": "RLz7W0vi23w",
@@ -2204,8 +2204,8 @@
    "freshness": "15~90일",
    "weekday_kst": "월",
    "hour_kst": 6,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 28,
+   "rank_change": "⬆4"
   },
   {
    "videoId": "vNbfw5Okm6U",
@@ -2277,8 +2277,8 @@
    "freshness": "15~90일",
    "weekday_kst": "화",
    "hour_kst": 11,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 29,
+   "rank_change": "⬆4"
   },
   {
    "videoId": "aD3vNMtyBj0",
@@ -2398,8 +2398,8 @@
    "freshness": "15~90일",
    "weekday_kst": "월",
    "hour_kst": 6,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 30,
+   "rank_change": "⬆4"
   },
   {
    "videoId": "GPn9YQO2Ww8",
@@ -2526,8 +2526,8 @@
    "freshness": "15~90일",
    "weekday_kst": "월",
    "hour_kst": 8,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 31,
+   "rank_change": "⬆4"
   },
   {
    "videoId": "tsSHK7o5FbE",
@@ -2641,8 +2641,8 @@
    "freshness": "15~90일",
    "weekday_kst": "일",
    "hour_kst": 18,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 32,
+   "rank_change": "⬆4"
   },
   {
    "videoId": "m7NtVfSylXs",
@@ -2717,8 +2717,8 @@
    "freshness": "15~90일",
    "weekday_kst": "목",
    "hour_kst": 6,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 34,
+   "rank_change": "⬆5"
   },
   {
    "videoId": "UbyzmioT4b8",
@@ -2789,8 +2789,8 @@
    "freshness": "15~90일",
    "weekday_kst": "금",
    "hour_kst": 20,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 33,
+   "rank_change": "⬆3"
   },
   {
    "videoId": "wCoroTcXzxM",
@@ -2852,8 +2852,8 @@
    "freshness": "14일 이내",
    "weekday_kst": "목",
    "hour_kst": 8,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 36,
+   "rank_change": "⬆5"
   },
   {
    "videoId": "_tYR4cYvYzA",
@@ -2939,8 +2939,8 @@
    "freshness": "15~90일",
    "weekday_kst": "토",
    "hour_kst": 18,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 37,
+   "rank_change": "⬆5"
   },
   {
    "videoId": "-_rC-ZTx8KM",
@@ -3059,8 +3059,8 @@
    "freshness": "15~90일",
    "weekday_kst": "월",
    "hour_kst": 6,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 38,
+   "rank_change": "⬆5"
   },
   {
    "videoId": "yiQ5KQMDvuY",
@@ -3143,8 +3143,8 @@
    "freshness": "15~90일",
    "weekday_kst": "화",
    "hour_kst": 20,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 39,
+   "rank_change": "⬆5"
   },
   {
    "videoId": "GtEZbwXr9wg",
@@ -3262,8 +3262,8 @@
    "freshness": "14일 이내",
    "weekday_kst": "월",
    "hour_kst": 6,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 40,
+   "rank_change": "⬆5"
   },
   {
    "videoId": "ehXKVDWm77s",
@@ -3358,8 +3358,8 @@
    "freshness": "15~90일",
    "weekday_kst": "목",
    "hour_kst": 7,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 41,
+   "rank_change": "⬆5"
   },
   {
    "videoId": "fQyr-qAuH08",
@@ -3463,8 +3463,8 @@
    "freshness": "15~90일",
    "weekday_kst": "금",
    "hour_kst": 22,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 42,
+   "rank_change": "⬆5"
   },
   {
    "videoId": "TdXy3DU2gU4",
@@ -3594,8 +3594,8 @@
    "freshness": "15~90일",
    "weekday_kst": "월",
    "hour_kst": 6,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 44,
+   "rank_change": "⬆6"
   },
   {
    "videoId": "y0InSpcRVOg",
@@ -3688,8 +3688,8 @@
    "freshness": "15~90일",
    "weekday_kst": "월",
    "hour_kst": 7,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 43,
+   "rank_change": "⬆4"
   },
   {
    "videoId": "hey-GVKRwYM",
@@ -3750,8 +3750,8 @@
    "freshness": "15~90일",
    "weekday_kst": "목",
    "hour_kst": 18,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 45,
+   "rank_change": "⬆5"
   },
   {
    "videoId": "Peo_PTjpL30",
@@ -3812,8 +3812,8 @@
    "freshness": "14일 이내",
    "weekday_kst": "수",
    "hour_kst": 7,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 46,
+   "rank_change": "⬆5"
   },
   {
    "videoId": "VsrFhPDuym8",
@@ -3907,8 +3907,8 @@
    "freshness": "14일 이내",
    "weekday_kst": "목",
    "hour_kst": 7,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 49,
+   "rank_change": "⬆7"
   },
   {
    "videoId": "sHj4FcKPcPs",
@@ -3995,8 +3995,8 @@
    "freshness": "15~90일",
    "weekday_kst": "토",
    "hour_kst": 19,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 47,
+   "rank_change": "⬆4"
   },
   {
    "videoId": "dH2UTJzYFT8",
@@ -4057,8 +4057,8 @@
    "freshness": "15~90일",
    "weekday_kst": "화",
    "hour_kst": 6,
-   "prev_rank": null,
-   "rank_change": "🆕"
+   "prev_rank": 48,
+   "rank_change": "⬆4"
   },
   {
    "videoId": "HRdk_fyD4Ns",
@@ -6032,11 +6032,11 @@
    13
   ],
   [
-   "영어쉐도잉",
+   "영어기초",
    12
   ],
   [
-   "영어기초",
+   "영어쉐도잉",
    12
   ],
   [
@@ -6505,259 +6505,44 @@
    "in_top50": 4
   }
  },
- "new": 50,
- "up": 0,
+ "new": 7,
+ "up": 42,
  "down": 0,
  "dropped": [
   [
-   1,
-   "영어 왕초보라면 이 영상으로 시작하세요 | 쉬운 영어 80문장",
-   835054
-  ],
-  [
    2,
-   "외우지말고 그냥 계속 틀어두십쇼. | 미드/영화 최다 출현 문장 500장면",
-   608953
-  ],
-  [
-   3,
-   "[무진기행] 김승옥 작가를 만나고 알게 된 마지막 문장의 충격적인 비밀..",
-   395520
-  ],
-  [
-   4,
-   "이것만 죽어라 외우세요 l 세상 모든 해외여행 영어 문장 80%가 해결되는 앞대가리 공식 10개 5탄",
-   372986
-  ],
-  [
-   5,
-   "딱 45문장이면 '영어 뇌'로 바뀝니다 (2시간 몰아보기, 영어식 사고 미드편)",
-   363006
-  ],
-  [
-   6,
-   "이것만 미친듯이 외우세요 l 원어민이 매일 사용하는 구동사 100문장",
-   358164
-  ],
-  [
-   7,
-   "영어 왕초보라면 이 영상부터 보세요.ㅣPDF 무료 다운ㅣ미드보다 재밌는 맥스 앤 루비 100문장",
-   312563
-  ],
-  [
-   8,
-   "나는 영어를 잘하는 편일까? | 영어 레벨 테스트",
-   264723
+   "외국인이 지하철에서 말 걸 때, 이 영어 10문장이면 끝",
+   290484
   ],
   [
    9,
-   "왕초보 귀 뚫기 리스닝! 해외 나가면 무조건 듣게 되는 필수 영어 문장",
-   186931
-  ],
-  [
-   10,
-   "통째로 외우세요 l 세상 영어 문장 80%가 해결되는 앞대가리 공식 11개 3탄",
-   183260
-  ],
-  [
-   11,
-   "[페파피그 리스닝] 소리카피(발음 집중)➕문장카피(의미 집중)🟰무자막 영어 듣기 가능 훈련",
-   137843
-  ],
-  [
-   12,
-   "[3시간 반복듣기] 영어에 돈 쓰지 마세요. 핵심 464문장이면 충분합니다. (흘려듣기, 자동암기)",
-   133240
-  ],
-  [
-   13,
-   "세상의 영어 문장 80%가 해결되는 앞대가리 공식 10개",
-   129334
-  ],
-  [
-   14,
-   "[한영자막] 타블로도 인정한 투컷의 완벽한 영어 문장의 비결은?",
-   126017
-  ],
-  [
-   15,
-   "왕초보 영어회화는 이 500문장이면 끝납니다 | 외울 필요 없이 듣기만 하는 3시간 생활영어 흘려듣기 통합본 (한글 발음 포함)",
-   120320
+   "영어가 처음이라면 이 영상부터 보세요.ㅣPDF 무료 다운ㅣ미드보다 재밌는 토이 스토리 100문장",
+   166986
   ],
   [
    16,
-   "제발 이것만 외우세요 l 세상에 존재하는 영어 문장 80%는 해결되는 앞대가리 공식 15개 4탄",
-   115329
-  ],
-  [
-   17,
-   "✅영어로 한마디도 못할땐! 이 100문장만 죽어라 하세요 | 왕초보영어 | 영어회화 | 기초영어 | 시니어영어 | 생활영어 | 영어배움터",
-   111597
-  ],
-  [
-   18,
-   "세상 영어 문장의 80%는 이걸로 해결됩니다 l 앞대가리 공식 10개 2탄",
-   102832
-  ],
-  [
-   19,
-   "세상 모든 영어 문장 80%는 이걸로 해결됩니다 l 앞대가리 공식 46개 모음",
-   96375
-  ],
-  [
-   20,
-   "제발 이것만 외우세요 l 원어민이 매일 사용하는 구동사 100문장 2탄",
-   90586
-  ],
-  [
-   21,
-   "제발 이것만 외우세요 l 원어민이 매일 쓰는 구동사 필수 400문장 모음",
-   79884
+   "이것만 죽어라 외우세요 l 세상 모든 영어 문장에 붙게 되는 필수 꼬리 공식 10개  2탄",
+   110025
   ],
   [
    22,
-   "필수 여행영어 100문장 | 해외여행 가기 전 꼭 알아야 할 영어회화 | 공항, 비행기, 입국심사, 호텔, 식당, 쇼핑",
-   69721
-  ],
-  [
-   23,
-   "미국 4살 수준 짧고 쉬운 생활영어 100문장 | 왕초보도 쉽게 따라하는 영어(한글발음 포함)",
-   64291
+   "영어 어순 이게 전부입니다 l 원어민이 알려주는 5형식 원리",
+   88871
   ],
   [
    24,
-   "왕초보 기초 영어회화 100문장 틀어두기｜시니어도 일상에서 바로 쓰는 묻고 답하기 (한글 발음 포함)",
-   55284
-  ],
-  [
-   25,
-   "[몰아보기] 55만명이 시청한 여행영어 만능패턴 영상 한 번에 보기",
-   55032
-  ],
-  [
-   26,
-   "이것만 통째로 외우세요 l 원어민이 매일 사용하는 구동사 100문장 3탄",
-   54281
-  ],
-  [
-   27,
-   "사용 빈도 압도적 1위 영어 문장 _ 패키지 여행이라도 나이무관 이 30문장 x4 문장들 모르고 출국하지 마세요.",
-   53045
-  ],
-  [
-   28,
-   "문법 몰라도 영어로 진짜 쉽게 말하는 방법 (패턴 영어)",
-   53041
-  ],
-  [
-   29,
-   "외우지말고 그냥 계속 틀어두십쇼. | 디카프리오 영화 일상 문장 100장면",
-   51269
-  ],
-  [
-   30,
-   "미국 3살 수준 짧고 쉬운 리얼영어 200문장",
-   50437
-  ],
-  [
-   31,
-   "저는 이 30개 문장을 죽어라 팠더니, 어학연수 한 번없이통역사가 됐어요 [무료자료제공], 평범한 30대가 영어뇌 만들 수 있는 현실적인 방법 | 국내파통역사의 영어회화공부법",
-   48386
-  ],
-  [
-   32,
-   "단기간에 노력없이 영어로 기본 의사소통 할 수 있는 생활 영어 문장들 모아서 한번에 듣기",
-   45731
-  ],
-  [
-   33,
-   "미드 100편 보는 것보다 이거 하나 보는 게 낫습니다 | 원어민 속사포 영어가 덩어리째 들리는 쉐도잉 훈련",
-   45632
-  ],
-  [
-   34,
-   "Day 2: 100 Daily English Sentences | English Listening & Speaking Shadowing Practice",
-   44317
+   "생활영어 패턴 #69 | As long as ~ 50문장 | 통으로 외우세요 | 그냥 틀어만 놓으세요 | 자면서 듣는 기초 영어회화",
+   83883
   ],
   [
    35,
-   "영어회화 왕초보 기초 100문장｜여행도 일상도 다 통하는 묻고 답하기, 이것만 들으면 입이 트여요 (한글 발음 포함)",
-   43742
-  ],
-  [
-   36,
-   "🎵 진짜 많이 쓰는 영어회화 200문장🔥｜영어로 말하려면 먼저 익혀두세요",
-   42056
-  ],
-  [
-   37,
-   "전 국민이 다 알아야하는 너무 유명한 영어 회화 문장 30개 정리 _ 사용 횟수 압도적 1위 문장 8강",
-   41698
-  ],
-  [
-   38,
-   "왕초보 여행영어 200문장 통합본✈️｜이것만 들으면 해외여행 말 걱정 끝, 공항부터 호텔까지 흘려듣기 (한글 발음 포함)",
-   41423
-  ],
-  [
-   39,
-   "해외여행 필수 패턴! \"8개 100문장\" 여행영어 이걸로 끝내세요! \"무적의  마법 패턴\"  영어반복듣기 | 영어흘려듣기 | 패턴영어 | 왕초보영어회화",
-   41171
-  ],
-  [
-   40,
-   "30분이면 왕초보도 당황할 정도로 영어가 술술 나옵니다. | 스피킹 벌크업 06",
-   41131
-  ],
-  [
-   41,
-   "252.[🇺🇸영어회화 100문장] 영어책 덮고 이것부터 들으세요  📌 PDF파일 무료제공 #영어회화100일의기적",
-   40950
-  ],
-  [
-   42,
-   "이거 하나면 자막 없이 미드가 들립니다.ㅣPDF 무료 다운ㅣ원어민이 밥 먹듯 쓰는 프렌즈 100문장",
-   39868
-  ],
-  [
-   43,
-   "251.[🇺🇸영어회화 100문장]  TV보다가도 영어가 튀어나와요.생활영어100문장 📌 PDF파일 무료제공 #영어회화100일의기적",
-   39720
-  ],
-  [
-   44,
-   "미국 초등학생들이 매일 쓰는 필수영어 100문장 | 기초영어회화 (한글발음제공)",
-   39343
-  ],
-  [
-   45,
-   "왕초보 영어회화 기초 90문장 자동 익히기 1 _ 영어 다시 시작해보기",
-   37806
-  ],
-  [
-   46,
-   "[영어 패턴 #255] Can I get you~? 필수 영어패턴 50문장 | 기초 생활영어 회화 | 왕초보 영어회화",
-   37029
-  ],
-  [
-   47,
-   "왕초보 영어회화 기초 100문장 3 _ 한번 알아두면 평생 씁니다.",
-   36507
-  ],
-  [
-   48,
-   "왕초보도 이거 하나면 미드를 자막 없이 보게 됩니다.ㅣPDF 무료 다운ㅣ축약 발음 훈련 02",
-   36131
-  ],
-  [
-   49,
-   "Day 10: Speak English in 30 Days! 99 Sentences Shadowing Practice | English Podcast",
-   35772
+   "영어 기초 없어도 됩니다. 패턴을 알면 말은 금방 트입니다.",
+   58301
   ],
   [
    50,
-   "매일 쓰는 생활영어 기초 100문장｜이것만 들으면 일상 대화가 트이는 왕초보 영어 듣기 (한글 발음 포함)",
-   33982
+   "영어 초보들 눈 딱 감고 이것부터 해 보세요. 긴 문장이 안 나온다면 필수 시청!",
+   38757
   ]
  ],
  "pair_combos": [
