@@ -1,0 +1,6442 @@
+{
+ "date": "2026-12-02",
+ "calls": 40,
+ "quota": false,
+ "api_errors": [],
+ "excluded": {
+  "shorts": 95,
+  "exclude_word": 7,
+  "low_views": 11,
+  "no_required": 43
+ },
+ "pool_n": 144,
+ "top_n": 50,
+ "searched": [
+  "영어 문장:A",
+  "미드 문장:A",
+  "영화 문장:A",
+  "원어민 문장:A",
+  "영어회화 문장:A",
+  "영어 문장:B",
+  "미드 문장:B",
+  "영화 문장:B",
+  "원어민 문장:B",
+  "영어회화 문장:B",
+  "필수 문장:A",
+  "영어 문장 100:A",
+  "영어 문장 반복:A",
+  "영어 문장 듣기:A",
+  "문장 흘려듣기:A",
+  "문장 쉐도잉:A",
+  "영어 문장 패턴:A",
+  "최다 출현 문장:A",
+  "영어 문장 몰아보기:A"
+ ],
+ "kwstats": [
+  {
+   "keyword": "영어 문장",
+   "search_hits": 49,
+   "n": 31,
+   "total_views": 2537756,
+   "median_views": 34478,
+   "top3_channel_share": 70.9,
+   "in_top50": 15
+  },
+  {
+   "keyword": "미드 문장",
+   "search_hits": 44,
+   "n": 11,
+   "total_views": 655893,
+   "median_views": 24260,
+   "top3_channel_share": 91.2,
+   "in_top50": 4
+  },
+  {
+   "keyword": "영화 문장",
+   "search_hits": 48,
+   "n": 17,
+   "total_views": 458789,
+   "median_views": 10497,
+   "top3_channel_share": 81.8,
+   "in_top50": 2
+  },
+  {
+   "keyword": "원어민 문장",
+   "search_hits": 48,
+   "n": 15,
+   "total_views": 2416562,
+   "median_views": 157215,
+   "top3_channel_share": 66.9,
+   "in_top50": 12
+  },
+  {
+   "keyword": "영어회화 문장",
+   "search_hits": 50,
+   "n": 27,
+   "total_views": 2707759,
+   "median_views": 51553,
+   "top3_channel_share": 59.2,
+   "in_top50": 16
+  },
+  {
+   "keyword": "필수 문장",
+   "search_hits": 25,
+   "n": 11,
+   "total_views": 1132756,
+   "median_views": 93460,
+   "top3_channel_share": 82.9,
+   "in_top50": 8
+  },
+  {
+   "keyword": "영어 문장 100",
+   "search_hits": 25,
+   "n": 22,
+   "total_views": 2777053,
+   "median_views": 79888,
+   "top3_channel_share": 67.9,
+   "in_top50": 22
+  },
+  {
+   "keyword": "영어 문장 반복",
+   "search_hits": 25,
+   "n": 23,
+   "total_views": 1773487,
+   "median_views": 34029,
+   "top3_channel_share": 76.0,
+   "in_top50": 9
+  },
+  {
+   "keyword": "영어 문장 듣기",
+   "search_hits": 25,
+   "n": 16,
+   "total_views": 2534580,
+   "median_views": 119892,
+   "top3_channel_share": 72.0,
+   "in_top50": 16
+  },
+  {
+   "keyword": "문장 흘려듣기",
+   "search_hits": 25,
+   "n": 23,
+   "total_views": 1374527,
+   "median_views": 8077,
+   "top3_channel_share": 74.5,
+   "in_top50": 7
+  },
+  {
+   "keyword": "문장 쉐도잉",
+   "search_hits": 25,
+   "n": 18,
+   "total_views": 837569,
+   "median_views": 12786,
+   "top3_channel_share": 91.3,
+   "in_top50": 6
+  },
+  {
+   "keyword": "영어 문장 패턴",
+   "search_hits": 25,
+   "n": 14,
+   "total_views": 1777377,
+   "median_views": 69784,
+   "top3_channel_share": 79.4,
+   "in_top50": 14
+  },
+  {
+   "keyword": "최다 출현 문장",
+   "search_hits": 3,
+   "n": 3,
+   "total_views": 282808,
+   "median_views": 24260,
+   "top3_channel_share": 100.0,
+   "in_top50": 1
+  },
+  {
+   "keyword": "영어 문장 몰아보기",
+   "search_hits": 25,
+   "n": 13,
+   "total_views": 271320,
+   "median_views": 12309,
+   "top3_channel_share": 74.8,
+   "in_top50": 1
+  }
+ ],
+ "moves": {
+  "new": 50,
+  "up": 0,
+  "down_in": 0,
+  "dropped": [
+   {
+    "title": "영어 왕초보라면 이 영상으로 시작하세요 | 쉬운 영어 80문장",
+    "prev_rank": 1
+   },
+   {
+    "title": "외우지말고 그냥 계속 틀어두십쇼. | 미드/영화 최다 출현 문장 500장면",
+    "prev_rank": 2
+   },
+   {
+    "title": "[무진기행] 김승옥 작가를 만나고 알게 된 마지막 문장의 충격적인 비밀..",
+    "prev_rank": 3
+   },
+   {
+    "title": "이것만 죽어라 외우세요 l 세상 모든 해외여행 영어 문장 80%가 해결되는 앞대가리 공식 10개 5탄",
+    "prev_rank": 4
+   },
+   {
+    "title": "딱 45문장이면 '영어 뇌'로 바뀝니다 (2시간 몰아보기, 영어식 사고 미드편)",
+    "prev_rank": 5
+   },
+   {
+    "title": "이것만 미친듯이 외우세요 l 원어민이 매일 사용하는 구동사 100문장",
+    "prev_rank": 6
+   },
+   {
+    "title": "영어 왕초보라면 이 영상부터 보세요.ㅣPDF 무료 다운ㅣ미드보다 재밌는 맥스 앤 루비 100문장",
+    "prev_rank": 7
+   },
+   {
+    "title": "나는 영어를 잘하는 편일까? | 영어 레벨 테스트",
+    "prev_rank": 8
+   },
+   {
+    "title": "왕초보 귀 뚫기 리스닝! 해외 나가면 무조건 듣게 되는 필수 영어 문장",
+    "prev_rank": 9
+   },
+   {
+    "title": "통째로 외우세요 l 세상 영어 문장 80%가 해결되는 앞대가리 공식 11개 3탄",
+    "prev_rank": 10
+   },
+   {
+    "title": "[페파피그 리스닝] 소리카피(발음 집중)➕문장카피(의미 집중)🟰무자막 영어 듣기 가능 훈련",
+    "prev_rank": 11
+   },
+   {
+    "title": "[3시간 반복듣기] 영어에 돈 쓰지 마세요. 핵심 464문장이면 충분합니다. (흘려듣기, 자동암기)",
+    "prev_rank": 12
+   },
+   {
+    "title": "세상의 영어 문장 80%가 해결되는 앞대가리 공식 10개",
+    "prev_rank": 13
+   },
+   {
+    "title": "[한영자막] 타블로도 인정한 투컷의 완벽한 영어 문장의 비결은?",
+    "prev_rank": 14
+   },
+   {
+    "title": "왕초보 영어회화는 이 500문장이면 끝납니다 | 외울 필요 없이 듣기만 하는 3시간 생활영어 흘려듣기 통합본 (한글 발음 포함)",
+    "prev_rank": 15
+   },
+   {
+    "title": "제발 이것만 외우세요 l 세상에 존재하는 영어 문장 80%는 해결되는 앞대가리 공식 15개 4탄",
+    "prev_rank": 16
+   },
+   {
+    "title": "✅영어로 한마디도 못할땐! 이 100문장만 죽어라 하세요 | 왕초보영어 | 영어회화 | 기초영어 | 시니어영어 | 생활영어 | 영어배움터",
+    "prev_rank": 17
+   },
+   {
+    "title": "세상 영어 문장의 80%는 이걸로 해결됩니다 l 앞대가리 공식 10개 2탄",
+    "prev_rank": 18
+   },
+   {
+    "title": "세상 모든 영어 문장 80%는 이걸로 해결됩니다 l 앞대가리 공식 46개 모음",
+    "prev_rank": 19
+   },
+   {
+    "title": "제발 이것만 외우세요 l 원어민이 매일 사용하는 구동사 100문장 2탄",
+    "prev_rank": 20
+   },
+   {
+    "title": "제발 이것만 외우세요 l 원어민이 매일 쓰는 구동사 필수 400문장 모음",
+    "prev_rank": 21
+   },
+   {
+    "title": "필수 여행영어 100문장 | 해외여행 가기 전 꼭 알아야 할 영어회화 | 공항, 비행기, 입국심사, 호텔, 식당, 쇼핑",
+    "prev_rank": 22
+   },
+   {
+    "title": "미국 4살 수준 짧고 쉬운 생활영어 100문장 | 왕초보도 쉽게 따라하는 영어(한글발음 포함)",
+    "prev_rank": 23
+   },
+   {
+    "title": "왕초보 기초 영어회화 100문장 틀어두기｜시니어도 일상에서 바로 쓰는 묻고 답하기 (한글 발음 포함)",
+    "prev_rank": 24
+   },
+   {
+    "title": "[몰아보기] 55만명이 시청한 여행영어 만능패턴 영상 한 번에 보기",
+    "prev_rank": 25
+   },
+   {
+    "title": "이것만 통째로 외우세요 l 원어민이 매일 사용하는 구동사 100문장 3탄",
+    "prev_rank": 26
+   },
+   {
+    "title": "사용 빈도 압도적 1위 영어 문장 _ 패키지 여행이라도 나이무관 이 30문장 x4 문장들 모르고 출국하지 마세요.",
+    "prev_rank": 27
+   },
+   {
+    "title": "문법 몰라도 영어로 진짜 쉽게 말하는 방법 (패턴 영어)",
+    "prev_rank": 28
+   },
+   {
+    "title": "외우지말고 그냥 계속 틀어두십쇼. | 디카프리오 영화 일상 문장 100장면",
+    "prev_rank": 29
+   },
+   {
+    "title": "미국 3살 수준 짧고 쉬운 리얼영어 200문장",
+    "prev_rank": 30
+   },
+   {
+    "title": "저는 이 30개 문장을 죽어라 팠더니, 어학연수 한 번없이통역사가 됐어요 [무료자료제공], 평범한 30대가 영어뇌 만들 수 있는 현실적인 방법 | 국내파통역사의 영어회화공부법",
+    "prev_rank": 31
+   },
+   {
+    "title": "단기간에 노력없이 영어로 기본 의사소통 할 수 있는 생활 영어 문장들 모아서 한번에 듣기",
+    "prev_rank": 32
+   },
+   {
+    "title": "미드 100편 보는 것보다 이거 하나 보는 게 낫습니다 | 원어민 속사포 영어가 덩어리째 들리는 쉐도잉 훈련",
+    "prev_rank": 33
+   },
+   {
+    "title": "Day 2: 100 Daily English Sentences | English Listening & Speaking Shadowing Practice",
+    "prev_rank": 34
+   },
+   {
+    "title": "영어회화 왕초보 기초 100문장｜여행도 일상도 다 통하는 묻고 답하기, 이것만 들으면 입이 트여요 (한글 발음 포함)",
+    "prev_rank": 35
+   },
+   {
+    "title": "🎵 진짜 많이 쓰는 영어회화 200문장🔥｜영어로 말하려면 먼저 익혀두세요",
+    "prev_rank": 36
+   },
+   {
+    "title": "전 국민이 다 알아야하는 너무 유명한 영어 회화 문장 30개 정리 _ 사용 횟수 압도적 1위 문장 8강",
+    "prev_rank": 37
+   },
+   {
+    "title": "왕초보 여행영어 200문장 통합본✈️｜이것만 들으면 해외여행 말 걱정 끝, 공항부터 호텔까지 흘려듣기 (한글 발음 포함)",
+    "prev_rank": 38
+   },
+   {
+    "title": "해외여행 필수 패턴! \"8개 100문장\" 여행영어 이걸로 끝내세요! \"무적의  마법 패턴\"  영어반복듣기 | 영어흘려듣기 | 패턴영어 | 왕초보영어회화",
+    "prev_rank": 39
+   },
+   {
+    "title": "30분이면 왕초보도 당황할 정도로 영어가 술술 나옵니다. | 스피킹 벌크업 06",
+    "prev_rank": 40
+   },
+   {
+    "title": "252.[🇺🇸영어회화 100문장] 영어책 덮고 이것부터 들으세요  📌 PDF파일 무료제공 #영어회화100일의기적",
+    "prev_rank": 41
+   },
+   {
+    "title": "이거 하나면 자막 없이 미드가 들립니다.ㅣPDF 무료 다운ㅣ원어민이 밥 먹듯 쓰는 프렌즈 100문장",
+    "prev_rank": 42
+   },
+   {
+    "title": "251.[🇺🇸영어회화 100문장]  TV보다가도 영어가 튀어나와요.생활영어100문장 📌 PDF파일 무료제공 #영어회화100일의기적",
+    "prev_rank": 43
+   },
+   {
+    "title": "미국 초등학생들이 매일 쓰는 필수영어 100문장 | 기초영어회화 (한글발음제공)",
+    "prev_rank": 44
+   },
+   {
+    "title": "왕초보 영어회화 기초 90문장 자동 익히기 1 _ 영어 다시 시작해보기",
+    "prev_rank": 45
+   },
+   {
+    "title": "[영어 패턴 #255] Can I get you~? 필수 영어패턴 50문장 | 기초 생활영어 회화 | 왕초보 영어회화",
+    "prev_rank": 46
+   },
+   {
+    "title": "왕초보 영어회화 기초 100문장 3 _ 한번 알아두면 평생 씁니다.",
+    "prev_rank": 47
+   },
+   {
+    "title": "왕초보도 이거 하나면 미드를 자막 없이 보게 됩니다.ㅣPDF 무료 다운ㅣ축약 발음 훈련 02",
+    "prev_rank": 48
+   },
+   {
+    "title": "Day 10: Speak English in 30 Days! 99 Sentences Shadowing Practice | English Podcast",
+    "prev_rank": 49
+   },
+   {
+    "title": "매일 쓰는 생활영어 기초 100문장｜이것만 들으면 일상 대화가 트이는 왕초보 영어 듣기 (한글 발음 포함)",
+    "prev_rank": 50
+   }
+  ],
+  "dropped_n": 50
+ },
+ "top50": [
+  {
+   "rank": 1,
+   "videoId": "U2Rq1TU578g",
+   "title": "왕초보라면 이 영상부터 | 기초영어 180문장 틀어만 두면 저절로 외워집니다 | 시니어 1시간 흘려듣기 | 딱20영어",
+   "channelTitle": "딱20 영어",
+   "channelId": "UCL-iLmw8vFLsUc1ha14bbVg",
+   "publishedAt": "2026-10-06T23:00:04Z",
+   "duration_sec": 3454,
+   "duration_bucket": "30~60분",
+   "viewCount": 588431,
+   "likeCount": 4988,
+   "commentCount": 116,
+   "daily_avg_views": 10322,
+   "engagement_rate": 0.867,
+   "days_elapsed": 57.01,
+   "freshness": "15~90일",
+   "channel_subs": 9330,
+   "perf_vs_channel": 63.07,
+   "tags": [
+    "기초영어회화",
+    "영어회화",
+    "영어흘려듣기",
+    "영어 반복듣기",
+    "왕초보 영어",
+    "시니어 영어",
+    "생활영어",
+    "기초영어 180문장",
+    "영어 틀어놓기",
+    "영어 1시간",
+    "영어 듣기",
+    "수면영어",
+    "영어회화 연속재생",
+    "50대 영어",
+    "60대 영어",
+    "여행영어",
+    "딱20영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "수",
+   "hour_kst": 8,
+   "slots": {
+    "num": 180,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "틀어두기",
+     "흘려듣기",
+     "통째로 외우기"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "확신형"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "왕초보",
+     "성인·시니어"
+    ],
+    "runtime_in_title": "1시간",
+    "structure": {
+     "separator": "|",
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②없음 + ③틀어두기+흘려듣기+통째로 외우기 + ⑤확신형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 2,
+   "videoId": "xaTAV--wNxg",
+   "title": "외국인이 지하철에서 말 걸 때, 이 영어 10문장이면 끝",
+   "channelTitle": "밀가루쌤영어",
+   "channelId": "UC53Xn-yXH33HsrjRmJOOP6Q",
+   "publishedAt": "2026-10-02T09:00:04Z",
+   "duration_sec": 745,
+   "duration_bucket": "10~30분",
+   "viewCount": 292126,
+   "likeCount": 1890,
+   "commentCount": 27,
+   "daily_avg_views": 4743,
+   "engagement_rate": 0.656,
+   "days_elapsed": 61.59,
+   "freshness": "15~90일",
+   "channel_subs": 65000,
+   "perf_vs_channel": 4.49,
+   "tags": [
+    "지하철 영어",
+    "지하철 영어표현",
+    "외국인 길안내 영어",
+    "영어로 길 알려주기",
+    "외국인이 영어로 말 걸 때",
+    "지하철 길안내",
+    "몇 호선 영어로",
+    "세 정거장 영어로",
+    "It's three stops from here",
+    "기초 영어회화",
+    "왕초보 영어",
+    "생활영어",
+    "영어회화 표현",
+    "영어공부 혼자하기",
+    "성인 영어공부",
+    "밀가루쌤",
+    "밀가루쌤영어",
+    "777영어학습지",
+    "지하철 영어회화",
+    "여행영어",
+    "영어회화",
+    "기초영어회화",
+    "영어표현",
+    "길 안내 영어",
+    "외국인 응대 영어",
+    "교통 영어",
+    "실생활 영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "금",
+   "hour_kst": 18,
+   "slots": {
+    "num": 10,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "확신형"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": null,
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "~50",
+   "combo": "①~50 + ②없음 + ③없음 + ⑤확신형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 3,
+   "videoId": "6ZvM3SmEjQg",
+   "title": "원어민이 밥 먹듯 쓰는 필수 영어 회화 200문장!ㅣ2시간 연속 재생 [왕초보 영어회화]",
+   "channelTitle": "주아쌤_소리튠영어",
+   "channelId": "UCokUZClKh1ZK0TjJgxVK5-g",
+   "publishedAt": "2026-09-29T11:00:20Z",
+   "duration_sec": 6273,
+   "duration_bucket": "1~3시간",
+   "viewCount": 238352,
+   "likeCount": 3419,
+   "commentCount": 65,
+   "daily_avg_views": 3695,
+   "engagement_rate": 1.462,
+   "days_elapsed": 64.51,
+   "freshness": "15~90일",
+   "channel_subs": 925000,
+   "perf_vs_channel": 0.26,
+   "tags": [
+    "영어",
+    "영어공부",
+    "영어회화",
+    "영어발음",
+    "영어발성",
+    "영어 잘하는법",
+    "영어 공부법",
+    "영어 듣기",
+    "영어 쉐도잉",
+    "영어공부혼자하기",
+    "화상영어",
+    "영어회화학원",
+    "영어문장",
+    "영단어",
+    "영어로",
+    "왕초보영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "화",
+   "hour_kst": 20,
+   "slots": {
+    "num": 200,
+    "source": [
+     "원어민"
+    ],
+    "mode": [
+     "틀어두기"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "필수",
+     "매일 쓰는"
+    ],
+    "level": [
+     "왕초보"
+    ],
+    "runtime_in_title": "2시간",
+    "structure": {
+     "separator": "ㅣ",
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②원어민 + ③틀어두기 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 4,
+   "videoId": "wMTdcaMrC9s",
+   "title": "외우지말고 걍 계속 틀어두십쇼. | 미드/영화 최다 출현 문장 300장면",
+   "channelTitle": "주아쌤_소리튠영어",
+   "channelId": "UCokUZClKh1ZK0TjJgxVK5-g",
+   "publishedAt": "2026-10-06T11:00:28Z",
+   "duration_sec": 3693,
+   "duration_bucket": "1~3시간",
+   "viewCount": 236019,
+   "likeCount": 3090,
+   "commentCount": 36,
+   "daily_avg_views": 4104,
+   "engagement_rate": 1.324,
+   "days_elapsed": 57.51,
+   "freshness": "15~90일",
+   "channel_subs": 925000,
+   "perf_vs_channel": 0.26,
+   "tags": [
+    "영어",
+    "영어공부",
+    "영어회화",
+    "영어발음",
+    "영어발성",
+    "영어노래",
+    "영어 잘하는법",
+    "영어 공부법",
+    "영어 영어공부",
+    "영어 듣기",
+    "영어 쉐도잉"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "화",
+   "hour_kst": 20,
+   "slots": {
+    "num": 300,
+    "source": [
+     "미드",
+     "영화"
+    ],
+    "mode": [
+     "틀어두기"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "금지·반전형",
+     "명령형"
+    ],
+    "freq": [
+     "최다 출현"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "300~999",
+   "combo": "①300~999 + ②미드+영화 + ③틀어두기 + ⑤금지·반전형+명령형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 5,
+   "videoId": "WyKT6Qzl4L8",
+   "title": "미국 4살 원어민 카이유도 매일 사용하는 구동사 100문장 모음",
+   "channelTitle": "지름길영어 - 영어가 늦었을 땐 빠른 길로",
+   "channelId": "UCezt_gfn8nJyFltdQUvFM0g",
+   "publishedAt": "2026-11-22T11:15:06Z",
+   "duration_sec": 2229,
+   "duration_bucket": "30~60분",
+   "viewCount": 233907,
+   "likeCount": 3572,
+   "commentCount": 34,
+   "daily_avg_views": 22285,
+   "engagement_rate": 1.542,
+   "days_elapsed": 10.5,
+   "freshness": "14일 이내",
+   "channel_subs": 575000,
+   "perf_vs_channel": 0.41,
+   "tags": [
+    "영어",
+    "영어회화",
+    "영어공부",
+    "영어독학",
+    "구동사",
+    "구동사100",
+    "지름길영어",
+    "영어공부혼자하기",
+    "자리영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "일",
+   "hour_kst": 20,
+   "slots": {
+    "num": 100,
+    "source": [
+     "원어민"
+    ],
+    "mode": [
+     "몰아보기"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "매일 쓰는"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": null,
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②원어민 + ③몰아보기 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 6,
+   "videoId": "M2LZnGgMFno",
+   "title": "외우지 말고 그냥 틀어두세요! 왕초보도 긴 문장을 쉽게 말할 수 있게 됩니다 | 원어민 일상영어 표현 1000문장 | 🎁 3만명 받아간 학습자료 드려요!",
+   "channelTitle": "캘리쌤 브이로그 영어",
+   "channelId": "UCOfPBjrT7sFiBe3Bl2e9bEA",
+   "publishedAt": "2026-09-13T12:30:04Z",
+   "duration_sec": 6273,
+   "duration_bucket": "1~3시간",
+   "viewCount": 208700,
+   "likeCount": 2298,
+   "commentCount": 84,
+   "daily_avg_views": 2594,
+   "engagement_rate": 1.141,
+   "days_elapsed": 80.44,
+   "freshness": "15~90일",
+   "channel_subs": 538000,
+   "perf_vs_channel": 0.39,
+   "tags": [
+    "American pronunciation",
+    "English with native speakers",
+    "Speak English fluently",
+    "Speak like a native speaker",
+    "How to pronounce",
+    "Correct pronunciation",
+    "Real life English",
+    "Speak like an American",
+    "How to speak English",
+    "How to pronounce in English",
+    "Conversational English",
+    "Conversation in English",
+    "English grammar",
+    "Basic grammar",
+    "Intermediate English",
+    "Advanced English",
+    "English lesson",
+    "English class",
+    "Study English",
+    "Learn beginner English",
+    "영어",
+    "영어회화",
+    "미국",
+    "영어공부",
+    "회화",
+    "토익",
+    "외국인",
+    "실전영어",
+    "여행영어",
+    "토플",
+    "유학",
+    "해외여행"
+   ],
+   "categoryId": "22",
+   "defaultLanguage": "ko",
+   "weekday_kst": "일",
+   "hour_kst": 21,
+   "slots": {
+    "num": 1000,
+    "source": [
+     "원어민",
+     "생활·일상"
+    ],
+    "mode": [
+     "틀어두기"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "금지·반전형",
+     "명령형",
+     "확신형"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "왕초보"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": false,
+     "emoji": true,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "1000+",
+   "combo": "①1000+ + ②원어민+생활·일상 + ③틀어두기 + ⑤금지·반전형+명령형+확신형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 7,
+   "videoId": "aIF0l4RD6F8",
+   "title": "(그냥 틀어두세요) 이 100문장만 무조건 외워보세요! 하루종일 영어가 가능해집니다",
+   "channelTitle": "아메리코리아노",
+   "channelId": "UCdgSkHJvG14FVBcHogCCDtg",
+   "publishedAt": "2026-11-21T10:45:14Z",
+   "duration_sec": 1157,
+   "duration_bucket": "10~30분",
+   "viewCount": 189583,
+   "likeCount": 3357,
+   "commentCount": 149,
+   "daily_avg_views": 16461,
+   "engagement_rate": 1.849,
+   "days_elapsed": 11.52,
+   "freshness": "14일 이내",
+   "channel_subs": 313000,
+   "perf_vs_channel": 0.61,
+   "tags": [
+    "국제커플",
+    "국제결혼",
+    "육아브이로그",
+    "일상브이로그",
+    "외국인반응"
+   ],
+   "categoryId": "22",
+   "defaultLanguage": "ko",
+   "weekday_kst": "토",
+   "hour_kst": 19,
+   "slots": {
+    "num": 100,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "틀어두기"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "명령형",
+     "확신형"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": null,
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②없음 + ③틀어두기 + ⑤명령형+확신형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 8,
+   "videoId": "7OX8Q5fGt5Y",
+   "title": "원어민이 직접 귀에 때려박아주는 필수 영어표현 1000문장 | 틀어만 놔도 영어가 한국어처럼 들려요! | 3만명 받아간 학습자료 드려요!",
+   "channelTitle": "캘리쌤 브이로그 영어",
+   "channelId": "UCOfPBjrT7sFiBe3Bl2e9bEA",
+   "publishedAt": "2026-10-04T12:30:00Z",
+   "duration_sec": 6479,
+   "duration_bucket": "1~3시간",
+   "viewCount": 161504,
+   "likeCount": 1403,
+   "commentCount": 55,
+   "daily_avg_views": 2717,
+   "engagement_rate": 0.903,
+   "days_elapsed": 59.44,
+   "freshness": "15~90일",
+   "channel_subs": 538000,
+   "perf_vs_channel": 0.3,
+   "tags": [
+    "American pronunciation",
+    "English with native speakers",
+    "Speak English fluently",
+    "Speak like a native speaker",
+    "How to pronounce",
+    "Correct pronunciation",
+    "Real life English",
+    "Speak like an American",
+    "How to speak English",
+    "How to pronounce in English",
+    "Conversational English",
+    "Conversation in English",
+    "English grammar",
+    "Basic grammar",
+    "Intermediate English",
+    "Advanced English",
+    "English lesson",
+    "English class",
+    "Study English",
+    "영어",
+    "영어회화",
+    "미국",
+    "영어공부",
+    "토익",
+    "실전영어",
+    "토플",
+    "영어브이로그",
+    "여행영어",
+    "오픽",
+    "영어팟캐스트",
+    "스몰토크",
+    "원어민영어",
+    "어학연수",
+    "해외출장",
+    "이민"
+   ],
+   "categoryId": "22",
+   "defaultLanguage": "ko",
+   "weekday_kst": "일",
+   "hour_kst": 21,
+   "slots": {
+    "num": 1000,
+    "source": [
+     "원어민"
+    ],
+    "mode": [
+     "틀어두기"
+    ],
+    "effect": [
+     "귀 트임",
+     "원어민처럼"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "필수"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "1000+",
+   "combo": "①1000+ + ②원어민 + ③틀어두기 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 9,
+   "videoId": "_VUMngGcI6U",
+   "title": "[1시간 30분 흘려듣기] 영어 대답 40문장이면 충분합니다. 60대도 질문에 바로 대답 나와요",
+   "channelTitle": "들려야 말하는 영어",
+   "channelId": "UCQJEHG7bAaZGyoJgHvKhJuQ",
+   "publishedAt": "2026-11-03T10:00:06Z",
+   "duration_sec": 5437,
+   "duration_bucket": "1~3시간",
+   "viewCount": 157215,
+   "likeCount": 1996,
+   "commentCount": 70,
+   "daily_avg_views": 5321,
+   "engagement_rate": 1.314,
+   "days_elapsed": 29.55,
+   "freshness": "15~90일",
+   "channel_subs": 17900,
+   "perf_vs_channel": 8.78,
+   "tags": [],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "화",
+   "hour_kst": 19,
+   "slots": {
+    "num": 40,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "흘려듣기"
+    ],
+    "effect": [
+     "말문 트임"
+    ],
+    "hook": [
+     "확신형"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "성인·시니어"
+    ],
+    "runtime_in_title": "1시간 30분",
+    "structure": {
+     "separator": null,
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "~50",
+   "combo": "①~50 + ②없음 + ③흘려듣기 + ⑤확신형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 10,
+   "videoId": "T2NqoPHpXcA",
+   "title": "오픽 IH 만들어주는 문장 100개 [1시간 합본]",
+   "channelTitle": "오픽노잼 opicnojam",
+   "channelId": "UCw4izi2fsJzFltt3EbmokWA",
+   "publishedAt": "2026-09-07T10:25:12Z",
+   "duration_sec": 3043,
+   "duration_bucket": "30~60분",
+   "viewCount": 145929,
+   "likeCount": 2124,
+   "commentCount": 30,
+   "daily_avg_views": 1686,
+   "engagement_rate": 1.476,
+   "days_elapsed": 86.53,
+   "freshness": "15~90일",
+   "channel_subs": 373000,
+   "perf_vs_channel": 0.39,
+   "tags": [
+    "오픽",
+    "오픽노잼",
+    "오픽 모의고사",
+    "오픽 al",
+    "오픽 ih",
+    "오픽 im3",
+    "오픽 im2",
+    "오픽 im1",
+    "오픽 il",
+    "오픽 15문재",
+    "오픽 habit 카테고리",
+    "오픽 콤보세트 habit"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "월",
+   "hour_kst": 19,
+   "slots": {
+    "num": 100,
+    "source": [
+     "시험(오픽)"
+    ],
+    "mode": [
+     "몰아보기"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": "1시간",
+    "structure": {
+     "separator": null,
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": true,
+     "hook_front": false
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②시험(오픽) + ③몰아보기 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 11,
+   "videoId": "7kr9XfuiGcc",
+   "title": "이것만 무조건 외우세요 l 세상에 존재하는 모든 문장에 붙게 되는 필수 꼬리 공식 30개 모음",
+   "channelTitle": "지름길영어 - 영어가 늦었을 땐 빠른 길로",
+   "channelId": "UCezt_gfn8nJyFltdQUvFM0g",
+   "publishedAt": "2026-09-15T11:15:38Z",
+   "duration_sec": 3288,
+   "duration_bucket": "30~60분",
+   "viewCount": 129150,
+   "likeCount": 1533,
+   "commentCount": 18,
+   "daily_avg_views": 1645,
+   "engagement_rate": 1.201,
+   "days_elapsed": 78.5,
+   "freshness": "15~90일",
+   "channel_subs": 575000,
+   "perf_vs_channel": 0.22,
+   "tags": [
+    "기초영어",
+    "영어독학",
+    "영어공부",
+    "영어공부혼자하기",
+    "앞대가리 공식",
+    "지름길영어",
+    "자리영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "화",
+   "hour_kst": 20,
+   "slots": {
+    "num": null,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "몰아보기"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "명령형"
+    ],
+    "freq": [
+     "필수"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "l",
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "없음",
+   "combo": "①없음 + ②없음 + ③몰아보기 + ⑤명령형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 12,
+   "videoId": "IwI5qkUAIx8",
+   "title": "해외여행에서 무조건 쓰는 기적의 100문장 [왕초보 영어회화]",
+   "channelTitle": "주아쌤_소리튠영어",
+   "channelId": "UCokUZClKh1ZK0TjJgxVK5-g",
+   "publishedAt": "2026-09-22T11:00:26Z",
+   "duration_sec": 3306,
+   "duration_bucket": "30~60분",
+   "viewCount": 127300,
+   "likeCount": 1240,
+   "commentCount": 17,
+   "daily_avg_views": 1780,
+   "engagement_rate": 0.987,
+   "days_elapsed": 71.51,
+   "freshness": "15~90일",
+   "channel_subs": 925000,
+   "perf_vs_channel": 0.14,
+   "tags": [
+    "영어",
+    "영어공부",
+    "영어회화",
+    "영어발음",
+    "영어발성",
+    "영어 잘하는법",
+    "영어 공부법",
+    "영어 듣기",
+    "영어 쉐도잉",
+    "영어공부혼자하기",
+    "화상영어",
+    "영어회화학원",
+    "영어문장",
+    "영단어",
+    "영어로",
+    "왕초보영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "화",
+   "hour_kst": 20,
+   "slots": {
+    "num": 100,
+    "source": [
+     "여행"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "명령형"
+    ],
+    "freq": [
+     "진짜 쓰는"
+    ],
+    "level": [
+     "왕초보"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": null,
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②여행 + ③없음 + ⑤명령형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 13,
+   "videoId": "-S-qv4DsoDw",
+   "title": "미국 10살처럼 입 터지는 쉐도잉ㅣPDF 무료 다운ㅣ미드보다 재밌는 업 (up) 100문장",
+   "channelTitle": "주아쌤_소리튠영어",
+   "channelId": "UCokUZClKh1ZK0TjJgxVK5-g",
+   "publishedAt": "2026-11-19T11:00:30Z",
+   "duration_sec": 4123,
+   "duration_bucket": "1~3시간",
+   "viewCount": 112485,
+   "likeCount": 1135,
+   "commentCount": 23,
+   "daily_avg_views": 8328,
+   "engagement_rate": 1.029,
+   "days_elapsed": 13.51,
+   "freshness": "14일 이내",
+   "channel_subs": 925000,
+   "perf_vs_channel": 0.12,
+   "tags": [
+    "영어",
+    "영어공부",
+    "영어회화",
+    "영어발음",
+    "영어발성",
+    "영어 잘하는법",
+    "영어 공부법",
+    "영어 듣기",
+    "영어 쉐도잉",
+    "영어공부혼자하기",
+    "화상영어",
+    "영어회화학원",
+    "영어문장",
+    "영단어",
+    "영어로",
+    "왕초보영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "목",
+   "hour_kst": 20,
+   "slots": {
+    "num": 100,
+    "source": [
+     "미드",
+     "원어민"
+    ],
+    "mode": [
+     "쉐도잉"
+    ],
+    "effect": [
+     "말문 트임",
+     "원어민처럼"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "ㅣ",
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": true,
+     "hook_front": false
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②미드+원어민 + ③쉐도잉 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 14,
+   "videoId": "jFYvVCAzT9c",
+   "title": "원어민이 밥 먹듯 쓰는 필수 영어 회화 500문장 [왕초보 영어회화]",
+   "channelTitle": "주아쌤_소리튠영어",
+   "channelId": "UCokUZClKh1ZK0TjJgxVK5-g",
+   "publishedAt": "2026-10-18T11:00:20Z",
+   "duration_sec": 15954,
+   "duration_bucket": "3시간+",
+   "viewCount": 108700,
+   "likeCount": 1782,
+   "commentCount": 28,
+   "daily_avg_views": 2389,
+   "engagement_rate": 1.665,
+   "days_elapsed": 45.51,
+   "freshness": "15~90일",
+   "channel_subs": 925000,
+   "perf_vs_channel": 0.12,
+   "tags": [
+    "영어",
+    "영어공부",
+    "영어회화",
+    "영어발음",
+    "영어발성",
+    "영어 잘하는법",
+    "영어 공부법",
+    "영어 듣기",
+    "영어 쉐도잉",
+    "영어공부혼자하기",
+    "화상영어",
+    "영어회화학원",
+    "영어문장",
+    "영단어",
+    "영어로",
+    "왕초보영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "일",
+   "hour_kst": 20,
+   "slots": {
+    "num": 500,
+    "source": [
+     "원어민"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "필수",
+     "매일 쓰는"
+    ],
+    "level": [
+     "왕초보"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": null,
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "300~999",
+   "combo": "①300~999 + ②원어민 + ③없음 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 15,
+   "videoId": "KvycMYGwolk",
+   "title": "왕초보 일본어 회화 필수! 문장 마무리 패턴 30개｜따라만 하세요",
+   "channelTitle": "바로일본어 수지센세",
+   "channelId": "UCgLYy6GGv5ooNxZlqNUvDpQ",
+   "publishedAt": "2026-09-27T10:40:53Z",
+   "duration_sec": 4773,
+   "duration_bucket": "1~3시간",
+   "viewCount": 100654,
+   "likeCount": 965,
+   "commentCount": 40,
+   "daily_avg_views": 1513,
+   "engagement_rate": 0.998,
+   "days_elapsed": 66.52,
+   "freshness": "15~90일",
+   "channel_subs": 105000,
+   "perf_vs_channel": 0.96,
+   "tags": [],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "일",
+   "hour_kst": 19,
+   "slots": {
+    "num": null,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "명령형"
+    ],
+    "freq": [
+     "필수"
+    ],
+    "level": [
+     "왕초보"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "｜",
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "없음",
+   "combo": "①없음 + ②없음 + ③없음 + ⑤명령형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 16,
+   "videoId": "YXwqTpy2pBM",
+   "title": "편하게 TV 처럼 매일 틀어 놓고 흘려 듣기만 해보세요. 그럼 영어 초보 바로 끝이 납니다. (핵심 필수 초급 영어문장 490개 엄선, 한번에 끝내기)",
+   "channelTitle": "친절한 대학",
+   "channelId": "UClPWDge6kFVESzlzcuXKJfw",
+   "publishedAt": "2026-10-11T23:00:19Z",
+   "duration_sec": 3130,
+   "duration_bucket": "30~60분",
+   "viewCount": 97640,
+   "likeCount": 1654,
+   "commentCount": 50,
+   "daily_avg_views": 1877,
+   "engagement_rate": 1.745,
+   "days_elapsed": 52.01,
+   "freshness": "15~90일",
+   "channel_subs": 1230000,
+   "perf_vs_channel": 0.08,
+   "tags": [],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "월",
+   "hour_kst": 8,
+   "slots": {
+    "num": 490,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "틀어두기",
+     "흘려듣기",
+     "몰아보기"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "명령형",
+     "확신형"
+    ],
+    "freq": [
+     "필수"
+    ],
+    "level": [
+     "기초"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": null,
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": true,
+     "hook_front": true
+    }
+   },
+   "num_bin": "300~999",
+   "combo": "①300~999 + ②없음 + ③틀어두기+흘려듣기+몰아보기 + ⑤명령형+확신형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 17,
+   "videoId": "iBRddnTy2VI",
+   "title": "영어 왕초보도 외국인과 대화가 술술~ 스몰토크 50문장ㅣPDF 무료 다운",
+   "channelTitle": "주아쌤_소리튠영어",
+   "channelId": "UCokUZClKh1ZK0TjJgxVK5-g",
+   "publishedAt": "2026-09-17T11:00:18Z",
+   "duration_sec": 1865,
+   "duration_bucket": "30~60분",
+   "viewCount": 95349,
+   "likeCount": 1137,
+   "commentCount": 23,
+   "daily_avg_views": 1246,
+   "engagement_rate": 1.217,
+   "days_elapsed": 76.51,
+   "freshness": "15~90일",
+   "channel_subs": 925000,
+   "perf_vs_channel": 0.1,
+   "tags": [
+    "영어",
+    "영어공부",
+    "영어회화",
+    "영어발음",
+    "영어발성",
+    "영어 잘하는법",
+    "영어 공부법",
+    "영어 듣기",
+    "영어 쉐도잉",
+    "영어공부혼자하기",
+    "화상영어",
+    "영어회화학원",
+    "영어문장",
+    "영단어",
+    "영어로",
+    "왕초보영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "목",
+   "hour_kst": 20,
+   "slots": {
+    "num": 50,
+    "source": [
+     "생활·일상"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "말문 트임"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "왕초보"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "ㅣ",
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": true,
+     "hook_front": false
+    }
+   },
+   "num_bin": "~50",
+   "combo": "①~50 + ②생활·일상 + ③없음 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 18,
+   "videoId": "aG8KtyqZaR4",
+   "title": "암기 없이도 제대로 입 터지는 필수 패턴 150문장ㅣ왕초보 영어 회화",
+   "channelTitle": "주아쌤_소리튠영어",
+   "channelId": "UCokUZClKh1ZK0TjJgxVK5-g",
+   "publishedAt": "2026-10-04T11:00:19Z",
+   "duration_sec": 2179,
+   "duration_bucket": "30~60분",
+   "viewCount": 93460,
+   "likeCount": 1249,
+   "commentCount": 33,
+   "daily_avg_views": 1571,
+   "engagement_rate": 1.372,
+   "days_elapsed": 59.51,
+   "freshness": "15~90일",
+   "channel_subs": 925000,
+   "perf_vs_channel": 0.1,
+   "tags": [
+    "영어",
+    "영어공부",
+    "영어회화",
+    "영어발음",
+    "영어발성",
+    "영어 잘하는법",
+    "영어 공부법",
+    "영어 듣기",
+    "영어 쉐도잉",
+    "영어공부혼자하기",
+    "화상영어",
+    "영어회화학원",
+    "영어문장",
+    "영단어",
+    "영어로",
+    "왕초보영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "일",
+   "hour_kst": 20,
+   "slots": {
+    "num": 150,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "말문 트임"
+    ],
+    "hook": [
+     "금지·반전형"
+    ],
+    "freq": [
+     "필수"
+    ],
+    "level": [
+     "왕초보"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "ㅣ",
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②없음 + ③없음 + ⑤금지·반전형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 19,
+   "videoId": "g98UyViCA2M",
+   "title": "이 패턴들은 무조건 알아야 영어 됩니다.",
+   "channelTitle": "체인지스피킹",
+   "channelId": "UCbvOip7-xXlwww5J-D8VZZQ",
+   "publishedAt": "2026-09-22T10:42:44Z",
+   "duration_sec": 10083,
+   "duration_bucket": "1~3시간",
+   "viewCount": 88448,
+   "likeCount": 1241,
+   "commentCount": 496,
+   "daily_avg_views": 1237,
+   "engagement_rate": 1.964,
+   "days_elapsed": 71.52,
+   "freshness": "15~90일",
+   "channel_subs": 152000,
+   "perf_vs_channel": 0.58,
+   "tags": [
+    "영어회화",
+    "영어질문",
+    "영어질문패턴",
+    "영어질문하기",
+    "영어로질문하기",
+    "영어말하기",
+    "영어회화기초",
+    "기초영어회화",
+    "생활영어",
+    "원어민영어",
+    "원어민표현",
+    "영어패턴",
+    "영어회화패턴",
+    "영어문장",
+    "영어표현",
+    "영어공부",
+    "영어공부법",
+    "영어독학",
+    "성인영어",
+    "성인영어회화",
+    "왕초보영어",
+    "왕초보영어회화",
+    "초보영어",
+    "실전영어",
+    "실전영어회화",
+    "일상영어",
+    "일상영어회화",
+    "영어스피킹",
+    "영어듣기",
+    "영어쉐도잉",
+    "영어문법",
+    "의문문",
+    "영어의문문",
+    "질문영어",
+    "회화영어",
+    "자주쓰는영어",
+    "자주쓰는영어표현",
+    "원어민이자주쓰는영어",
+    "원어민질문",
+    "체인지스피킹",
+    "패턴영어",
+    "영어질문문장",
+    "영어질문표현",
+    "영어의문문만들기",
+    "영어문장만들기",
+    "영어회화표현",
+    "영어회화문장",
+    "영어패턴회화",
+    "영어패턴문장",
+    "영어회화연습",
+    "영어말하기연습",
+    "영어스피킹연습",
+    "영어회화독학",
+    "직장인영어",
+    "직장인영어회화",
+    "5060영어",
+    "5060영어회화",
+    "성인영어공부",
+    "영어초보",
+    "초보영어회화",
+    "매일영어",
+    "매일영어회화",
+    "실생활영어",
+    "실생활영어회화",
+    "일상회화영어",
+    "원어민회화",
+    "원어민영어회화",
+    "원어민이쓰는영어",
+    "자주쓰는영어문장",
+    "자주쓰는영어회화",
+    "영어회화유튜브",
+    "영어유튜브",
+    "영어회화강의",
+    "영어기초",
+    "기초영어",
+    "질문패턴"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "화",
+   "hour_kst": 19,
+   "slots": {
+    "num": null,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "명령형",
+     "확신형"
+    ],
+    "freq": [
+     "필수"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": null,
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "없음",
+   "combo": "①없음 + ②없음 + ③없음 + ⑤명령형+확신형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 20,
+   "videoId": "e_AV_TQs9-k",
+   "title": "왕초보 영어회화 기초 100문장 흘려듣기 | 틀어놓기만 해도 입에 붙는 일상 생활영어 | 왕초보·시니어 듣기 훈련 (한글 발음 포함)",
+   "channelTitle": "말트영어(기초&여행&생활영어)",
+   "channelId": "UC0eZuKTP1pcMIENI3fqwN3g",
+   "publishedAt": "2026-10-04T21:00:26Z",
+   "duration_sec": 4025,
+   "duration_bucket": "1~3시간",
+   "viewCount": 81538,
+   "likeCount": 965,
+   "commentCount": 16,
+   "daily_avg_views": 1380,
+   "engagement_rate": 1.203,
+   "days_elapsed": 59.09,
+   "freshness": "15~90일",
+   "channel_subs": 163000,
+   "perf_vs_channel": 0.5,
+   "tags": [
+    "영어",
+    "영어회화",
+    "영어단어",
+    "영어기초",
+    "초보영어",
+    "왕초보영어",
+    "영어독학",
+    "영어공부",
+    "영어듣기",
+    "영어루틴",
+    "생활영어",
+    "매일영어",
+    "영어기초배우기",
+    "쉬운영어",
+    "english",
+    "시니어영어",
+    "기초영어",
+    "영어잘하는법",
+    "영어뉴스",
+    "영어미드",
+    "영어쉐도잉",
+    "애기영어",
+    "English",
+    "dailyenglish",
+    "englishlearning",
+    "englishforbeginners",
+    "englishspeaking",
+    "영어인강",
+    "영어문법",
+    "영어무료",
+    "영어자격증",
+    "영어귀뚫기",
+    "영어회화첫걸음",
+    "미국유학공부",
+    "미국여행공부",
+    "영어첫시작",
+    "40대영어",
+    "50대영어",
+    "60대영어",
+    "70대영어",
+    "80대영어",
+    "영어학원",
+    "말트영어",
+    "귀가뚫리는영어",
+    "입이트이는영어",
+    "말이트이는영어",
+    "영어라디오",
+    "영어팟캐스트",
+    "틀어놓는영어",
+    "영어듣기연습",
+    "영어시험",
+    "토익",
+    "영어강사",
+    "영어선생님",
+    "무료영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "월",
+   "hour_kst": 6,
+   "slots": {
+    "num": 100,
+    "source": [
+     "생활·일상"
+    ],
+    "mode": [
+     "틀어두기",
+     "흘려듣기"
+    ],
+    "effect": [
+     "말문 트임"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "왕초보",
+     "성인·시니어"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②생활·일상 + ③틀어두기+흘려듣기 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 21,
+   "videoId": "FU1gxou3Ph0",
+   "title": "[왕초보 영어] I want to 패턴영어 100문장 | 하고 싶은 걸 쉽게 말해요! | 시니어 기초영어 반복듣기",
+   "channelTitle": "입붙 영어(기초, 여행, 생활영어)",
+   "channelId": "UC4P1LpkV5EsqyLLpoY4lx0A",
+   "publishedAt": "2026-11-08T23:00:12Z",
+   "duration_sec": 3965,
+   "duration_bucket": "1~3시간",
+   "viewCount": 78238,
+   "likeCount": 1110,
+   "commentCount": 6,
+   "daily_avg_views": 3259,
+   "engagement_rate": 1.426,
+   "days_elapsed": 24.01,
+   "freshness": "15~90일",
+   "channel_subs": 16400,
+   "perf_vs_channel": 4.77,
+   "tags": [
+    "생활영어",
+    "기초영어",
+    "영어회화",
+    "영어말하기",
+    "영어듣기",
+    "영어입문",
+    "영어배우기",
+    "영어공부",
+    "영어공부혼자하기",
+    "영어회화기초",
+    "여행영어",
+    "영어문장",
+    "영어문장 외우기",
+    "영어표현",
+    "영어기초회화",
+    "시니어영어",
+    "시니어영어회화",
+    "생활영어 100문장",
+    "노인영어",
+    "영어독학",
+    "할머니 영어",
+    "할아버지 영어",
+    "매일영어",
+    "영어 오디오북",
+    "영어100문장",
+    "실용영어",
+    "실버영어",
+    "영어",
+    "영어기초",
+    "쉬운영어",
+    "반복영어",
+    "해외여행 영어",
+    "영어반복듣기",
+    "50대 영어회화",
+    "원어민영어",
+    "영어회화 문장",
+    "영어습관",
+    "실생활 영어",
+    "영어 왕초보",
+    "영어 독학",
+    "영어 초보",
+    "원어민 영어회화",
+    "미국영어",
+    "원어민 영어",
+    "50대영어공부",
+    "60대영어공부",
+    "70대 영어공부",
+    "영어로 질문하기",
+    "왕초보영어",
+    "영어패턴",
+    "생활영어100문장",
+    "기초영어회화",
+    "왕초보영어회화",
+    "영어문장연습",
+    "영어초보",
+    "입붙영어",
+    "반복영어듣기",
+    "패턴영어",
+    "I want to",
+    "영어스피킹",
+    "일상영어",
+    "영어 1시간",
+    "영어오디오북",
+    "영어쉐도잉",
+    "왕초보 영어",
+    "기초 영어회화",
+    "시니어 영어",
+    "영어 반복듣기"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "월",
+   "hour_kst": 8,
+   "slots": {
+    "num": 100,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "반복듣기"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "왕초보",
+     "성인·시니어"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②없음 + ③반복듣기 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 22,
+   "videoId": "7a-qXDke6IU",
+   "title": "[중고급] 긴 영어가 안 들린다면? 해석하지 말고 이렇게 들으세요! | 긴 문장 듣기 연습 #8 | 영어 리스닝 훈련",
+   "channelTitle": "Jim's Language TV",
+   "channelId": "UCdEmqNSAtwKAFkSLNZbqIyQ",
+   "publishedAt": "2026-10-14T21:45:11Z",
+   "duration_sec": 2464,
+   "duration_bucket": "30~60분",
+   "viewCount": 74906,
+   "likeCount": 812,
+   "commentCount": 16,
+   "daily_avg_views": 1527,
+   "engagement_rate": 1.105,
+   "days_elapsed": 49.06,
+   "freshness": "15~90일",
+   "channel_subs": 203000,
+   "perf_vs_channel": 0.37,
+   "tags": [
+    "영어",
+    "영어공부",
+    "jim's language tv",
+    "영어독학",
+    "영어리스닝",
+    "영어듣기",
+    "영어회화",
+    "영어루틴",
+    "중급영어",
+    "영어 듣기",
+    "영어 어순",
+    "영어 공부"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "목",
+   "hour_kst": 6,
+   "slots": {
+    "num": null,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "귀 트임",
+     "영어식 사고"
+    ],
+    "hook": [
+     "금지·반전형",
+     "명령형",
+     "질문형"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "중고급"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "없음",
+   "combo": "①없음 + ②없음 + ③없음 + ⑤금지·반전형+명령형+질문형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 23,
+   "videoId": "RLz7W0vi23w",
+   "title": "왕초보 생활 영어회화 100문장｜저녁마다 오가는 말은 정해져 있어요, 이것만 익히세요 (한글 발음 포함)",
+   "channelTitle": "말트영어(기초&여행&생활영어)",
+   "channelId": "UC0eZuKTP1pcMIENI3fqwN3g",
+   "publishedAt": "2026-09-06T21:00:25Z",
+   "duration_sec": 4250,
+   "duration_bucket": "1~3시간",
+   "viewCount": 74001,
+   "likeCount": 992,
+   "commentCount": 12,
+   "daily_avg_views": 850,
+   "engagement_rate": 1.357,
+   "days_elapsed": 87.09,
+   "freshness": "15~90일",
+   "channel_subs": 163000,
+   "perf_vs_channel": 0.45,
+   "tags": [
+    "영어",
+    "영어회화",
+    "영어단어",
+    "영어기초",
+    "초보영어",
+    "왕초보영어",
+    "영어독학",
+    "영어공부",
+    "영어듣기",
+    "영어루틴",
+    "생활영어",
+    "매일영어",
+    "영어기초배우기",
+    "쉬운영어",
+    "english",
+    "시니어영어",
+    "기초영어",
+    "영어잘하는법",
+    "영어뉴스",
+    "영어미드",
+    "영어쉐도잉",
+    "애기영어",
+    "English",
+    "dailyenglish",
+    "englishlearning",
+    "englishforbeginners",
+    "englishspeaking",
+    "영어인강",
+    "영어문법",
+    "영어무료",
+    "영어자격증",
+    "영어귀뚫기",
+    "영어회화첫걸음",
+    "미국유학공부",
+    "미국여행공부",
+    "영어첫시작",
+    "40대영어",
+    "50대영어",
+    "60대영어",
+    "70대영어",
+    "80대영어",
+    "영어학원",
+    "말트영어",
+    "귀가뚫리는영어",
+    "입이트이는영어",
+    "말이트이는영어",
+    "영어라디오",
+    "영어팟캐스트",
+    "틀어놓는영어",
+    "영어듣기연습",
+    "영어시험",
+    "토익",
+    "영어강사",
+    "영어선생님",
+    "무료영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "월",
+   "hour_kst": 6,
+   "slots": {
+    "num": 100,
+    "source": [
+     "생활·일상"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "명령형"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "왕초보"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "｜",
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②생활·일상 + ③없음 + ⑤명령형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 24,
+   "videoId": "vNbfw5Okm6U",
+   "title": "[영어 패턴 #79] Where do you~? 필수 영어패턴 50문장 | 기초 생활영어 회화 | 왕초보 영어회화",
+   "channelTitle": "하루영어패턴",
+   "channelId": "UCqOmOJOohvX3Q79ThYboJeA",
+   "publishedAt": "2026-10-13T02:00:07Z",
+   "duration_sec": 1681,
+   "duration_bucket": "10~30분",
+   "viewCount": 71344,
+   "likeCount": 479,
+   "commentCount": 4,
+   "daily_avg_views": 1402,
+   "engagement_rate": 0.677,
+   "days_elapsed": 50.88,
+   "freshness": "15~90일",
+   "channel_subs": 2920,
+   "perf_vs_channel": 24.43,
+   "tags": [
+    "패턴영어",
+    "생활영어",
+    "왕초보영어회화",
+    "기초영어회화",
+    "생활영어회화",
+    "영어공부혼자하기",
+    "영어문장공부",
+    "왕초보영어"
+   ],
+   "categoryId": "22",
+   "defaultLanguage": "ko",
+   "weekday_kst": "화",
+   "hour_kst": 11,
+   "slots": {
+    "num": 50,
+    "source": [
+     "생활·일상"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "질문형"
+    ],
+    "freq": [
+     "필수"
+    ],
+    "level": [
+     "왕초보"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "~50",
+   "combo": "①~50 + ②생활·일상 + ③없음 + ⑤질문형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 25,
+   "videoId": "aD3vNMtyBj0",
+   "title": "왕초보 영어회화 100문장｜안부부터 약속까지, 사람 만나면 주고받는 일상 대화 독학 (한글 발음 포함)",
+   "channelTitle": "말트영어(기초&여행&생활영어)",
+   "channelId": "UC0eZuKTP1pcMIENI3fqwN3g",
+   "publishedAt": "2026-09-20T21:00:25Z",
+   "duration_sec": 4095,
+   "duration_bucket": "1~3시간",
+   "viewCount": 69727,
+   "likeCount": 890,
+   "commentCount": 18,
+   "daily_avg_views": 954,
+   "engagement_rate": 1.302,
+   "days_elapsed": 73.09,
+   "freshness": "15~90일",
+   "channel_subs": 163000,
+   "perf_vs_channel": 0.43,
+   "tags": [
+    "영어",
+    "영어회화",
+    "영어단어",
+    "영어기초",
+    "초보영어",
+    "왕초보영어",
+    "영어독학",
+    "영어공부",
+    "영어듣기",
+    "영어루틴",
+    "생활영어",
+    "매일영어",
+    "영어기초배우기",
+    "쉬운영어",
+    "english",
+    "시니어영어",
+    "기초영어",
+    "영어잘하는법",
+    "영어뉴스",
+    "영어미드",
+    "영어쉐도잉",
+    "애기영어",
+    "English",
+    "dailyenglish",
+    "englishlearning",
+    "englishforbeginners",
+    "englishspeaking",
+    "영어인강",
+    "영어문법",
+    "영어무료",
+    "영어자격증",
+    "영어귀뚫기",
+    "영어회화첫걸음",
+    "미국유학공부",
+    "미국여행공부",
+    "영어첫시작",
+    "40대영어",
+    "50대영어",
+    "60대영어",
+    "70대영어",
+    "80대영어",
+    "영어학원",
+    "말트영어",
+    "귀가뚫리는영어",
+    "입이트이는영어",
+    "말이트이는영어",
+    "영어라디오",
+    "영어팟캐스트",
+    "틀어놓는영어",
+    "영어듣기연습",
+    "영어시험",
+    "토익",
+    "영어강사",
+    "영어선생님",
+    "무료영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "월",
+   "hour_kst": 6,
+   "slots": {
+    "num": 100,
+    "source": [
+     "생활·일상"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "왕초보"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "｜",
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②생활·일상 + ③없음 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 26,
+   "videoId": "GPn9YQO2Ww8",
+   "title": "[왕초보 영어] Can you? 패턴영어 100문장 | 부탁부터 질문까지 쉽게 해요! | 시니어 기초영어 반복듣기",
+   "channelTitle": "입붙 영어(기초, 여행, 생활영어)",
+   "channelId": "UC4P1LpkV5EsqyLLpoY4lx0A",
+   "publishedAt": "2026-09-20T23:00:04Z",
+   "duration_sec": 3818,
+   "duration_bucket": "1~3시간",
+   "viewCount": 68224,
+   "likeCount": 1446,
+   "commentCount": 32,
+   "daily_avg_views": 934,
+   "engagement_rate": 2.166,
+   "days_elapsed": 73.01,
+   "freshness": "15~90일",
+   "channel_subs": 16400,
+   "perf_vs_channel": 4.16,
+   "tags": [
+    "생활영어",
+    "기초영어",
+    "영어회화",
+    "영어말하기",
+    "영어듣기",
+    "영어입문",
+    "영어배우기",
+    "영어공부",
+    "영어공부혼자하기",
+    "영어회화기초",
+    "여행영어",
+    "영어문장",
+    "영어문장 외우기",
+    "영어표현",
+    "영어기초회화",
+    "시니어영어",
+    "시니어영어회화",
+    "생활영어 100문장",
+    "노인영어",
+    "영어독학",
+    "할머니 영어",
+    "할아버지 영어",
+    "매일영어",
+    "영어 오디오북",
+    "영어100문장",
+    "실용영어",
+    "실버영어",
+    "영어",
+    "영어기초",
+    "쉬운영어",
+    "반복영어",
+    "해외여행 영어",
+    "영어반복듣기",
+    "50대 영어회화",
+    "원어민영어",
+    "영어회화 문장",
+    "영어습관",
+    "실생활 영어",
+    "영어 왕초보",
+    "영어 독학",
+    "영어 초보",
+    "원어민 영어회화",
+    "미국영어",
+    "원어민 영어",
+    "50대영어공부",
+    "60대영어공부",
+    "70대 영어공부",
+    "영어로 질문하기",
+    "왕초보영어",
+    "영어패턴",
+    "생활영어100문장",
+    "기초영어회화",
+    "왕초보영어회화",
+    "영어문장연습",
+    "영어초보",
+    "입붙영어",
+    "반복영어듣기",
+    "캔 영어",
+    "패턴영어",
+    "Can you"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "월",
+   "hour_kst": 8,
+   "slots": {
+    "num": 100,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "반복듣기"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "질문형"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "왕초보",
+     "성인·시니어"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②없음 + ③반복듣기 + ⑤질문형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 27,
+   "videoId": "W-jWsgVqWPY",
+   "title": "[영어 패턴 #47] Can I take~? 필수 영어패턴 50문장 | 기초 생활영어 회화 | 왕초보 영어회화",
+   "channelTitle": "하루영어패턴",
+   "channelId": "UCqOmOJOohvX3Q79ThYboJeA",
+   "publishedAt": "2026-09-29T02:00:02Z",
+   "duration_sec": 1636,
+   "duration_bucket": "10~30분",
+   "viewCount": 65296,
+   "likeCount": 495,
+   "commentCount": 1,
+   "daily_avg_views": 1006,
+   "engagement_rate": 0.76,
+   "days_elapsed": 64.88,
+   "freshness": "15~90일",
+   "channel_subs": 2920,
+   "perf_vs_channel": 22.36,
+   "tags": [
+    "패턴영어",
+    "생활영어",
+    "왕초보영어회화",
+    "기초영어회화",
+    "생활영어회화",
+    "영어공부혼자하기",
+    "영어문장공부",
+    "왕초보영어"
+   ],
+   "categoryId": "22",
+   "defaultLanguage": "ko",
+   "weekday_kst": "화",
+   "hour_kst": 11,
+   "slots": {
+    "num": 50,
+    "source": [
+     "생활·일상"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "질문형"
+    ],
+    "freq": [
+     "필수"
+    ],
+    "level": [
+     "왕초보"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "~50",
+   "combo": "①~50 + ②생활·일상 + ③없음 + ⑤질문형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 28,
+   "videoId": "tsSHK7o5FbE",
+   "title": "[영어 듣기 무한 반복] 한국판 개봉 전 필수 시청 🎬 그냥 틀어만 둬도 귀가 뚫리는 인턴 원작 명대사",
+   "channelTitle": "하이빅쌤",
+   "channelId": "UCyor63cnjHmyTDIAavdmwxQ",
+   "publishedAt": "2026-09-13T09:00:19Z",
+   "duration_sec": 4560,
+   "duration_bucket": "1~3시간",
+   "viewCount": 62453,
+   "likeCount": 715,
+   "commentCount": 14,
+   "daily_avg_views": 775,
+   "engagement_rate": 1.167,
+   "days_elapsed": 80.59,
+   "freshness": "15~90일",
+   "channel_subs": 265000,
+   "perf_vs_channel": 0.24,
+   "tags": [
+    "인턴",
+    "인턴 영화",
+    "영화 영어",
+    "기초영어",
+    "영어 발음",
+    "영어",
+    "영어발음",
+    "어려운 영어발음",
+    "하이빅쌤",
+    "영어 공부",
+    "영어 공부법",
+    "스피킹공부법",
+    "스피킹 공부",
+    "왕초보 영어",
+    "왕초보 영어공부법",
+    "초급 영어 공부",
+    "초급 영어 공부법",
+    "파닉스",
+    "파닉스 공부",
+    "영어 스피킹",
+    "영어 스피킹 공부",
+    "스피킹 잘하는 법",
+    "영어 낭독",
+    "영어 동화책 읽기",
+    "영어 원서 읽기",
+    "영어 원서 추천",
+    "영어 동화책 읽어주기",
+    "영어 동화책 초급",
+    "영어 연음 연습",
+    "영어 스피킹 연습",
+    "영어학습",
+    "영어문장 패턴",
+    "영어문장",
+    "영어 문장만들기",
+    "기초 영어 공부",
+    "기초 영어회화",
+    "기초 영어 단어",
+    "미드 영어",
+    "미드로 영어공부",
+    "영어 공부방법",
+    "미드 영어공부",
+    "미드 영어공부 추천",
+    "미드나잇 인 파리",
+    "캡틴아메리카",
+    "프렌즈",
+    "프렌즈 영어공부",
+    "프렌즈 쉐도잉",
+    "쉐도잉",
+    "영어 쉐도잉",
+    "영어 쉐도잉 방법",
+    "영어 쉐도잉 50문장"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "일",
+   "hour_kst": 18,
+   "slots": {
+    "num": null,
+    "source": [
+     "영화"
+    ],
+    "mode": [
+     "틀어두기",
+     "반복듣기"
+    ],
+    "effect": [
+     "귀 트임"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "필수"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": null,
+     "bracket": true,
+     "emoji": true,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "없음",
+   "combo": "①없음 + ②영화 + ③틀어두기+반복듣기 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 29,
+   "videoId": "m7NtVfSylXs",
+   "title": "[중고급] 영어 귀 뚫리는 긴 문장 듣기! | 60문장 통합본 (#5~8) | 해석하지 말고 이렇게 들으세요!",
+   "channelTitle": "Jim's Language TV",
+   "channelId": "UCdEmqNSAtwKAFkSLNZbqIyQ",
+   "publishedAt": "2026-10-21T21:45:08Z",
+   "duration_sec": 9575,
+   "duration_bucket": "1~3시간",
+   "viewCount": 62375,
+   "likeCount": 564,
+   "commentCount": 9,
+   "daily_avg_views": 1483,
+   "engagement_rate": 0.919,
+   "days_elapsed": 42.06,
+   "freshness": "15~90일",
+   "channel_subs": 203000,
+   "perf_vs_channel": 0.31,
+   "tags": [
+    "영어",
+    "영어공부",
+    "jim's language tv",
+    "영어독학",
+    "영어듣기",
+    "영어회화",
+    "영어 듣기",
+    "영어 공부",
+    "영어 독학",
+    "영어 잘하는법"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "목",
+   "hour_kst": 6,
+   "slots": {
+    "num": 60,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "몰아보기"
+    ],
+    "effect": [
+     "귀 트임",
+     "영어식 사고"
+    ],
+    "hook": [
+     "금지·반전형",
+     "명령형"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "중고급"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "51~99",
+   "combo": "①51~99 + ②없음 + ③몰아보기 + ⑤금지·반전형+명령형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 30,
+   "videoId": "_tYR4cYvYzA",
+   "title": "외우지 말고 그냥 들으세요 · 태국인이 매일 쓰는 짧은 문장 50 | 태국어 쉐도잉",
+   "channelTitle": "피무쌤 태국어",
+   "channelId": "UCd-bU7-TgIXxMdL8-m2-shQ",
+   "publishedAt": "2026-11-14T09:53:13Z",
+   "duration_sec": 2216,
+   "duration_bucket": "30~60분",
+   "viewCount": 61041,
+   "likeCount": 754,
+   "commentCount": 36,
+   "daily_avg_views": 3290,
+   "engagement_rate": 1.294,
+   "days_elapsed": 18.55,
+   "freshness": "15~90일",
+   "channel_subs": 14300,
+   "perf_vs_channel": 4.27,
+   "tags": [
+    "피무쌤",
+    "태국어",
+    "피무쌤 태국어",
+    "태국어 공부",
+    "태국어 배우기",
+    "태국어 기초",
+    "태국어 단어",
+    "태국어 독학",
+    "태국어 회화",
+    "태국어 왕초보",
+    "태국어 발음",
+    "태국어 성조",
+    "태국어 쇼츠",
+    "태국어 단어장",
+    "태국 여행",
+    "골태",
+    "골라배우는쉐도잉태국어",
+    "태국어 쉐도잉",
+    "태국어 루프",
+    "태국어 문장",
+    "태국어 듣기",
+    "타이어",
+    "태국여행 태국어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "토",
+   "hour_kst": 18,
+   "slots": {
+    "num": 50,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "쉐도잉"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "금지·반전형",
+     "명령형"
+    ],
+    "freq": [
+     "매일 쓰는"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "~50",
+   "combo": "①~50 + ②없음 + ③쉐도잉 + ⑤금지·반전형+명령형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 31,
+   "videoId": "wCoroTcXzxM",
+   "title": "초보라면 무조건 알아야 하는 영어 회화 문장 30개 정리 _ 사용 횟수 압도적 1위 문장 11강",
+   "channelTitle": "친절한 대학",
+   "channelId": "UClPWDge6kFVESzlzcuXKJfw",
+   "publishedAt": "2026-11-18T23:00:33Z",
+   "duration_sec": 2438,
+   "duration_bucket": "30~60분",
+   "viewCount": 60289,
+   "likeCount": 1247,
+   "commentCount": 41,
+   "daily_avg_views": 4304,
+   "engagement_rate": 2.136,
+   "days_elapsed": 14.01,
+   "freshness": "15~90일",
+   "channel_subs": 1230000,
+   "perf_vs_channel": 0.05,
+   "tags": [],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "목",
+   "hour_kst": 8,
+   "slots": {
+    "num": 30,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "명령형"
+    ],
+    "freq": [
+     "최다 출현",
+     "필수"
+    ],
+    "level": [
+     "기초"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "_",
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "~50",
+   "combo": "①~50 + ②없음 + ③없음 + ⑤명령형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 32,
+   "videoId": "UbyzmioT4b8",
+   "title": "모든 영어 문장에 붙이기만 하세요 l 원어민이 매일 사용하는 꼬리 공식 10개 3탄",
+   "channelTitle": "지름길영어 - 영어가 늦었을 땐 빠른 길로",
+   "channelId": "UCezt_gfn8nJyFltdQUvFM0g",
+   "publishedAt": "2026-09-11T11:15:27Z",
+   "duration_sec": 1002,
+   "duration_bucket": "10~30분",
+   "viewCount": 60014,
+   "likeCount": 706,
+   "commentCount": 13,
+   "daily_avg_views": 727,
+   "engagement_rate": 1.198,
+   "days_elapsed": 82.5,
+   "freshness": "15~90일",
+   "channel_subs": 575000,
+   "perf_vs_channel": 0.1,
+   "tags": [
+    "영어회화",
+    "영어독학",
+    "영어공부",
+    "영어공부혼자하기",
+    "기초영어",
+    "생활영어",
+    "지름길영어",
+    "자리영어",
+    "앞대가리 공식"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "금",
+   "hour_kst": 20,
+   "slots": {
+    "num": null,
+    "source": [
+     "원어민"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "명령형"
+    ],
+    "freq": [
+     "매일 쓰는"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "l",
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "없음",
+   "combo": "①없음 + ②원어민 + ③없음 + ⑤명령형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 33,
+   "videoId": "MAbOQeRhtGI",
+   "title": "영어 기초 없어도 됩니다. 패턴을 알면 말은 금방 트입니다.",
+   "channelTitle": "체인지스피킹",
+   "channelId": "UCbvOip7-xXlwww5J-D8VZZQ",
+   "publishedAt": "2026-10-20T08:30:19Z",
+   "duration_sec": 2371,
+   "duration_bucket": "30~60분",
+   "viewCount": 59051,
+   "likeCount": 1035,
+   "commentCount": 69,
+   "daily_avg_views": 1354,
+   "engagement_rate": 1.87,
+   "days_elapsed": 43.61,
+   "freshness": "15~90일",
+   "channel_subs": 152000,
+   "perf_vs_channel": 0.39,
+   "tags": [
+    "영어회화",
+    "영어말하기",
+    "영어공부법",
+    "영어 문장 만들기",
+    "영어스피킹",
+    "영어표현",
+    "영어듣기",
+    "영어 실력 향상",
+    "영어초보",
+    "영어왕초보",
+    "영어기초",
+    "기초영어",
+    "영어발음",
+    "영어어순",
+    "영어독학",
+    "영어공부혼자하기",
+    "영어강사",
+    "영어잘하는법",
+    "영어패턴",
+    "영어단어",
+    "영단어",
+    "영어문법",
+    "영어기초문법",
+    "영어읽기",
+    "영어독해",
+    "영어 스피킹 공부",
+    "영어공부 혼자하기",
+    "영어말하기시험",
+    "영어말하기 시험",
+    "스피킹",
+    "영어스피킹시험",
+    "영어스피킹공부",
+    "영어스피킹잘하는법",
+    "영어쉐도잉",
+    "영어따라하기",
+    "영어문장",
+    "영어반복",
+    "영어습관",
+    "영어혼자",
+    "필수기초영어",
+    "영어필수문장",
+    "영어필수단어",
+    "영어필수문법",
+    "40대 영어",
+    "50대 영어",
+    "60대 영어",
+    "70대 영어",
+    "시니어 영어",
+    "제인서",
+    "체인지스피킹",
+    "성인영어회화",
+    "영어회화어플",
+    "영어회화학원",
+    "영어유튜브",
+    "영어리스닝",
+    "혼자영어공부",
+    "영어스피킹팁",
+    "영어말하기잘하는법",
+    "영어말하기연습",
+    "영어스피킹연습",
+    "영어유투브 추천",
+    "패턴영어",
+    "문법",
+    "기초동사",
+    "영어 동사",
+    "영어회화잘하는법",
+    "기초패턴",
+    "기초영어회화",
+    "원어민패턴",
+    "원어민영어",
+    "원어민표현",
+    "기초영단어",
+    "기초단어",
+    "구동사"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "화",
+   "hour_kst": 17,
+   "slots": {
+    "num": null,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "말문 트임"
+    ],
+    "hook": [
+     "금지·반전형",
+     "확신형"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "기초"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": null,
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "없음",
+   "combo": "①없음 + ②없음 + ③없음 + ⑤금지·반전형+확신형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 34,
+   "videoId": "GtEZbwXr9wg",
+   "title": "왕초보 생활영어 회화 100문장 듣기｜하루 한 번 틀어놨더니 귀가 트였어요 (한글 발음 포함)",
+   "channelTitle": "말트영어(기초&여행&생활영어)",
+   "channelId": "UC0eZuKTP1pcMIENI3fqwN3g",
+   "publishedAt": "2026-11-15T21:00:10Z",
+   "duration_sec": 4429,
+   "duration_bucket": "1~3시간",
+   "viewCount": 58304,
+   "likeCount": 619,
+   "commentCount": 5,
+   "daily_avg_views": 3412,
+   "engagement_rate": 1.07,
+   "days_elapsed": 17.09,
+   "freshness": "15~90일",
+   "channel_subs": 163000,
+   "perf_vs_channel": 0.36,
+   "tags": [
+    "영어",
+    "영어회화",
+    "영어단어",
+    "영어기초",
+    "초보영어",
+    "왕초보영어",
+    "영어독학",
+    "영어공부",
+    "영어듣기",
+    "영어루틴",
+    "생활영어",
+    "매일영어",
+    "영어기초배우기",
+    "쉬운영어",
+    "english",
+    "시니어영어",
+    "기초영어",
+    "영어잘하는법",
+    "영어뉴스",
+    "영어미드",
+    "영어쉐도잉",
+    "애기영어",
+    "English",
+    "dailyenglish",
+    "englishlearning",
+    "englishforbeginners",
+    "englishspeaking",
+    "영어인강",
+    "영어문법",
+    "영어무료",
+    "영어자격증",
+    "영어귀뚫기",
+    "영어회화첫걸음",
+    "미국유학공부",
+    "미국여행공부",
+    "영어첫시작",
+    "40대영어",
+    "50대영어",
+    "60대영어",
+    "70대영어",
+    "80대영어",
+    "영어학원",
+    "말트영어",
+    "귀가뚫리는영어",
+    "입이트이는영어",
+    "말이트이는영어",
+    "영어라디오",
+    "영어팟캐스트",
+    "틀어놓는영어",
+    "영어듣기연습",
+    "영어시험",
+    "토익",
+    "영어강사",
+    "영어선생님",
+    "무료영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "월",
+   "hour_kst": 6,
+   "slots": {
+    "num": 100,
+    "source": [
+     "생활·일상"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "귀 트임"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "왕초보"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "｜",
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②생활·일상 + ③없음 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 35,
+   "videoId": "yiQ5KQMDvuY",
+   "title": "긴 영어가 안 들린다면? 해석하지 말고 이렇게 들으세요.ㅣ미드/ 영화 최다 출현 50문장",
+   "channelTitle": "주아쌤_소리튠영어",
+   "channelId": "UCokUZClKh1ZK0TjJgxVK5-g",
+   "publishedAt": "2026-11-03T11:00:04Z",
+   "duration_sec": 4588,
+   "duration_bucket": "1~3시간",
+   "viewCount": 56864,
+   "likeCount": 753,
+   "commentCount": 18,
+   "daily_avg_views": 1927,
+   "engagement_rate": 1.356,
+   "days_elapsed": 29.51,
+   "freshness": "15~90일",
+   "channel_subs": 925000,
+   "perf_vs_channel": 0.06,
+   "tags": [
+    "영어",
+    "영어공부",
+    "영어회화",
+    "영어발음",
+    "영어발성",
+    "영어 잘하는법",
+    "영어 공부법",
+    "영어 듣기",
+    "영어 쉐도잉",
+    "영어공부혼자하기",
+    "화상영어",
+    "영어회화학원",
+    "영어문장",
+    "영단어",
+    "영어로",
+    "왕초보영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "화",
+   "hour_kst": 20,
+   "slots": {
+    "num": 50,
+    "source": [
+     "미드",
+     "영화"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "귀 트임",
+     "영어식 사고"
+    ],
+    "hook": [
+     "금지·반전형",
+     "명령형",
+     "질문형"
+    ],
+    "freq": [
+     "최다 출현"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "ㅣ",
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "~50",
+   "combo": "①~50 + ②미드+영화 + ③없음 + ⑤금지·반전형+명령형+질문형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 36,
+   "videoId": "-_rC-ZTx8KM",
+   "title": "왕초보 영어회화 100문장 따라 말하기｜짧게 시작해 길게 말하기, 왕초보·시니어도 입이 트여요 (한글 발음 포함)",
+   "channelTitle": "말트영어(기초&여행&생활영어)",
+   "channelId": "UC0eZuKTP1pcMIENI3fqwN3g",
+   "publishedAt": "2026-09-27T21:00:34Z",
+   "duration_sec": 4308,
+   "duration_bucket": "1~3시간",
+   "viewCount": 55768,
+   "likeCount": 723,
+   "commentCount": 9,
+   "daily_avg_views": 844,
+   "engagement_rate": 1.313,
+   "days_elapsed": 66.09,
+   "freshness": "15~90일",
+   "channel_subs": 163000,
+   "perf_vs_channel": 0.34,
+   "tags": [
+    "영어",
+    "영어회화",
+    "영어단어",
+    "영어기초",
+    "초보영어",
+    "왕초보영어",
+    "영어독학",
+    "영어공부",
+    "영어듣기",
+    "영어루틴",
+    "생활영어",
+    "매일영어",
+    "영어기초배우기",
+    "쉬운영어",
+    "english",
+    "시니어영어",
+    "기초영어",
+    "영어잘하는법",
+    "영어뉴스",
+    "영어미드",
+    "영어쉐도잉",
+    "애기영어",
+    "English",
+    "dailyenglish",
+    "englishlearning",
+    "englishforbeginners",
+    "englishspeaking",
+    "영어인강",
+    "영어문법",
+    "영어무료",
+    "영어자격증",
+    "영어귀뚫기",
+    "영어회화첫걸음",
+    "미국유학공부",
+    "미국여행공부",
+    "영어첫시작",
+    "40대영어",
+    "50대영어",
+    "60대영어",
+    "70대영어",
+    "80대영어",
+    "영어학원",
+    "말트영어",
+    "귀가뚫리는영어",
+    "입이트이는영어",
+    "말이트이는영어",
+    "영어라디오",
+    "영어팟캐스트",
+    "틀어놓는영어",
+    "영어듣기연습",
+    "영어시험",
+    "토익",
+    "영어강사",
+    "영어선생님",
+    "무료영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "월",
+   "hour_kst": 6,
+   "slots": {
+    "num": 100,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "쉐도잉"
+    ],
+    "effect": [
+     "말문 트임"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "왕초보",
+     "성인·시니어"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "｜",
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②없음 + ③쉐도잉 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 37,
+   "videoId": "wCOeH1WgCWM",
+   "title": "왕초보도 꿈에서 영어가 술술~ 스몰토크 50문장ㅣPDF 무료 다운",
+   "channelTitle": "주아쌤_소리튠영어",
+   "channelId": "UCokUZClKh1ZK0TjJgxVK5-g",
+   "publishedAt": "2026-11-29T09:30:03Z",
+   "duration_sec": 1803,
+   "duration_bucket": "30~60분",
+   "viewCount": 55394,
+   "likeCount": 629,
+   "commentCount": 8,
+   "daily_avg_views": 15519,
+   "engagement_rate": 1.15,
+   "days_elapsed": 3.57,
+   "freshness": "14일 이내",
+   "channel_subs": 925000,
+   "perf_vs_channel": 0.06,
+   "tags": [
+    "영어",
+    "영어공부",
+    "영어회화",
+    "영어발음",
+    "영어발성",
+    "영어 잘하는법",
+    "영어 공부법",
+    "영어 듣기",
+    "영어 쉐도잉",
+    "영어공부혼자하기",
+    "화상영어",
+    "영어회화학원",
+    "영어문장",
+    "영단어",
+    "영어로",
+    "왕초보영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "일",
+   "hour_kst": 18,
+   "slots": {
+    "num": 50,
+    "source": [
+     "생활·일상"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "말문 트임"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "왕초보"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "ㅣ",
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": true,
+     "hook_front": false
+    }
+   },
+   "num_bin": "~50",
+   "combo": "①~50 + ②생활·일상 + ③없음 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 38,
+   "videoId": "ehXKVDWm77s",
+   "title": "돈 들이지 않고 영어공부하기 영어회화 100문장 | 생활영어 |영어회화100일의기적 📌영어문장다운로드",
+   "channelTitle": "10분영어",
+   "channelId": "UC6fZ02H87mj5GqMM7X9UQIQ",
+   "publishedAt": "2026-11-04T22:00:28Z",
+   "duration_sec": 4375,
+   "duration_bucket": "1~3시간",
+   "viewCount": 51553,
+   "likeCount": 591,
+   "commentCount": 7,
+   "daily_avg_views": 1838,
+   "engagement_rate": 1.16,
+   "days_elapsed": 28.05,
+   "freshness": "15~90일",
+   "channel_subs": 115000,
+   "perf_vs_channel": 0.45,
+   "tags": [
+    "엄마표영어",
+    "영어회화",
+    "영어회화배우기",
+    "초급영어배우기",
+    "영어듣기",
+    "영어쉐도잉",
+    "영어기초",
+    "영어반복",
+    "시니어영어",
+    "영어단어",
+    "여행영어",
+    "필수영단어",
+    "기초영어",
+    "퇴근길영어",
+    "쉬운영어",
+    "반복영어",
+    "10분영어",
+    "쉬운영어듣기",
+    "생활영어듣기",
+    "영어공부",
+    "출근길영어",
+    "50대영어공부",
+    "60대영어공부",
+    "70대영어공부",
+    "쉽게배우는영어",
+    "왕초보영어",
+    "하루10분영어",
+    "실생활영어",
+    "영어치매예방",
+    "영어",
+    "처음배우는영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "목",
+   "hour_kst": 7,
+   "slots": {
+    "num": 100,
+    "source": [
+     "생활·일상"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "금지·반전형"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": false,
+     "emoji": true,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②생활·일상 + ③없음 + ⑤금지·반전형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 39,
+   "videoId": "TdXy3DU2gU4",
+   "title": "매일 쓰는 영어 표현! '꼭 알아야 할 300문장' 쉽지만 막상 잘 못 쓰는 진짜 일상 표현 (구동사)! 영어흘려듣기 | 쉬운영어 | 왕초보영어| 기초영어회화 | 영어반복듣기",
+   "channelTitle": "선샤인스쿨 - 영어  Sunshine School",
+   "channelId": "UC3NRgqFNR51OU7-kckFWVrA",
+   "publishedAt": "2026-11-08T21:25:07Z",
+   "duration_sec": 6360,
+   "duration_bucket": "1~3시간",
+   "viewCount": 50622,
+   "likeCount": 821,
+   "commentCount": 9,
+   "daily_avg_views": 2103,
+   "engagement_rate": 1.64,
+   "days_elapsed": 24.07,
+   "freshness": "15~90일",
+   "channel_subs": 126000,
+   "perf_vs_channel": 0.4,
+   "tags": [
+    "쉬운영어",
+    "영어반복듣기",
+    "영어듣기",
+    "영어공부",
+    "영어회화",
+    "영어단어암기",
+    "영어쉐도잉",
+    "쉬운영어공부",
+    "영어단어",
+    "중년영어",
+    "시니어영어",
+    "엄마영어",
+    "아빠영어",
+    "왕초보영어탈출",
+    "생활영어",
+    "기초영어단어",
+    "기초동사",
+    "수면영어",
+    "영어로잠들기",
+    "기초영어회화",
+    "왕초보영어",
+    "선샤인스쿨",
+    "성인영어",
+    "영어",
+    "영어흘려듣기",
+    "영어자동암기",
+    "30대영어",
+    "40대영어",
+    "50대영어",
+    "60대영어",
+    "기초필수단어",
+    "필수영어단어",
+    "늦은배움영어",
+    "친절한영어",
+    "친절한 영어학교",
+    "생활영어회화",
+    "영어단어장",
+    "영어단어장100",
+    "영어단어1000",
+    "왕초보영어단어",
+    "왕초보영어회화",
+    "출근길영어",
+    "퇴근길영어",
+    "힐링영어",
+    "영어연속듣기",
+    "필수동사",
+    "기초영어단어1000",
+    "왕초보영어단어1000",
+    "영어단어 500개",
+    "step by step 영어공부",
+    "easy english",
+    "하루영어회화",
+    "1일1영어",
+    "English vocabulary",
+    "learn english",
+    "왕초보영어독학",
+    "왕초보영어4070",
+    "미국7살수준영어",
+    "원어민생활영어",
+    "매일영어",
+    "영어기초동사",
+    "영어기본동사",
+    "미국인이 매일쓰는 영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "월",
+   "hour_kst": 6,
+   "slots": {
+    "num": 300,
+    "source": [
+     "생활·일상"
+    ],
+    "mode": [
+     "흘려듣기",
+     "반복듣기"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "필수",
+     "매일 쓰는"
+    ],
+    "level": [
+     "왕초보"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "300~999",
+   "combo": "①300~999 + ②생활·일상 + ③흘려듣기+반복듣기 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 40,
+   "videoId": "VsrFhPDuym8",
+   "title": "296.[🇺🇸영어회화 100문장] 외국인만 보면 얼음 단번에 깨는 영어| 영어회화100일의기적 | 생활영어 📌 PDF파일 무료제공",
+   "channelTitle": "10분영어",
+   "channelId": "UC6fZ02H87mj5GqMM7X9UQIQ",
+   "publishedAt": "2026-11-25T22:00:16Z",
+   "duration_sec": 4550,
+   "duration_bucket": "1~3시간",
+   "viewCount": 48178,
+   "likeCount": 470,
+   "commentCount": 12,
+   "daily_avg_views": 6835,
+   "engagement_rate": 1.0,
+   "days_elapsed": 7.05,
+   "freshness": "14일 이내",
+   "channel_subs": 115000,
+   "perf_vs_channel": 0.42,
+   "tags": [
+    "엄마표영어",
+    "영어회화",
+    "영어회화배우기",
+    "초급영어배우기",
+    "영어듣기",
+    "영어쉐도잉",
+    "영어기초",
+    "영어반복",
+    "시니어영어",
+    "영어단어",
+    "여행영어",
+    "필수영단어",
+    "기초영어",
+    "퇴근길영어",
+    "쉬운영어",
+    "반복영어",
+    "10분영어",
+    "쉬운영어듣기",
+    "생활영어듣기",
+    "영어공부",
+    "출근길영어",
+    "50대영어공부",
+    "60대영어공부",
+    "70대영어공부",
+    "쉽게배우는영어",
+    "왕초보영어",
+    "하루10분영어",
+    "실생활영어",
+    "영어치매예방",
+    "영어",
+    "처음배우는영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "목",
+   "hour_kst": 7,
+   "slots": {
+    "num": 100,
+    "source": [
+     "생활·일상"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": true,
+     "emoji": true,
+     "upper_latin": true,
+     "hook_front": false
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②생활·일상 + ③없음 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 41,
+   "videoId": "y0InSpcRVOg",
+   "title": "279.[🇺🇸영어회화 100문장]  알면 계속 쓰는 영어 진짜 많이 씁니다 📌 PDF파일 무료제공 |영어회화100일의기적",
+   "channelTitle": "10분영어",
+   "channelId": "UC6fZ02H87mj5GqMM7X9UQIQ",
+   "publishedAt": "2026-09-27T22:00:14Z",
+   "duration_sec": 4462,
+   "duration_bucket": "1~3시간",
+   "viewCount": 47757,
+   "likeCount": 571,
+   "commentCount": 24,
+   "daily_avg_views": 723,
+   "engagement_rate": 1.246,
+   "days_elapsed": 66.05,
+   "freshness": "15~90일",
+   "channel_subs": 115000,
+   "perf_vs_channel": 0.42,
+   "tags": [
+    "엄마표영어",
+    "영어회화",
+    "영어회화배우기",
+    "초급영어배우기",
+    "영어듣기",
+    "영어쉐도잉",
+    "영어기초",
+    "영어반복",
+    "시니어영어",
+    "영어단어",
+    "여행영어",
+    "필수영단어",
+    "기초영어",
+    "퇴근길영어",
+    "쉬운영어",
+    "반복영어",
+    "10분영어",
+    "쉬운영어듣기",
+    "생활영어듣기",
+    "영어공부",
+    "출근길영어",
+    "50대영어공부",
+    "60대영어공부",
+    "70대영어공부",
+    "쉽게배우는영어",
+    "왕초보영어",
+    "하루10분영어",
+    "실생활영어",
+    "영어치매예방",
+    "영어",
+    "처음배우는영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "월",
+   "hour_kst": 7,
+   "slots": {
+    "num": 100,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "진짜 쓰는"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": true,
+     "emoji": true,
+     "upper_latin": true,
+     "hook_front": false
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②없음 + ③없음 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 42,
+   "videoId": "hey-GVKRwYM",
+   "title": "현대문학사상 가장 강렬한 첫문장, 영화는 어땠을까? 📖💥🔫| 《이방인》 감상 리뷰",
+   "channelTitle": "파인의 취향",
+   "channelId": "UC6P0oaOpEFXwHigGCAgGWiw",
+   "publishedAt": "2026-10-08T09:00:00Z",
+   "duration_sec": 1001,
+   "duration_bucket": "10~30분",
+   "viewCount": 47025,
+   "likeCount": 260,
+   "commentCount": 26,
+   "daily_avg_views": 846,
+   "engagement_rate": 0.608,
+   "days_elapsed": 55.59,
+   "freshness": "15~90일",
+   "channel_subs": 391,
+   "perf_vs_channel": 120.27,
+   "tags": [],
+   "categoryId": "1",
+   "defaultLanguage": "ko",
+   "weekday_kst": "목",
+   "hour_kst": 18,
+   "slots": {
+    "num": null,
+    "source": [
+     "영화"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "질문형"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": false,
+     "emoji": true,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "없음",
+   "combo": "①없음 + ②영화 + ③없음 + ⑤질문형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 43,
+   "videoId": "Peo_PTjpL30",
+   "title": "영어는 쉽게 배워야 / 쉽게 말합니다 / 기초 영어 문장 / Bones English",
+   "channelTitle": "본즈 영어",
+   "channelId": "UCMEwjiagAaxOBJyyGNUGERw",
+   "publishedAt": "2026-11-17T22:00:13Z",
+   "duration_sec": 1791,
+   "duration_bucket": "10~30분",
+   "viewCount": 46147,
+   "likeCount": 961,
+   "commentCount": 40,
+   "daily_avg_views": 3067,
+   "engagement_rate": 2.169,
+   "days_elapsed": 15.05,
+   "freshness": "15~90일",
+   "channel_subs": 259000,
+   "perf_vs_channel": 0.18,
+   "tags": [],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "수",
+   "hour_kst": 7,
+   "slots": {
+    "num": null,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "기초"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "/",
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "없음",
+   "combo": "①없음 + ②없음 + ③없음 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 44,
+   "videoId": "sHj4FcKPcPs",
+   "title": "[6시간 반복] 자면서 외우는 오픽 말하기 연습 1000문장 | 틀어만 두세요 | OPIc!갓생!",
+   "channelTitle": "HelloWoongs",
+   "channelId": "UCUpgPGqDbwWP22ztT9wq2bw",
+   "publishedAt": "2026-10-17T10:00:43Z",
+   "duration_sec": 23086,
+   "duration_bucket": "3시간+",
+   "viewCount": 42581,
+   "likeCount": 829,
+   "commentCount": 23,
+   "daily_avg_views": 915,
+   "engagement_rate": 2.001,
+   "days_elapsed": 46.55,
+   "freshness": "15~90일",
+   "channel_subs": 15100,
+   "perf_vs_channel": 2.82,
+   "tags": [
+    "HelloWoongs",
+    "OPIc",
+    "OPIc speaking practice",
+    "OPIc!갓생!",
+    "영어 말하기",
+    "영어 말하기 시험",
+    "영어 반복 듣기",
+    "영어 쉐도잉",
+    "영어 흘려듣기",
+    "영어회화",
+    "영어회화 1000문장",
+    "오픽",
+    "오픽 AL",
+    "오픽 IH",
+    "오픽 공부",
+    "오픽 답변",
+    "오픽 독학",
+    "오픽 돌발",
+    "오픽 롤플레이",
+    "오픽 말하기",
+    "오픽 자기소개",
+    "오픽 표현",
+    "자면서 듣는 영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "토",
+   "hour_kst": 19,
+   "slots": {
+    "num": 1000,
+    "source": [
+     "시험(오픽)"
+    ],
+    "mode": [
+     "틀어두기",
+     "반복듣기",
+     "통째로 외우기"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": "6시간",
+    "structure": {
+     "separator": "|",
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": true,
+     "hook_front": true
+    }
+   },
+   "num_bin": "1000+",
+   "combo": "①1000+ + ②시험(오픽) + ③틀어두기+반복듣기+통째로 외우기 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 45,
+   "videoId": "dH2UTJzYFT8",
+   "title": "기초 여행영어 50문장 | 이 패턴만 알아도 영어로 대화 가능! | 한글 발음 포함 | 여행영어 패턴 2탄",
+   "channelTitle": "왕초보 영어학교",
+   "channelId": "UC5tkGLO0GpglCOtkY_GJGpA",
+   "publishedAt": "2026-09-14T21:00:18Z",
+   "duration_sec": 1967,
+   "duration_bucket": "30~60분",
+   "viewCount": 41637,
+   "likeCount": 450,
+   "commentCount": 9,
+   "daily_avg_views": 526,
+   "engagement_rate": 1.102,
+   "days_elapsed": 79.09,
+   "freshness": "15~90일",
+   "channel_subs": 31100,
+   "perf_vs_channel": 1.34,
+   "tags": [],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "화",
+   "hour_kst": 6,
+   "slots": {
+    "num": 50,
+    "source": [
+     "여행"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "기초"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "~50",
+   "combo": "①~50 + ②여행 + ③없음 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 46,
+   "videoId": "mBAy0Aw6twc",
+   "title": "왕초보 영어회화 100문장｜은행·미용실·동네에서 볼일 볼 때 꼭 쓰는 생활영어 (한글 발음 포함)",
+   "channelTitle": "말트영어(기초&여행&생활영어)",
+   "channelId": "UC0eZuKTP1pcMIENI3fqwN3g",
+   "publishedAt": "2026-11-01T21:00:39Z",
+   "duration_sec": 4077,
+   "duration_bucket": "1~3시간",
+   "viewCount": 41417,
+   "likeCount": 495,
+   "commentCount": 2,
+   "daily_avg_views": 1332,
+   "engagement_rate": 1.2,
+   "days_elapsed": 31.09,
+   "freshness": "15~90일",
+   "channel_subs": 163000,
+   "perf_vs_channel": 0.25,
+   "tags": [
+    "영어",
+    "영어회화",
+    "영어단어",
+    "영어기초",
+    "초보영어",
+    "왕초보영어",
+    "영어독학",
+    "영어공부",
+    "영어듣기",
+    "영어루틴",
+    "생활영어",
+    "매일영어",
+    "영어기초배우기",
+    "쉬운영어",
+    "english",
+    "시니어영어",
+    "기초영어",
+    "영어잘하는법",
+    "영어뉴스",
+    "영어미드",
+    "영어쉐도잉",
+    "애기영어",
+    "English",
+    "dailyenglish",
+    "englishlearning",
+    "englishforbeginners",
+    "englishspeaking",
+    "영어인강",
+    "영어문법",
+    "영어무료",
+    "영어자격증",
+    "영어귀뚫기",
+    "영어회화첫걸음",
+    "미국유학공부",
+    "미국여행공부",
+    "영어첫시작",
+    "40대영어",
+    "50대영어",
+    "60대영어",
+    "70대영어",
+    "80대영어",
+    "영어학원",
+    "말트영어",
+    "귀가뚫리는영어",
+    "입이트이는영어",
+    "말이트이는영어",
+    "영어라디오",
+    "영어팟캐스트",
+    "틀어놓는영어",
+    "영어듣기연습",
+    "영어시험",
+    "토익",
+    "영어강사",
+    "영어선생님",
+    "무료영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "월",
+   "hour_kst": 6,
+   "slots": {
+    "num": 100,
+    "source": [
+     "생활·일상"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "왕초보"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "｜",
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②생활·일상 + ③없음 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 47,
+   "videoId": "ofBe4GV_8fY",
+   "title": "[1시간 50분 흘려듣기] 늦게 시작한 영어도 이 200문장이면 충분합니다",
+   "channelTitle": "들려야 말하는 영어",
+   "channelId": "UCQJEHG7bAaZGyoJgHvKhJuQ",
+   "publishedAt": "2026-11-22T10:00:31Z",
+   "duration_sec": 6599,
+   "duration_bucket": "1~3시간",
+   "viewCount": 39375,
+   "likeCount": 740,
+   "commentCount": 31,
+   "daily_avg_views": 3733,
+   "engagement_rate": 1.958,
+   "days_elapsed": 10.55,
+   "freshness": "14일 이내",
+   "channel_subs": 17900,
+   "perf_vs_channel": 2.2,
+   "tags": [],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "일",
+   "hour_kst": 19,
+   "slots": {
+    "num": 200,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "흘려듣기"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "확신형"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "성인·시니어"
+    ],
+    "runtime_in_title": "1시간 50분",
+    "structure": {
+     "separator": null,
+     "bracket": true,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": true
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②없음 + ③흘려듣기 + ⑤확신형",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 48,
+   "videoId": "5QYpWTByNJc",
+   "title": "286.[🇺🇸영어회화 100문장]  이것만은 꼭 평생쓰는 영어 | 영어회화100일의기적 | 생활영어 📌 PDF파일 무료제공",
+   "channelTitle": "10분영어",
+   "channelId": "UC6fZ02H87mj5GqMM7X9UQIQ",
+   "publishedAt": "2026-10-21T22:00:12Z",
+   "duration_sec": 8780,
+   "duration_bucket": "1~3시간",
+   "viewCount": 39192,
+   "likeCount": 514,
+   "commentCount": 11,
+   "daily_avg_views": 932,
+   "engagement_rate": 1.34,
+   "days_elapsed": 42.05,
+   "freshness": "15~90일",
+   "channel_subs": 115000,
+   "perf_vs_channel": 0.34,
+   "tags": [
+    "엄마표영어",
+    "영어회화",
+    "영어회화배우기",
+    "초급영어배우기",
+    "영어듣기",
+    "영어쉐도잉",
+    "영어기초",
+    "영어반복",
+    "시니어영어",
+    "영어단어",
+    "여행영어",
+    "필수영단어",
+    "기초영어",
+    "퇴근길영어",
+    "쉬운영어",
+    "반복영어",
+    "10분영어",
+    "쉬운영어듣기",
+    "생활영어듣기",
+    "영어공부",
+    "출근길영어",
+    "50대영어공부",
+    "60대영어공부",
+    "70대영어공부",
+    "쉽게배우는영어",
+    "왕초보영어",
+    "하루10분영어",
+    "실생활영어",
+    "영어치매예방",
+    "영어",
+    "처음배우는영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "목",
+   "hour_kst": 7,
+   "slots": {
+    "num": 100,
+    "source": [
+     "생활·일상"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "매일 쓰는"
+    ],
+    "level": [
+     "없음"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": true,
+     "emoji": true,
+     "upper_latin": true,
+     "hook_front": false
+    }
+   },
+   "num_bin": "100~299",
+   "combo": "①100~299 + ②생활·일상 + ③없음 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 49,
+   "videoId": "h33hepye100",
+   "title": "자면서 듣는 기초영어회화 500문장 | 원어민이 진짜 매일 쓰는 일상 영어 흘려듣기 | 듣다보면 자동 암기",
+   "channelTitle": "Jim's Language TV",
+   "channelId": "UCdEmqNSAtwKAFkSLNZbqIyQ",
+   "publishedAt": "2026-11-12T12:00:02Z",
+   "duration_sec": 11649,
+   "duration_bucket": "3시간+",
+   "viewCount": 38810,
+   "likeCount": 306,
+   "commentCount": 16,
+   "daily_avg_views": 1896,
+   "engagement_rate": 0.83,
+   "days_elapsed": 20.47,
+   "freshness": "15~90일",
+   "channel_subs": 203000,
+   "perf_vs_channel": 0.19,
+   "tags": [
+    "영어회화",
+    "쉬운영어",
+    "생활영어",
+    "영어듣기",
+    "매일영어",
+    "왕초보영어",
+    "영어공부혼자하기",
+    "영어공부",
+    "Jim's language",
+    "수면영어",
+    "영어듣기연습",
+    "기초영어",
+    "영어독학",
+    "기초영어회화",
+    "흘려듣기",
+    "영어"
+   ],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "목",
+   "hour_kst": 21,
+   "slots": {
+    "num": 500,
+    "source": [
+     "원어민",
+     "생활·일상"
+    ],
+    "mode": [
+     "흘려듣기",
+     "통째로 외우기"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "매일 쓰는",
+     "진짜 쓰는"
+    ],
+    "level": [
+     "기초"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "|",
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "300~999",
+   "combo": "①300~999 + ②원어민+생활·일상 + ③흘려듣기+통째로 외우기 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  },
+  {
+   "rank": 50,
+   "videoId": "HRdk_fyD4Ns",
+   "title": "영작&회화 / 기초 영어 문장 만들기 / 쉽게 배웁니다 / Bones English",
+   "channelTitle": "본즈 영어",
+   "channelId": "UCMEwjiagAaxOBJyyGNUGERw",
+   "publishedAt": "2026-10-01T12:37:47Z",
+   "duration_sec": 3008,
+   "duration_bucket": "30~60분",
+   "viewCount": 38628,
+   "likeCount": 1126,
+   "commentCount": 31,
+   "daily_avg_views": 619,
+   "engagement_rate": 2.995,
+   "days_elapsed": 62.44,
+   "freshness": "15~90일",
+   "channel_subs": 259000,
+   "perf_vs_channel": 0.15,
+   "tags": [],
+   "categoryId": "27",
+   "defaultLanguage": "ko",
+   "weekday_kst": "목",
+   "hour_kst": 21,
+   "slots": {
+    "num": null,
+    "source": [
+     "없음"
+    ],
+    "mode": [
+     "없음"
+    ],
+    "effect": [
+     "없음"
+    ],
+    "hook": [
+     "없음"
+    ],
+    "freq": [
+     "없음"
+    ],
+    "level": [
+     "기초"
+    ],
+    "runtime_in_title": null,
+    "structure": {
+     "separator": "/",
+     "bracket": false,
+     "emoji": false,
+     "upper_latin": false,
+     "hook_front": false
+    }
+   },
+   "num_bin": "없음",
+   "combo": "①없음 + ②없음 + ③없음 + ⑤없음",
+   "prev_rank": null,
+   "rank_change": "신규"
+  }
+ ],
+ "slot_tables": {
+  "num": [
+   {
+    "value": "100",
+    "n": 17,
+    "avg_views": 89594,
+    "median_views": 69727,
+    "avg_eng": 1.33
+   },
+   {
+    "value": "없음",
+    "n": 10,
+    "avg_views": 70648,
+    "median_views": 61234,
+    "avg_eng": 1.53
+   },
+   {
+    "value": "50",
+    "n": 7,
+    "avg_views": 63846,
+    "median_views": 61041,
+    "avg_eng": 1.08
+   },
+   {
+    "value": "1000",
+    "n": 3,
+    "avg_views": 137595,
+    "median_views": 161504,
+    "avg_eng": 1.35
+   },
+   {
+    "value": "200",
+    "n": 2,
+    "avg_views": 138864,
+    "median_views": 138864,
+    "avg_eng": 1.71
+   },
+   {
+    "value": "300",
+    "n": 2,
+    "avg_views": 143320,
+    "median_views": 143320,
+    "avg_eng": 1.48
+   },
+   {
+    "value": "500",
+    "n": 2,
+    "avg_views": 73755,
+    "median_views": 73755,
+    "avg_eng": 1.25
+   },
+   {
+    "value": "180",
+    "n": 1,
+    "avg_views": 588431,
+    "median_views": 588431,
+    "avg_eng": 0.87
+   },
+   {
+    "value": "10",
+    "n": 1,
+    "avg_views": 292126,
+    "median_views": 292126,
+    "avg_eng": 0.66
+   },
+   {
+    "value": "40",
+    "n": 1,
+    "avg_views": 157215,
+    "median_views": 157215,
+    "avg_eng": 1.31
+   },
+   {
+    "value": "490",
+    "n": 1,
+    "avg_views": 97640,
+    "median_views": 97640,
+    "avg_eng": 1.75
+   },
+   {
+    "value": "150",
+    "n": 1,
+    "avg_views": 93460,
+    "median_views": 93460,
+    "avg_eng": 1.37
+   },
+   {
+    "value": "60",
+    "n": 1,
+    "avg_views": 62375,
+    "median_views": 62375,
+    "avg_eng": 0.92
+   },
+   {
+    "value": "30",
+    "n": 1,
+    "avg_views": 60289,
+    "median_views": 60289,
+    "avg_eng": 2.14
+   }
+  ],
+  "source": [
+   {
+    "value": "없음",
+    "n": 21,
+    "avg_views": 115643,
+    "median_views": 74906,
+    "avg_eng": 1.55
+   },
+   {
+    "value": "생활·일상",
+    "n": 15,
+    "avg_views": 69962,
+    "median_views": 58304,
+    "avg_eng": 1.14
+   },
+   {
+    "value": "원어민",
+    "n": 8,
+    "avg_views": 145309,
+    "median_views": 136994,
+    "avg_eng": 1.22
+   },
+   {
+    "value": "영화",
+    "n": 4,
+    "avg_views": 100590,
+    "median_views": 59658,
+    "avg_eng": 1.11
+   },
+   {
+    "value": "미드",
+    "n": 3,
+    "avg_views": 135123,
+    "median_views": 112485,
+    "avg_eng": 1.24
+   },
+   {
+    "value": "시험(오픽)",
+    "n": 2,
+    "avg_views": 94255,
+    "median_views": 94255,
+    "avg_eng": 1.74
+   },
+   {
+    "value": "여행",
+    "n": 2,
+    "avg_views": 84468,
+    "median_views": 84468,
+    "avg_eng": 1.04
+   }
+  ],
+  "mode": [
+   {
+    "value": "없음",
+    "n": 27,
+    "avg_views": 74547,
+    "median_views": 60014,
+    "avg_eng": 1.32
+   },
+   {
+    "value": "틀어두기",
+    "n": 10,
+    "avg_views": 190680,
+    "median_views": 175544,
+    "avg_eng": 1.37
+   },
+   {
+    "value": "흘려듣기",
+    "n": 7,
+    "avg_views": 150519,
+    "median_views": 81538,
+    "avg_eng": 1.37
+   },
+   {
+    "value": "몰아보기",
+    "n": 5,
+    "avg_views": 133800,
+    "median_views": 129150,
+    "avg_eng": 1.38
+   },
+   {
+    "value": "반복듣기",
+    "n": 5,
+    "avg_views": 60424,
+    "median_views": 62453,
+    "avg_eng": 1.68
+   },
+   {
+    "value": "통째로 외우기",
+    "n": 3,
+    "avg_views": 223274,
+    "median_views": 42581,
+    "avg_eng": 1.23
+   },
+   {
+    "value": "쉐도잉",
+    "n": 3,
+    "avg_views": 76431,
+    "median_views": 61041,
+    "avg_eng": 1.21
+   }
+  ],
+  "effect": [
+   {
+    "value": "없음",
+    "n": 36,
+    "avg_views": 110168,
+    "median_views": 68976,
+    "avg_eng": 1.4
+   },
+   {
+    "value": "말문 트임",
+    "n": 8,
+    "avg_views": 88782,
+    "median_views": 87499,
+    "avg_eng": 1.31
+   },
+   {
+    "value": "귀 트임",
+    "n": 6,
+    "avg_views": 79401,
+    "median_views": 62414,
+    "avg_eng": 1.09
+   },
+   {
+    "value": "영어식 사고",
+    "n": 3,
+    "avg_views": 64715,
+    "median_views": 62375,
+    "avg_eng": 1.13
+   },
+   {
+    "value": "원어민처럼",
+    "n": 2,
+    "avg_views": 136994,
+    "median_views": 136994,
+    "avg_eng": 0.97
+   }
+  ],
+  "hook": [
+   {
+    "value": "없음",
+    "n": 24,
+    "avg_views": 83026,
+    "median_views": 57036,
+    "avg_eng": 1.39
+   },
+   {
+    "value": "명령형",
+    "n": 15,
+    "avg_views": 108466,
+    "median_views": 88448,
+    "avg_eng": 1.37
+   },
+   {
+    "value": "확신형",
+    "n": 9,
+    "avg_views": 191174,
+    "median_views": 157215,
+    "avg_eng": 1.48
+   },
+   {
+    "value": "금지·반전형",
+    "n": 9,
+    "avg_views": 100441,
+    "median_views": 62375,
+    "avg_eng": 1.28
+   },
+   {
+    "value": "질문형",
+    "n": 6,
+    "avg_views": 63943,
+    "median_views": 66760,
+    "avg_eng": 1.11
+   }
+  ],
+  "freq": [
+   {
+    "value": "없음",
+    "n": 28,
+    "avg_views": 104424,
+    "median_views": 65300,
+    "avg_eng": 1.38
+   },
+   {
+    "value": "필수",
+    "n": 13,
+    "avg_views": 102147,
+    "median_views": 93460,
+    "avg_eng": 1.36
+   },
+   {
+    "value": "매일 쓰는",
+    "n": 8,
+    "avg_views": 103830,
+    "median_views": 60528,
+    "avg_eng": 1.37
+   },
+   {
+    "value": "최다 출현",
+    "n": 3,
+    "avg_views": 117724,
+    "median_views": 60289,
+    "avg_eng": 1.61
+   },
+   {
+    "value": "진짜 쓰는",
+    "n": 3,
+    "avg_views": 71289,
+    "median_views": 47757,
+    "avg_eng": 1.02
+   }
+  ],
+  "level": [
+   {
+    "value": "왕초보",
+    "n": 20,
+    "avg_views": 116541,
+    "median_views": 76120,
+    "avg_eng": 1.25
+   },
+   {
+    "value": "없음",
+    "n": 19,
+    "avg_views": 110832,
+    "median_views": 62453,
+    "avg_eng": 1.28
+   },
+   {
+    "value": "성인·시니어",
+    "n": 7,
+    "avg_views": 152684,
+    "median_views": 78238,
+    "avg_eng": 1.46
+   },
+   {
+    "value": "기초",
+    "n": 7,
+    "avg_views": 54600,
+    "median_views": 46147,
+    "avg_eng": 1.84
+   },
+   {
+    "value": "중고급",
+    "n": 2,
+    "avg_views": 68640,
+    "median_views": 68640,
+    "avg_eng": 1.01
+   }
+  ],
+  "runtime_in_title": [
+   {
+    "value": "있음",
+    "n": 6,
+    "avg_views": 201980,
+    "median_views": 151572,
+    "avg_eng": 1.51
+   },
+   {
+    "value": "없음",
+    "n": 44,
+    "avg_views": 89564,
+    "median_views": 66760,
+    "avg_eng": 1.33
+   }
+  ],
+  "structure": [
+   {
+    "value": "구분자 있음",
+    "n": 38,
+    "avg_views": 93447,
+    "median_views": 61708,
+    "avg_eng": 1.3
+   },
+   {
+    "value": "훅 앞",
+    "n": 19,
+    "avg_views": 140294,
+    "median_views": 93460,
+    "avg_eng": 1.4
+   },
+   {
+    "value": "구분자 없음",
+    "n": 12,
+    "avg_views": 133477,
+    "median_views": 118000,
+    "avg_eng": 1.52
+   },
+   {
+    "value": "훅 뒤/없음",
+    "n": 31,
+    "avg_views": 80229,
+    "median_views": 62375,
+    "avg_eng": 1.32
+   },
+   {
+    "value": "괄호 사용",
+    "n": 27,
+    "avg_views": 85500,
+    "median_views": 69727,
+    "avg_eng": 1.35
+   },
+   {
+    "value": "이모지 사용",
+    "n": 7,
+    "avg_views": 72123,
+    "median_views": 48178,
+    "avg_eng": 1.09
+   },
+   {
+    "value": "영문 대문자",
+    "n": 9,
+    "avg_views": 76056,
+    "median_views": 55394,
+    "avg_eng": 1.36
+   }
+  ]
+ },
+ "num_bins": [
+  {
+   "bin": "~50",
+   "n": 10,
+   "avg_views": 95656,
+   "median_views": 63168,
+   "avg_eng": 1.17
+  },
+  {
+   "bin": "51~99",
+   "n": 1,
+   "avg_views": 62375,
+   "median_views": 62375,
+   "avg_eng": 0.92
+  },
+  {
+   "bin": "100~299",
+   "n": 21,
+   "avg_views": 118225,
+   "median_views": 74001,
+   "avg_eng": 1.35
+  },
+  {
+   "bin": "300~999",
+   "n": 5,
+   "avg_views": 106358,
+   "median_views": 97640,
+   "avg_eng": 1.44
+  },
+  {
+   "bin": "1000+",
+   "n": 3,
+   "avg_views": 137595,
+   "median_views": 161504,
+   "avg_eng": 1.35
+  },
+  {
+   "bin": "없음",
+   "n": 10,
+   "avg_views": 70648,
+   "median_views": 61234,
+   "avg_eng": 1.53
+  }
+ ],
+ "combos_top5": [
+  {
+   "combo": "①100~299 + ②생활·일상 + ③없음 + ⑤없음",
+   "n": 5,
+   "avg_views": 51364,
+   "median_views": 48178,
+   "avg_eng": 1.18
+  },
+  {
+   "combo": "①~50 + ②생활·일상 + ③없음 + ⑤없음",
+   "n": 2,
+   "avg_views": 75372,
+   "median_views": 75372,
+   "avg_eng": 1.18
+  },
+  {
+   "combo": "①~50 + ②생활·일상 + ③없음 + ⑤질문형",
+   "n": 2,
+   "avg_views": 68320,
+   "median_views": 68320,
+   "avg_eng": 0.72
+  },
+  {
+   "combo": "①없음 + ②없음 + ③없음 + ⑤없음",
+   "n": 2,
+   "avg_views": 42388,
+   "median_views": 42388,
+   "avg_eng": 2.58
+  },
+  {
+   "combo": "①100~299 + ②없음 + ③틀어두기+흘려듣기+통째로 외우기 + ⑤확신형",
+   "n": 1,
+   "avg_views": 588431,
+   "median_views": 588431,
+   "avg_eng": 0.87
+  }
+ ],
+ "combos_working": [
+  {
+   "combo": "①~50 + ②생활·일상 + ③없음 + ⑤없음",
+   "n": 2,
+   "avg_views": 75372,
+   "median_views": 75372,
+   "avg_eng": 1.18
+  },
+  {
+   "combo": "①~50 + ②생활·일상 + ③없음 + ⑤질문형",
+   "n": 2,
+   "avg_views": 68320,
+   "median_views": 68320,
+   "avg_eng": 0.72
+  },
+  {
+   "combo": "①100~299 + ②생활·일상 + ③없음 + ⑤없음",
+   "n": 5,
+   "avg_views": 51364,
+   "median_views": 48178,
+   "avg_eng": 1.18
+  },
+  {
+   "combo": "①없음 + ②없음 + ③없음 + ⑤없음",
+   "n": 2,
+   "avg_views": 42388,
+   "median_views": 42388,
+   "avg_eng": 2.58
+  }
+ ],
+ "pairs": [
+  {
+   "combo": "②없음 + ③틀어두기",
+   "n": 3,
+   "avg_views": 291885,
+   "median_views": 189583,
+   "avg_eng": 1.49
+  },
+  {
+   "combo": "②없음 + ③흘려듣기",
+   "n": 4,
+   "avg_views": 220665,
+   "median_views": 127428,
+   "avg_eng": 1.47
+  },
+  {
+   "combo": "②원어민 + ③틀어두기",
+   "n": 3,
+   "avg_views": 202852,
+   "median_views": 208700,
+   "avg_eng": 1.17
+  },
+  {
+   "combo": "②영화 + ③틀어두기",
+   "n": 2,
+   "avg_views": 149236,
+   "median_views": 149236,
+   "avg_eng": 1.25
+  },
+  {
+   "combo": "②생활·일상 + ③틀어두기",
+   "n": 2,
+   "avg_views": 145119,
+   "median_views": 145119,
+   "avg_eng": 1.17
+  },
+  {
+   "combo": "②없음 + ③몰아보기",
+   "n": 3,
+   "avg_views": 96388,
+   "median_views": 97640,
+   "avg_eng": 1.29
+  },
+  {
+   "combo": "②없음 + ③없음",
+   "n": 10,
+   "avg_views": 90147,
+   "median_views": 67598,
+   "avg_eng": 1.65
+  },
+  {
+   "combo": "②여행 + ③없음",
+   "n": 2,
+   "avg_views": 84468,
+   "median_views": 84468,
+   "avg_eng": 1.04
+  }
+ ],
+ "series": [
+  {
+   "channel": "딱20 영어",
+   "items": [
+    {
+     "num": 180,
+     "title": "왕초보라면 이 영상부터 | 기초영어 180문장 틀어만 두면 저절로 외워집니다 | 시니어 1시간 흘려듣기 | 딱20영어",
+     "views": 588431,
+     "daily": 10322,
+     "in_top": true
+    },
+    {
+     "num": 300,
+     "title": "미드·영화에 제일 많이 나오는 영어 300문장 | 자막 없이 들리기 시작해요 | 틀어만 두면 입에 붙어요 | 시니어 왕초보 흘려듣기 | 딱20영어",
+     "views": 2815,
+     "daily": 110,
+     "in_top": false
+    }
+   ]
+  },
+  {
+   "channel": "주아쌤_소리튠영어",
+   "items": [
+    {
+     "num": 50,
+     "title": "영어 왕초보도 외국인과 대화가 술술~ 스몰토크 50문장ㅣPDF 무료 다운",
+     "views": 95349,
+     "daily": 1246,
+     "in_top": true
+    },
+    {
+     "num": 50,
+     "title": "긴 영어가 안 들린다면? 해석하지 말고 이렇게 들으세요.ㅣ미드/ 영화 최다 출현 50문장",
+     "views": 56864,
+     "daily": 1927,
+     "in_top": true
+    },
+    {
+     "num": 50,
+     "title": "왕초보도 꿈에서 영어가 술술~ 스몰토크 50문장ㅣPDF 무료 다운",
+     "views": 55394,
+     "daily": 15519,
+     "in_top": true
+    },
+    {
+     "num": 100,
+     "title": "해외여행에서 무조건 쓰는 기적의 100문장 [왕초보 영어회화]",
+     "views": 127300,
+     "daily": 1780,
+     "in_top": true
+    },
+    {
+     "num": 100,
+     "title": "미국 10살처럼 입 터지는 쉐도잉ㅣPDF 무료 다운ㅣ미드보다 재밌는 업 (up) 100문장",
+     "views": 112485,
+     "daily": 8328,
+     "in_top": true
+    },
+    {
+     "num": 150,
+     "title": "암기 없이도 제대로 입 터지는 필수 패턴 150문장ㅣ왕초보 영어 회화",
+     "views": 93460,
+     "daily": 1571,
+     "in_top": true
+    },
+    {
+     "num": 200,
+     "title": "원어민이 밥 먹듯 쓰는 필수 영어 회화 200문장!ㅣ2시간 연속 재생 [왕초보 영어회화]",
+     "views": 238352,
+     "daily": 3695,
+     "in_top": true
+    },
+    {
+     "num": 300,
+     "title": "외우지말고 걍 계속 틀어두십쇼. | 미드/영화 최다 출현 문장 300장면",
+     "views": 236019,
+     "daily": 4104,
+     "in_top": true
+    },
+    {
+     "num": 500,
+     "title": "원어민이 밥 먹듯 쓰는 필수 영어 회화 500문장 [왕초보 영어회화]",
+     "views": 108700,
+     "daily": 2389,
+     "in_top": true
+    },
+    {
+     "num": 500,
+     "title": "그냥 외우지말고 계속 틀어두십쇼. | 미드/영화 최다 출현 문장 500장면",
+     "views": 22529,
+     "daily": 14955,
+     "in_top": false
+    }
+   ]
+  },
+  {
+   "channel": "들려야 말하는 영어",
+   "items": [
+    {
+     "num": 40,
+     "title": "[1시간 30분 흘려듣기] 영어 대답 40문장이면 충분합니다. 60대도 질문에 바로 대답 나와요",
+     "views": 157215,
+     "daily": 5321,
+     "in_top": true
+    },
+    {
+     "num": 200,
+     "title": "[1시간 50분 흘려듣기] 늦게 시작한 영어도 이 200문장이면 충분합니다",
+     "views": 39375,
+     "daily": 3733,
+     "in_top": true
+    }
+   ]
+  },
+  {
+   "channel": "친절한 대학",
+   "items": [
+    {
+     "num": 30,
+     "title": "초보라면 무조건 알아야 하는 영어 회화 문장 30개 정리 _ 사용 횟수 압도적 1위 문장 11강",
+     "views": 60289,
+     "daily": 4304,
+     "in_top": true
+    },
+    {
+     "num": 490,
+     "title": "편하게 TV 처럼 매일 틀어 놓고 흘려 듣기만 해보세요. 그럼 영어 초보 바로 끝이 납니다. (핵심 필수 초급 영어문장 490개 엄선, 한번에 끝내기)",
+     "views": 97640,
+     "daily": 1877,
+     "in_top": true
+    }
+   ]
+  },
+  {
+   "channel": "말트영어(기초&여행&생활영어)",
+   "items": [
+    {
+     "num": 100,
+     "title": "왕초보 영어회화 기초 100문장 흘려듣기 | 틀어놓기만 해도 입에 붙는 일상 생활영어 | 왕초보·시니어 듣기 훈련 (한글 발음 포함)",
+     "views": 81538,
+     "daily": 1380,
+     "in_top": true
+    },
+    {
+     "num": 100,
+     "title": "왕초보 생활 영어회화 100문장｜저녁마다 오가는 말은 정해져 있어요, 이것만 익히세요 (한글 발음 포함)",
+     "views": 74001,
+     "daily": 850,
+     "in_top": true
+    },
+    {
+     "num": 100,
+     "title": "왕초보 영어회화 100문장｜안부부터 약속까지, 사람 만나면 주고받는 일상 대화 독학 (한글 발음 포함)",
+     "views": 69727,
+     "daily": 954,
+     "in_top": true
+    },
+    {
+     "num": 100,
+     "title": "왕초보 생활영어 회화 100문장 듣기｜하루 한 번 틀어놨더니 귀가 트였어요 (한글 발음 포함)",
+     "views": 58304,
+     "daily": 3412,
+     "in_top": true
+    },
+    {
+     "num": 100,
+     "title": "왕초보 영어회화 100문장 따라 말하기｜짧게 시작해 길게 말하기, 왕초보·시니어도 입이 트여요 (한글 발음 포함)",
+     "views": 55768,
+     "daily": 844,
+     "in_top": true
+    },
+    {
+     "num": 100,
+     "title": "왕초보 영어회화 100문장｜은행·미용실·동네에서 볼일 볼 때 꼭 쓰는 생활영어 (한글 발음 포함)",
+     "views": 41417,
+     "daily": 1332,
+     "in_top": true
+    },
+    {
+     "num": 100,
+     "title": "왕초보 생활영어 회화 100문장 듣기｜하루 일상 영어, 한 마디씩 붙였더니 긴 문장도 술술 나와요 (한글 발음 포함)",
+     "views": 30506,
+     "daily": 3023,
+     "in_top": false
+    },
+    {
+     "num": 300,
+     "title": "왕초보 생활영어 회화 300문장 흘려듣기｜아침부터 밤까지의 하루 영어대화, 이것만 틀어두면 끝 (통합본·한글 발음)",
+     "views": 5426,
+     "daily": 1756,
+     "in_top": false
+    }
+   ]
+  },
+  {
+   "channel": "Jim's Language TV",
+   "items": [
+    {
+     "num": 3,
+     "title": "[중급] 단답형 영어는 오늘로 끝! 짧은 문장 3배로 늘려 말하는 법 | 영어 길게 말하기 #19",
+     "views": 29750,
+     "daily": 457,
+     "in_top": false
+    },
+    {
+     "num": 60,
+     "title": "[중고급] 영어 귀 뚫리는 긴 문장 듣기! | 60문장 통합본 (#5~8) | 해석하지 말고 이렇게 들으세요!",
+     "views": 62375,
+     "daily": 1483,
+     "in_top": true
+    },
+    {
+     "num": 100,
+     "title": "틀어만 두세요, 긴 문장이 한 번에 들립니다 | 중급 생활영어 100문장 흘려듣기 | 영어 어순 훈련 | 길게말하기 듣기 모음 (#14~#18)",
+     "views": 15954,
+     "daily": 5216,
+     "in_top": false
+    },
+    {
+     "num": 500,
+     "title": "자면서 듣는 기초영어회화 500문장 | 원어민이 진짜 매일 쓰는 일상 영어 흘려듣기 | 듣다보면 자동 암기",
+     "views": 38810,
+     "daily": 1896,
+     "in_top": true
+    }
+   ]
+  },
+  {
+   "channel": "피무쌤 태국어",
+   "items": [
+    {
+     "num": 50,
+     "title": "외우지 말고 그냥 들으세요 · 태국인이 매일 쓰는 짧은 문장 50 | 태국어 쉐도잉",
+     "views": 61041,
+     "daily": 3290,
+     "in_top": true
+    },
+    {
+     "num": 161,
+     "title": "외우지 말고 그냥 들으세요 4 · 태국인이 매일 쓰는 짧은 문장 161~220 | 태국어 쉐도잉",
+     "views": 8761,
+     "daily": 1568,
+     "in_top": false
+    }
+   ]
+  },
+  {
+   "channel": "선샤인스쿨 - 영어  Sunshine School",
+   "items": [
+    {
+     "num": 100,
+     "title": "매일 쓰는 영어 표현! '꼭 알아야 할 100문장' 쉽지만 막상 잘 못 쓰는 진짜 일상 표현! 영어흘려듣기 | 쉬운영어 | 왕초보영어| 기초영어회화 | 영어반복듣기",
+     "views": 22849,
+     "daily": 262,
+     "in_top": false
+    },
+    {
+     "num": 100,
+     "title": "[영어회화 7] 영어 말문 터지는 100문장!!  미국 3살 수준 |  영어흘려듣기 | 왕초보영어 | 기초영어회화 | 영어반복듣기",
+     "views": 22480,
+     "daily": 449,
+     "in_top": false
+    },
+    {
+     "num": 100,
+     "title": "필수 여행영어 100문장 | 이것만 외워도 해외에서 웬만한 대화가 됩니다! (한글 발음 포함) 영어반복듣기 | 영어흘려듣기 | 패턴영어 | 왕초보영어회화",
+     "views": 19057,
+     "daily": 241,
+     "in_top": false
+    },
+    {
+     "num": 100,
+     "title": "해외여행 만능 패턴! \"10개 100문장\" 여행영어 이걸로 끝내세요! \"무적의 마법 패턴\"  영어반복듣기 | 영어흘려듣기 | 패턴영어 | 왕초보영어회화",
+     "views": 11073,
+     "daily": 648,
+     "in_top": false
+    },
+    {
+     "num": 300,
+     "title": "매일 쓰는 영어 표현! '꼭 알아야 할 300문장' 쉽지만 막상 잘 못 쓰는 진짜 일상 표현 (구동사)! 영어흘려듣기 | 쉬운영어 | 왕초보영어| 기초영어회화 | 영어반복듣기",
+     "views": 50622,
+     "daily": 2103,
+     "in_top": true
+    },
+    {
+     "num": 500,
+     "title": "휴식과 같은 생활영어 500문장! 영어 자면서도 들어요~  2시간흘려듣기 | 기초영어 | 영어회화  연속재생 | 영어반복듣기",
+     "views": 5864,
+     "daily": 1615,
+     "in_top": false
+    }
+   ]
+  },
+  {
+   "channel": "말문트는 영어",
+   "items": [
+    {
+     "num": 400,
+     "title": "생활영어 400문장 7시간 연속듣기｜단어·문법 공부 없이 바로 나오는 영어#영어회화 #기초영어회화 #영어패턴 #영어반복듣기 #왕초보영어 #생활영어 #영어공부 #영어듣기#영어쉐도잉",
+     "views": 14119,
+     "daily": 159,
+     "in_top": false
+    },
+    {
+     "num": 400,
+     "title": "생활영어400문장(001-400) 단어,숙어풀이 #필수영어 #영어회화 #영어듣기 #영어패턴 #기초영어 #왕초보영어 #영어공부 #영어문장#쉐도잉영어#상황별영어#말문트는영어#미국영어",
+     "views": 2528,
+     "daily": 133,
+     "in_top": false
+    },
+    {
+     "num": 1000,
+     "title": "패턴 (801-1000 )필수영어 1000문장 통합본#생활영어 #영어회화 #영어듣기 #영어패턴 #기초영어 #왕초보영어 #영어공부 #영어문장#쉐도잉영어#말문트는영어#영어말하기",
+     "views": 24557,
+     "daily": 327,
+     "in_top": false
+    },
+    {
+     "num": 2500,
+     "title": "500패턴(801-1300) 생활영어2500문장 #필수영어 #영어회화 #영어듣기 #영어패턴 #기초영어 #왕초보영어 #영어공부 #영어문장#쉐도잉영어#상황별영어#말문트는영어#미국영어",
+     "views": 24695,
+     "daily": 773,
+     "in_top": false
+    }
+   ]
+  }
+ ],
+ "len_bins": [
+  {
+   "bin": "21~35자",
+   "n": 6,
+   "avg_views": 157794,
+   "median_views": 136614,
+   "avg_eng": 1.42
+  },
+  {
+   "bin": "36~50자",
+   "n": 16,
+   "avg_views": 98693,
+   "median_views": 77250,
+   "avg_eng": 1.48
+  },
+  {
+   "bin": "51~70자",
+   "n": 22,
+   "avg_views": 89939,
+   "median_views": 62414,
+   "avg_eng": 1.26
+  },
+  {
+   "bin": "71자+",
+   "n": 6,
+   "avg_views": 108030,
+   "median_views": 89589,
+   "avg_eng": 1.27
+  }
+ ],
+ "first8": [
+  "왕초보라면 이 ",
+  "외국인이 지하철",
+  "원어민이 밥 먹",
+  "외우지말고 걍 ",
+  "미국 4살 원어",
+  "외우지 말고 그",
+  "(그냥 틀어두세",
+  "원어민이 직접 ",
+  "[1시간 30분",
+  "오픽 IH 만들"
+ ],
+ "top_words": [
+  [
+   "왕초보",
+   20
+  ],
+  [
+   "영어회화",
+   18
+  ],
+  [
+   "필수",
+   10
+  ],
+  [
+   "쓰는",
+   9
+  ],
+  [
+   "회화",
+   9
+  ],
+  [
+   "생활영어",
+   8
+  ],
+  [
+   "원어민",
+   7
+  ],
+  [
+   "패턴",
+   7
+  ],
+  [
+   "기초",
+   7
+  ],
+  [
+   "한글",
+   7
+  ],
+  [
+   "발음",
+   7
+  ],
+  [
+   "포함",
+   7
+  ],
+  [
+   "시간",
+   6
+  ],
+  [
+   "매일",
+   6
+  ],
+  [
+   "쉽게",
+   6
+  ]
+ ],
+ "desc_flags": {
+  "강의·외부 링크": 18,
+  "해시태그": 11,
+  "무료 자료집/PDF": 7,
+  "구독·좋아요 CTA": 4
+ },
+ "desc_timestamp_anywhere": 16,
+ "top_tags": [
+  [
+   "영어회화",
+   34
+  ],
+  [
+   "영어공부",
+   31
+  ],
+  [
+   "영어",
+   29
+  ],
+  [
+   "왕초보영어",
+   25
+  ],
+  [
+   "기초영어",
+   18
+  ],
+  [
+   "영어듣기",
+   18
+  ],
+  [
+   "영어공부혼자하기",
+   17
+  ],
+  [
+   "생활영어",
+   16
+  ],
+  [
+   "영어독학",
+   16
+  ],
+  [
+   "영어기초",
+   14
+  ],
+  [
+   "영어쉐도잉",
+   14
+  ],
+  [
+   "쉬운영어",
+   14
+  ],
+  [
+   "영어문장",
+   13
+  ],
+  [
+   "시니어영어",
+   13
+  ],
+  [
+   "영어 듣기",
+   12
+  ]
+ ],
+ "no_tags": 9,
+ "dur_table": [
+  {
+   "bucket": "10~30분",
+   "n": 7,
+   "avg_views": 110219,
+   "median_views": 65296,
+   "avg_eng": 1.13
+  },
+  {
+   "bucket": "30~60분",
+   "n": 15,
+   "avg_views": 126807,
+   "median_views": 93460,
+   "avg_eng": 1.47
+  },
+  {
+   "bucket": "1~3시간",
+   "n": 25,
+   "avg_views": 91559,
+   "median_views": 68224,
+   "avg_eng": 1.32
+  },
+  {
+   "bucket": "3시간+",
+   "n": 3,
+   "avg_views": 63364,
+   "median_views": 42581,
+   "avg_eng": 1.5
+  }
+ ],
+ "fresh_table": [
+  {
+   "bucket": "15~90일",
+   "n": 44,
+   "avg_views": 101677,
+   "median_views": 68976,
+   "avg_eng": 1.34
+  },
+  {
+   "bucket": "14일 이내",
+   "n": 6,
+   "avg_views": 113154,
+   "median_views": 83940,
+   "avg_eng": 1.42
+  }
+ ],
+ "weekday": {
+  "수": 2,
+  "금": 2,
+  "화": 11,
+  "일": 9,
+  "토": 3,
+  "월": 12,
+  "목": 11
+ },
+ "hour": {
+  "06~12": 22,
+  "18~24": 27,
+  "12~18": 1
+ },
+ "channels": [
+  {
+   "channel": "주아쌤_소리튠영어",
+   "subs": 925000,
+   "total_videos": 1028,
+   "created": "2016-05-24",
+   "top_n": 9,
+   "pool_n": 10,
+   "top_views": 1123923,
+   "perf_avg": 0.14,
+   "perf_max": 0.26
+  },
+  {
+   "channel": "딱20 영어",
+   "subs": 9330,
+   "total_videos": 155,
+   "created": "2025-11-07",
+   "top_n": 1,
+   "pool_n": 2,
+   "top_views": 588431,
+   "perf_avg": 63.07,
+   "perf_max": 63.07
+  },
+  {
+   "channel": "지름길영어 - 영어가 늦었을 땐 빠른 길로",
+   "subs": 575000,
+   "total_videos": 724,
+   "created": "2022-05-18",
+   "top_n": 3,
+   "pool_n": 3,
+   "top_views": 423071,
+   "perf_avg": 0.24,
+   "perf_max": 0.41
+  },
+  {
+   "channel": "말트영어(기초&여행&생활영어)",
+   "subs": 163000,
+   "total_videos": 141,
+   "created": "2012-11-10",
+   "top_n": 6,
+   "pool_n": 8,
+   "top_views": 380755,
+   "perf_avg": 0.39,
+   "perf_max": 0.5
+  },
+  {
+   "channel": "캘리쌤 브이로그 영어",
+   "subs": 538000,
+   "total_videos": 1136,
+   "created": "2023-10-08",
+   "top_n": 2,
+   "pool_n": 2,
+   "top_views": 370204,
+   "perf_avg": 0.34,
+   "perf_max": 0.39
+  },
+  {
+   "channel": "밀가루쌤영어",
+   "subs": 65000,
+   "total_videos": 1212,
+   "created": "2014-04-24",
+   "top_n": 1,
+   "pool_n": 2,
+   "top_views": 292126,
+   "perf_avg": 4.49,
+   "perf_max": 4.49
+  },
+  {
+   "channel": "들려야 말하는 영어",
+   "subs": 17900,
+   "total_videos": 86,
+   "created": "2025-12-11",
+   "top_n": 2,
+   "pool_n": 2,
+   "top_views": 196590,
+   "perf_avg": 5.49,
+   "perf_max": 8.78
+  },
+  {
+   "channel": "아메리코리아노",
+   "subs": 313000,
+   "total_videos": 191,
+   "created": "2023-06-01",
+   "top_n": 1,
+   "pool_n": 1,
+   "top_views": 189583,
+   "perf_avg": 0.61,
+   "perf_max": 0.61
+  },
+  {
+   "channel": "10분영어",
+   "subs": 115000,
+   "total_videos": 456,
+   "created": "2023-05-27",
+   "top_n": 4,
+   "pool_n": 8,
+   "top_views": 186680,
+   "perf_avg": 0.41,
+   "perf_max": 0.45
+  },
+  {
+   "channel": "Jim's Language TV",
+   "subs": 203000,
+   "total_videos": 89,
+   "created": "2022-11-16",
+   "top_n": 3,
+   "pool_n": 7,
+   "top_views": 176091,
+   "perf_avg": 0.29,
+   "perf_max": 0.37
+  },
+  {
+   "channel": "친절한 대학",
+   "subs": 1230000,
+   "total_videos": 1286,
+   "created": "2018-08-06",
+   "top_n": 2,
+   "pool_n": 2,
+   "top_views": 157929,
+   "perf_avg": 0.07,
+   "perf_max": 0.08
+  },
+  {
+   "channel": "체인지스피킹",
+   "subs": 152000,
+   "total_videos": 162,
+   "created": "2023-11-04",
+   "top_n": 2,
+   "pool_n": 2,
+   "top_views": 147499,
+   "perf_avg": 0.48,
+   "perf_max": 0.58
+  },
+  {
+   "channel": "입붙 영어(기초, 여행, 생활영어)",
+   "subs": 16400,
+   "total_videos": 57,
+   "created": "2025-12-04",
+   "top_n": 2,
+   "pool_n": 7,
+   "top_views": 146462,
+   "perf_avg": 4.46,
+   "perf_max": 4.77
+  },
+  {
+   "channel": "오픽노잼 opicnojam",
+   "subs": 373000,
+   "total_videos": 444,
+   "created": "2018-08-01",
+   "top_n": 1,
+   "pool_n": 1,
+   "top_views": 145929,
+   "perf_avg": 0.39,
+   "perf_max": 0.39
+  },
+  {
+   "channel": "하루영어패턴",
+   "subs": 2920,
+   "total_videos": 174,
+   "created": "2026-09-04",
+   "top_n": 2,
+   "pool_n": 2,
+   "top_views": 136640,
+   "perf_avg": 23.39,
+   "perf_max": 24.43
+  },
+  {
+   "channel": "바로일본어 수지센세",
+   "subs": 105000,
+   "total_videos": 55,
+   "created": "2025-09-03",
+   "top_n": 1,
+   "pool_n": 1,
+   "top_views": 100654,
+   "perf_avg": 0.96,
+   "perf_max": 0.96
+  },
+  {
+   "channel": "본즈 영어",
+   "subs": 259000,
+   "total_videos": 1057,
+   "created": "2018-12-11",
+   "top_n": 2,
+   "pool_n": 8,
+   "top_views": 84775,
+   "perf_avg": 0.16,
+   "perf_max": 0.18
+  },
+  {
+   "channel": "하이빅쌤",
+   "subs": 265000,
+   "total_videos": 941,
+   "created": "2020-04-06",
+   "top_n": 1,
+   "pool_n": 1,
+   "top_views": 62453,
+   "perf_avg": 0.24,
+   "perf_max": 0.24
+  },
+  {
+   "channel": "피무쌤 태국어",
+   "subs": 14300,
+   "total_videos": 1277,
+   "created": "2018-05-29",
+   "top_n": 1,
+   "pool_n": 2,
+   "top_views": 61041,
+   "perf_avg": 4.27,
+   "perf_max": 4.27
+  },
+  {
+   "channel": "선샤인스쿨 - 영어  Sunshine School",
+   "subs": 126000,
+   "total_videos": 234,
+   "created": "2023-02-07",
+   "top_n": 1,
+   "pool_n": 6,
+   "top_views": 50622,
+   "perf_avg": 0.4,
+   "perf_max": 0.4
+  },
+  {
+   "channel": "파인의 취향",
+   "subs": 391,
+   "total_videos": 68,
+   "created": "2026-04-07",
+   "top_n": 1,
+   "pool_n": 1,
+   "top_views": 47025,
+   "perf_avg": 120.27,
+   "perf_max": 120.27
+  },
+  {
+   "channel": "HelloWoongs",
+   "subs": 15100,
+   "total_videos": 222,
+   "created": "2021-09-27",
+   "top_n": 1,
+   "pool_n": 3,
+   "top_views": 42581,
+   "perf_avg": 2.82,
+   "perf_max": 2.82
+  },
+  {
+   "channel": "왕초보 영어학교",
+   "subs": 31100,
+   "total_videos": 55,
+   "created": "2025-07-31",
+   "top_n": 1,
+   "pool_n": 1,
+   "top_views": 41637,
+   "perf_avg": 1.34,
+   "perf_max": 1.34
+  }
+ ],
+ "top3_share": 41.4,
+ "oligopoly": false,
+ "emerging": [
+  {
+   "channel": "딱20 영어",
+   "subs": 9330,
+   "total_videos": 155,
+   "created": "2025-11-07",
+   "top_n": 1,
+   "pool_n": 2,
+   "top_views": 588431,
+   "perf_avg": 63.07,
+   "perf_max": 63.07
+  },
+  {
+   "channel": "하루영어패턴",
+   "subs": 2920,
+   "total_videos": 174,
+   "created": "2026-09-04",
+   "top_n": 2,
+   "pool_n": 2,
+   "top_views": 136640,
+   "perf_avg": 23.39,
+   "perf_max": 24.43
+  },
+  {
+   "channel": "파인의 취향",
+   "subs": 391,
+   "total_videos": 68,
+   "created": "2026-04-07",
+   "top_n": 1,
+   "pool_n": 1,
+   "top_views": 47025,
+   "perf_avg": 120.27,
+   "perf_max": 120.27
+  }
+ ],
+ "over1": 9,
+ "comments": {
+  "videos": 14,
+  "n": 237,
+  "questions": {
+   "자막 유무/위치": 1,
+   "속도(빠름/느림)": 8,
+   "한글 해석·발음 표기": 4,
+   "반복 횟수·학습법": 8,
+   "자료·PDF": 12
+  },
+  "questions_with_qmark": {
+   "자막": 0,
+   "속도": 1,
+   "해석": 2,
+   "자료": 5
+  },
+  "complaints": {
+   "광고·링크 과다": 1,
+   "난이도(너무 쉬움/어려움)": 1,
+   "발음·속도 불만": 1,
+   "중복·반복 피로": 1
+  },
+  "requests": {
+   "비즈니스/직장": 1,
+   "여행 편": 1,
+   "느린 속도 버전": 4,
+   "시리즈·다음 편": 2,
+   "자료(PDF) 요청": 7,
+   "레벨 세분화": 0
+  },
+  "sentiment": {
+   "total": 237,
+   "pos_pct": 58.6,
+   "neu_pct": 40.1,
+   "neg_pct": 1.3
+  }
+ },
+ "gaps": [
+  {
+   "slot": "비즈니스",
+   "pool": 1,
+   "top": 0
+  },
+  {
+   "slot": "여행",
+   "pool": 9,
+   "top": 2
+  },
+  {
+   "slot": "시험(오픽)",
+   "pool": 2,
+   "top": 2
+  },
+  {
+   "slot": "직장인",
+   "pool": 0,
+   "top": 0
+  },
+  {
+   "slot": "중고급",
+   "pool": 3,
+   "top": 2
+  }
+ ],
+ "unused": [
+  {
+   "combo": "②비즈니스 + ③틀어두기 + ⑤금지·반전형",
+   "mode_avg": 190680,
+   "hook_avg": 100441,
+   "source_top_n": 0
+  },
+  {
+   "combo": "②비즈니스 + ③틀어두기 + ⑤확신형",
+   "mode_avg": 190680,
+   "hook_avg": 191174,
+   "source_top_n": 0
+  },
+  {
+   "combo": "②비즈니스 + ③틀어두기 + ⑤명령형",
+   "mode_avg": 190680,
+   "hook_avg": 108466,
+   "source_top_n": 0
+  },
+  {
+   "combo": "②비즈니스 + ③몰아보기 + ⑤금지·반전형",
+   "mode_avg": 133800,
+   "hook_avg": 100441,
+   "source_top_n": 0
+  },
+  {
+   "combo": "②비즈니스 + ③몰아보기 + ⑤확신형",
+   "mode_avg": 133800,
+   "hook_avg": 191174,
+   "source_top_n": 0
+  },
+  {
+   "combo": "②비즈니스 + ③몰아보기 + ⑤명령형",
+   "mode_avg": 133800,
+   "hook_avg": 108466,
+   "source_top_n": 0
+  },
+  {
+   "combo": "②비즈니스 + ③흘려듣기 + ⑤금지·반전형",
+   "mode_avg": 150519,
+   "hook_avg": 100441,
+   "source_top_n": 0
+  },
+  {
+   "combo": "②비즈니스 + ③흘려듣기 + ⑤확신형",
+   "mode_avg": 150519,
+   "hook_avg": 191174,
+   "source_top_n": 0
+  },
+  {
+   "combo": "②비즈니스 + ③흘려듣기 + ⑤명령형",
+   "mode_avg": 150519,
+   "hook_avg": 108466,
+   "source_top_n": 0
+  },
+  {
+   "combo": "②비즈니스 + ③쉐도잉 + ⑤금지·반전형",
+   "mode_avg": 76431,
+   "hook_avg": 100441,
+   "source_top_n": 0
+  },
+  {
+   "combo": "②비즈니스 + ③쉐도잉 + ⑤확신형",
+   "mode_avg": 76431,
+   "hook_avg": 191174,
+   "source_top_n": 0
+  },
+  {
+   "combo": "②비즈니스 + ③쉐도잉 + ⑤명령형",
+   "mode_avg": 76431,
+   "hook_avg": 108466,
+   "source_top_n": 0
+  },
+  {
+   "combo": "②여행 + ③틀어두기 + ⑤금지·반전형",
+   "mode_avg": 190680,
+   "hook_avg": 100441,
+   "source_top_n": 2
+  },
+  {
+   "combo": "②여행 + ③틀어두기 + ⑤확신형",
+   "mode_avg": 190680,
+   "hook_avg": 191174,
+   "source_top_n": 2
+  },
+  {
+   "combo": "②여행 + ③틀어두기 + ⑤명령형",
+   "mode_avg": 190680,
+   "hook_avg": 108466,
+   "source_top_n": 2
+  },
+  {
+   "combo": "②여행 + ③몰아보기 + ⑤금지·반전형",
+   "mode_avg": 133800,
+   "hook_avg": 100441,
+   "source_top_n": 2
+  },
+  {
+   "combo": "②여행 + ③몰아보기 + ⑤확신형",
+   "mode_avg": 133800,
+   "hook_avg": 191174,
+   "source_top_n": 2
+  },
+  {
+   "combo": "②여행 + ③몰아보기 + ⑤명령형",
+   "mode_avg": 133800,
+   "hook_avg": 108466,
+   "source_top_n": 2
+  },
+  {
+   "combo": "②여행 + ③흘려듣기 + ⑤금지·반전형",
+   "mode_avg": 150519,
+   "hook_avg": 100441,
+   "source_top_n": 2
+  },
+  {
+   "combo": "②여행 + ③흘려듣기 + ⑤명령형",
+   "mode_avg": 150519,
+   "hook_avg": 108466,
+   "source_top_n": 2
+  },
+  {
+   "combo": "②여행 + ③쉐도잉 + ⑤금지·반전형",
+   "mode_avg": 76431,
+   "hook_avg": 100441,
+   "source_top_n": 2
+  },
+  {
+   "combo": "②여행 + ③쉐도잉 + ⑤확신형",
+   "mode_avg": 76431,
+   "hook_avg": 191174,
+   "source_top_n": 2
+  },
+  {
+   "combo": "②여행 + ③쉐도잉 + ⑤명령형",
+   "mode_avg": 76431,
+   "hook_avg": 108466,
+   "source_top_n": 2
+  },
+  {
+   "combo": "②미드 + ③몰아보기 + ⑤금지·반전형",
+   "mode_avg": 133800,
+   "hook_avg": 100441,
+   "source_top_n": 3
+  },
+  {
+   "combo": "②미드 + ③몰아보기 + ⑤확신형",
+   "mode_avg": 133800,
+   "hook_avg": 191174,
+   "source_top_n": 3
+  },
+  {
+   "combo": "②미드 + ③몰아보기 + ⑤명령형",
+   "mode_avg": 133800,
+   "hook_avg": 108466,
+   "source_top_n": 3
+  },
+  {
+   "combo": "②미드 + ③흘려듣기 + ⑤금지·반전형",
+   "mode_avg": 150519,
+   "hook_avg": 100441,
+   "source_top_n": 3
+  },
+  {
+   "combo": "②미드 + ③흘려듣기 + ⑤명령형",
+   "mode_avg": 150519,
+   "hook_avg": 108466,
+   "source_top_n": 3
+  },
+  {
+   "combo": "②미드 + ③쉐도잉 + ⑤확신형",
+   "mode_avg": 76431,
+   "hook_avg": 191174,
+   "source_top_n": 3
+  },
+  {
+   "combo": "②미드 + ③쉐도잉 + ⑤명령형",
+   "mode_avg": 76431,
+   "hook_avg": 108466,
+   "source_top_n": 3
+  },
+  {
+   "combo": "②영화 + ③몰아보기 + ⑤금지·반전형",
+   "mode_avg": 133800,
+   "hook_avg": 100441,
+   "source_top_n": 4
+  },
+  {
+   "combo": "②영화 + ③몰아보기 + ⑤확신형",
+   "mode_avg": 133800,
+   "hook_avg": 191174,
+   "source_top_n": 4
+  },
+  {
+   "combo": "②영화 + ③흘려듣기 + ⑤금지·반전형",
+   "mode_avg": 150519,
+   "hook_avg": 100441,
+   "source_top_n": 4
+  },
+  {
+   "combo": "②영화 + ③흘려듣기 + ⑤명령형",
+   "mode_avg": 150519,
+   "hook_avg": 108466,
+   "source_top_n": 4
+  },
+  {
+   "combo": "②영화 + ③쉐도잉 + ⑤금지·반전형",
+   "mode_avg": 76431,
+   "hook_avg": 100441,
+   "source_top_n": 4
+  },
+  {
+   "combo": "②영화 + ③쉐도잉 + ⑤확신형",
+   "mode_avg": 76431,
+   "hook_avg": 191174,
+   "source_top_n": 4
+  },
+  {
+   "combo": "②영화 + ③쉐도잉 + ⑤명령형",
+   "mode_avg": 76431,
+   "hook_avg": 108466,
+   "source_top_n": 4
+  },
+  {
+   "combo": "②원어민 + ③몰아보기 + ⑤금지·반전형",
+   "mode_avg": 133800,
+   "hook_avg": 100441,
+   "source_top_n": 8
+  },
+  {
+   "combo": "②원어민 + ③흘려듣기 + ⑤금지·반전형",
+   "mode_avg": 150519,
+   "hook_avg": 100441,
+   "source_top_n": 8
+  },
+  {
+   "combo": "②원어민 + ③흘려듣기 + ⑤확신형",
+   "mode_avg": 150519,
+   "hook_avg": 191174,
+   "source_top_n": 8
+  },
+  {
+   "combo": "②원어민 + ③흘려듣기 + ⑤명령형",
+   "mode_avg": 150519,
+   "hook_avg": 108466,
+   "source_top_n": 8
+  }
+ ],
+ "total_views": 5152701,
+ "combos_mode_hook": [
+  {
+   "combo": "③틀어두기 + ⑤확신형",
+   "n": 4,
+   "avg_views": 271088,
+   "avg_eng": 1.4
+  },
+  {
+   "combo": "③틀어두기 + ⑤금지·반전형",
+   "n": 2,
+   "avg_views": 222360,
+   "avg_eng": 1.23
+  },
+  {
+   "combo": "③흘려듣기 + ⑤확신형",
+   "n": 4,
+   "avg_views": 220665,
+   "avg_eng": 1.47
+  },
+  {
+   "combo": "③몰아보기 + ⑤없음",
+   "n": 2,
+   "avg_views": 189918,
+   "avg_eng": 1.51
+  },
+  {
+   "combo": "③틀어두기 + ⑤명령형",
+   "n": 4,
+   "avg_views": 182986,
+   "avg_eng": 1.51
+  },
+  {
+   "combo": "③없음 + ⑤확신형",
+   "n": 3,
+   "avg_views": 146542,
+   "avg_eng": 1.5
+  },
+  {
+   "combo": "③틀어두기 + ⑤없음",
+   "n": 5,
+   "avg_views": 117286,
+   "avg_eng": 1.35
+  },
+  {
+   "combo": "③몰아보기 + ⑤명령형",
+   "n": 3,
+   "avg_views": 96388,
+   "avg_eng": 1.29
+  },
+  {
+   "combo": "③쉐도잉 + ⑤없음",
+   "n": 2,
+   "avg_views": 84126,
+   "avg_eng": 1.17
+  },
+  {
+   "combo": "③없음 + ⑤명령형",
+   "n": 8,
+   "avg_views": 80310,
+   "avg_eng": 1.39
+  },
+  {
+   "combo": "③없음 + ⑤금지·반전형",
+   "n": 5,
+   "avg_views": 67167,
+   "avg_eng": 1.37
+  },
+  {
+   "combo": "③없음 + ⑤질문형",
+   "n": 5,
+   "avg_views": 63087,
+   "avg_eng": 0.9
+  },
+  {
+   "combo": "③반복듣기 + ⑤없음",
+   "n": 4,
+   "avg_views": 58474,
+   "avg_eng": 1.56
+  },
+  {
+   "combo": "③없음 + ⑤없음",
+   "n": 12,
+   "avg_views": 57536,
+   "avg_eng": 1.45
+  },
+  {
+   "combo": "③흘려듣기 + ⑤없음",
+   "n": 3,
+   "avg_views": 56990,
+   "avg_eng": 1.22
+  },
+  {
+   "combo": "③통째로 외우기 + ⑤없음",
+   "n": 2,
+   "avg_views": 40696,
+   "avg_eng": 1.42
+  }
+ ],
+ "drafts": [
+  {
+   "title": "출근길에 틀어만 두세요 | 회의·메일 영어 300문장이면 충분합니다",
+   "combo": "[공백] ②비즈니스+③틀어두기+⑤확신형",
+   "basis": "③틀어두기+⑤확신형 평균 271,088회(n=4), ②비즈니스 TOP50 0건·풀 1건"
+  },
+  {
+   "title": "외우지 말고 비행기에서 틀어두세요 | 공항~호텔 여행영어 500문장 (3시간)",
+   "combo": "[공백] ②여행+③틀어두기+⑤금지·반전형",
+   "basis": "③틀어두기+⑤금지·반전형 평균 222,360회(n=2), 런타임 표기 평균 201,980회"
+  },
+  {
+   "title": "자기 전 2시간 흘려듣기 | 원어민 일상 문장 1000개면 귀가 열립니다",
+   "combo": "[공백] ②원어민+③흘려듣기+⑤확신형",
+   "basis": "③흘려듣기+⑤확신형 평균 220,665회(n=4), ①1000+ 중앙값 161,504회"
+  },
+  {
+   "title": "60대에 시작해도 늦지 않습니다 | 원어민이 매일 쓰는 문장 200개 틀어두기 (1시간)",
+   "combo": "②원어민+③틀어두기+⑤확신형+⑦시니어",
+   "basis": "②원어민+③틀어두기 평균 202,852회(n=3), ⑦성인·시니어 평균 152,684회"
+  },
+  {
+   "title": "느린 속도 버전 | 미드에 제일 자주 나오는 문장 300개, 흘려듣기만 하세요",
+   "combo": "[공백] ②미드+③흘려듣기+⑤명령형",
+   "basis": "댓글 '느린 속도' 요청 4건·TOP50 제목 0건, ①300~999 중앙값 97,640회"
+  }
+ ],
+ "key_points": [
+  {
+   "conclusion": "제목에 '틀어두기·흘려듣기' 같은 소비 동사를 넣은 영상이 넣지 않은 영상보다 2배 이상 본다",
+   "evidence": "③틀어두기 평균 조회수 = 190,680(n=10), ③흘려듣기 = 150,519(n=7) / 비교: ③없음 = 74,547(n=27). 제목 러닝타임 표기 있음 = 201,980 vs 없음 = 89,564",
+   "action": "오늘 업로드 제목 앞 15자 안에 '틀어두세요/흘려듣기' + '(1시간)' 같은 러닝타임을 반드시 넣는다"
+  },
+  {
+   "conclusion": "이번 분기엔 문장 수를 키울수록 중앙값 조회수가 꾸준히 오른다 (지난 9/2 브리핑의 '51~99 최강' 패턴이 뒤집힘)",
+   "evidence": "①문장 수 구간 중앙값 = ~50: 63,168 → 100~299: 74,001 → 300~999: 97,640 → 1000+: 161,504 / 비교: 가장 흔한 100~299구간(n=21)",
+   "action": "다음 영상은 흔한 '100문장' 대신 300~1000문장 대용량 + 1~2시간 통합본으로 기획한다"
+  },
+  {
+   "conclusion": "확신형 훅을 제목 맨 앞에 둔 소형 채널이 시장을 뚫고 있다 — 시장은 과점이 아니다",
+   "evidence": "⑤확신형 평균 = 191,174(n=9) vs ⑤없음 = 83,026 / 훅 앞배치 = 140,294 vs 뒤·없음 = 80,229 / 상위 3채널 점유율 = 41.4%(9/2: 61.5%) / '딱20 영어' 구독 9,330명 → 채널 대비 63.07배",
+   "action": "첫 구절을 '~면 충분합니다/저절로 외워집니다'형 확신 문장으로 시작하고, 성인·시니어(평균 152,684) 대상어를 붙여 A/B 테스트한다"
+  }
+ ]
+}
