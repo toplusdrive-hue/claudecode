@@ -1,0 +1,1714 @@
+{
+ "date": "2026-12-04",
+ "calls": 40,
+ "quota": false,
+ "n_videos": 165,
+ "kwstats": {
+  "영어": {
+   "n": 25,
+   "total": 20198351,
+   "median": 85129,
+   "top3share": 47.4,
+   "top3": [
+    "라잌셀럽 ",
+    "하이라이스",
+    "이게왜"
+   ],
+   "top": "김영철이 영어로 되묻자 김구라가 끼어든 한마디",
+   "recent7": 10
+  },
+  "영어회화": {
+   "n": 37,
+   "total": 6775815,
+   "median": 68380,
+   "top3share": 53.9,
+   "top3": [
+    "치얼업",
+    "마리쌤의 마리되는영어",
+    "주아쌤_소리튠영어"
+   ],
+   "top": "리트만점자를 꿰뚫어본 백지연의 통찰력 ㄷㄷ #LEET #이진우 #리트냥이",
+   "recent7": 10
+  },
+  "영어 공부법": {
+   "n": 34,
+   "total": 3336045,
+   "median": 58135,
+   "top3share": 37.9,
+   "top3": [
+    "주아쌤_소리튠영어",
+    "아는형님 Knowingbros",
+    "영어독립"
+   ],
+   "top": "아리아나 그란데를 인터뷰한(!) 암기력 천재 재재의 영어 공부법🔥 | 아",
+   "recent7": 5
+  },
+  "영어 스피킹": {
+   "n": 34,
+   "total": 2429277,
+   "median": 51221,
+   "top3share": 42.3,
+   "top3": [
+    "영어독립",
+    "주아쌤_소리튠영어",
+    "Art and Sola"
+   ],
+   "top": "99%가 모르는 클로드 영어 공부법. 이거 안하면 아무리 AI 써도 소용",
+   "recent7": 7
+  },
+  "영어 듣기": {
+   "n": 33,
+   "total": 9323606,
+   "median": 53302,
+   "top3share": 63.4,
+   "top3": [
+    "랭킹스낵",
+    "이슈냥",
+    "에스텔잉글리쉬EstellEnglish"
+   ],
+   "top": "이게 AI가 아니었다니 레전드 성우 모먼트ㅋㅋㅋ",
+   "recent7": 3
+  },
+  "영어 발음": {
+   "n": 9,
+   "total": 895310,
+   "median": 68380,
+   "top3share": 83.0,
+   "top3": [
+    "한입만",
+    "주아쌤_소리튠영어",
+    "노마쌤 - 즐거운 영어 습관"
+   ],
+   "top": "영어 수업이 예능이 되는 존박 TOP5 ㅋㅋㅋ",
+   "recent7": 5
+  },
+  "영어 독학": {
+   "n": 25,
+   "total": 1934742,
+   "median": 56137,
+   "top3share": 42.3,
+   "top3": [
+    "제나쌤 | 영어독학",
+    "만다블_국내파통역사의 영어공부법",
+    "주아쌤_소리튠영어"
+   ],
+   "top": "영어 공부 다시 시작한다면 저는 이 5권만 읽습니다｜영어 원서 추천, 영",
+   "recent7": 6
+  },
+  "원어민 표현": {
+   "n": 15,
+   "total": 247440,
+   "median": 12391,
+   "top3share": 88.1,
+   "top3": [
+    "매일영어Study English",
+    "가브리엘의 원어민 영어",
+    "구슬쌤"
+   ],
+   "top": "\"몸살 기운이 있어\" 아플 때 증상별로 쓰는 원어민 찐 표현 7가지 #영",
+   "recent7": 5
+  },
+  "영어 문법": {
+   "n": 33,
+   "total": 2859062,
+   "median": 31679,
+   "top3share": 59.2,
+   "top3": [
+    "아싸이드",
+    "윤또쌤 yoonddoT",
+    "영어 키위새"
+   ],
+   "top": "수능 영어 40번 다들 3번 찍었지?",
+   "recent7": 10
+  }
+ },
+ "kw_raw": {
+  "영어": {
+   "relevance": 25,
+   "viewCount": 25
+  },
+  "영어회화": {
+   "relevance": 25,
+   "viewCount": 25
+  },
+  "영어 공부법": {
+   "relevance": 25,
+   "viewCount": 25
+  },
+  "영어 스피킹": {
+   "relevance": 25,
+   "viewCount": 25
+  },
+  "영어 듣기": {
+   "relevance": 25,
+   "viewCount": 25
+  },
+  "영어 발음": {
+   "relevance": 25,
+   "viewCount": 25
+  },
+  "영어 독학": {
+   "relevance": 25,
+   "viewCount": 25
+  },
+  "원어민 표현": {
+   "relevance": 25,
+   "viewCount": 25
+  },
+  "영어 문법": {
+   "relevance": 25,
+   "viewCount": 25
+  }
+ },
+ "top20": [
+  {
+   "id": "R96Iv5pb714",
+   "title": "이게 AI가 아니었다니 레전드 성우 모먼트ㅋㅋㅋ",
+   "channel": "랭킹스낵",
+   "channelId": "UCONkyPHd53alET8-Am1_2aQ",
+   "published": "2026-11-08T09:00:33Z",
+   "pubKST": "Sun 18",
+   "sec": 90,
+   "views": 3015605,
+   "likes": 28377,
+   "comments": 413,
+   "tags": [],
+   "cat": "24",
+   "lang": "ko",
+   "age": 26.5,
+   "daily": 113778,
+   "eng": 0.95,
+   "perf": 80.42,
+   "subs": 37500,
+   "lenb": "1~4분",
+   "fresh": "8~30일",
+   "types": [
+    "한/영 혼용"
+   ],
+   "rank": 1,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "hjnXq_xtMRU",
+   "title": "김영철이 영어로 되묻자 김구라가 끼어든 한마디",
+   "channel": "하이라이스",
+   "channelId": "UC7IuoeHXf6Y2D8ZC_UVouaQ",
+   "published": "2026-11-19T04:00:05Z",
+   "pubKST": "Thu 13",
+   "sec": 71,
+   "views": 2862329,
+   "likes": 14901,
+   "comments": 358,
+   "tags": [],
+   "cat": "26",
+   "lang": "ko",
+   "age": 15.7,
+   "daily": 182164,
+   "eng": 0.53,
+   "perf": 369.33,
+   "subs": 7750,
+   "lenb": "1~4분",
+   "fresh": "8~30일",
+   "types": [],
+   "rank": 2,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "t6O7_5Gqy4U",
+   "title": "리트만점자를 꿰뚫어본 백지연의 통찰력 ㄷㄷ #LEET #이진우 #리트냥이 #리트만점자 #수능 #AI안경 #AI",
+   "channel": "치얼업",
+   "channelId": "UC6BdCyF2URnQy4VMIcmqq5g",
+   "published": "2026-11-19T00:35:57Z",
+   "pubKST": "Thu 09",
+   "sec": 66,
+   "views": 2823157,
+   "likes": 11724,
+   "comments": 1515,
+   "tags": [],
+   "cat": "22",
+   "lang": "ko",
+   "age": 15.9,
+   "daily": 178064,
+   "eng": 0.47,
+   "perf": 1613.23,
+   "subs": 1750,
+   "lenb": "1~4분",
+   "fresh": "8~30일",
+   "types": [
+    "한/영 혼용",
+    "대문자"
+   ],
+   "rank": 3,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "njG2UD7y1g0",
+   "title": "영어가 무섭던 제자가 조정식을 울린 이유",
+   "channel": "이게왜",
+   "channelId": "UCUGihBsMhFs51Zx7ds3URHA",
+   "published": "2026-11-15T07:05:32Z",
+   "pubKST": "Sun 16",
+   "sec": 90,
+   "views": 2602951,
+   "likes": 67330,
+   "comments": 272,
+   "tags": [],
+   "cat": "22",
+   "lang": "ko",
+   "age": 19.6,
+   "daily": 132911,
+   "eng": 2.6,
+   "perf": 125.14,
+   "subs": 20800,
+   "lenb": "1~4분",
+   "fresh": "8~30일",
+   "types": [],
+   "rank": 4,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "DHDBwdTiqbo",
+   "title": "(NEW) 50일간 매일 7시간씩 영어 공부✍️ 뉴욕 '브로드웨이' 진출을 위해 영어 공부에 진심을 쏟은 아이비✨ #유퀴즈온더블럭",
+   "channel": "디글 :Diggle",
+   "channelId": "UCWYzc_p0GgfCepIWDHGFmEg",
+   "published": "2026-11-05T06:40:03Z",
+   "pubKST": "Thu 15",
+   "sec": 988,
+   "views": 2528886,
+   "likes": 7807,
+   "comments": 647,
+   "tags": [
+    "YOUQUIZONTHEBLOCK",
+    "tvN 유퀴즈",
+    "명언제조기",
+    "유재석",
+    "유퀴즈",
+    "유퀴즈 감동",
+    "유퀴즈 게스트",
+    "유퀴즈 노가리",
+    "유퀴즈 눈물",
+    "유퀴즈 다시보기",
+    "유퀴즈 레전드",
+    "유퀴즈 레전드 모음",
+    "유퀴즈 명언",
+    "유퀴즈 몰아보기",
+    "유퀴즈 배우",
+    "유퀴즈 사투리",
+    "유퀴즈 영화",
+    "유퀴즈 운동선수",
+    "유퀴즈 유재석",
+    "유퀴즈 일반인",
+    "유퀴즈 재미",
+    "유퀴즈 퀴즈",
+    "유퀴즈 풀버전",
+    "유퀴즈 할머니",
+    "유퀴즈온더블럭",
+    "유퀴즈온더블럭 다시보기",
+    "티빙에서스트리밍"
+   ],
+   "cat": "24",
+   "lang": "ko",
+   "age": 29.6,
+   "daily": 85430,
+   "eng": 0.33,
+   "perf": 0.59,
+   "subs": 4320000,
+   "lenb": "10~20분",
+   "fresh": "8~30일",
+   "types": [
+    "숫자형",
+    "한/영 혼용",
+    "이모지",
+    "괄호",
+    "대문자"
+   ],
+   "rank": 5,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "oisfSoTQWFE",
+   "title": "김지유 영어 가르치다 웃음 터진 명예영국인",
+   "channel": "라잌셀럽 ",
+   "channelId": "UCicnKwdmE8erQpt_ZWz8E8w",
+   "published": "2026-11-17T09:30:02Z",
+   "pubKST": "Tue 18",
+   "sec": 61,
+   "views": 2413090,
+   "likes": 16739,
+   "comments": 124,
+   "tags": [],
+   "cat": "22",
+   "lang": "ko",
+   "age": 17.5,
+   "daily": 138018,
+   "eng": 0.7,
+   "perf": 109.19,
+   "subs": 22100,
+   "lenb": "1~4분",
+   "fresh": "8~30일",
+   "types": [],
+   "rank": 6,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "aABUkIHvgH8",
+   "title": "그의 잘생긴 목소리 그리고 의도치않은 대참사🤣",
+   "channel": "코믹한영어",
+   "channelId": "UC5SUNyVlWpvuU5qbIat3cQA",
+   "published": "2026-11-14T05:26:01Z",
+   "pubKST": "Sat 14",
+   "sec": 150,
+   "views": 2330454,
+   "likes": 57888,
+   "comments": 923,
+   "tags": [],
+   "cat": "22",
+   "lang": "ko",
+   "age": 20.7,
+   "daily": 112837,
+   "eng": 2.52,
+   "perf": 10.18,
+   "subs": 229000,
+   "lenb": "1~4분",
+   "fresh": "8~30일",
+   "types": [
+    "이모지"
+   ],
+   "rank": 7,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "a34TKr9NLdI",
+   "title": "갱에서 키우는 치와와 딘딘 슬랭 영어 모음 ㅋㅋ",
+   "channel": "왜요쌤?",
+   "channelId": "UCcHjYOg0eHX46LMFJSgE6QQ",
+   "published": "2026-11-24T05:00:25Z",
+   "pubKST": "Tue 14",
+   "sec": 94,
+   "views": 2102981,
+   "likes": 25106,
+   "comments": 332,
+   "tags": [],
+   "cat": "24",
+   "lang": "ko",
+   "age": 10.7,
+   "daily": 197073,
+   "eng": 1.21,
+   "perf": 271.0,
+   "subs": 7760,
+   "lenb": "1~4분",
+   "fresh": "8~30일",
+   "types": [],
+   "rank": 8,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "_P0VKdmFdqM",
+   "title": "명예영국인의 안꿀리는 영어부심 TOP3",
+   "channel": "라잌셀럽 ",
+   "channelId": "UCicnKwdmE8erQpt_ZWz8E8w",
+   "published": "2026-11-20T10:51:42Z",
+   "pubKST": "Fri 19",
+   "sec": 61,
+   "views": 1700108,
+   "likes": 11009,
+   "comments": 166,
+   "tags": [],
+   "cat": "22",
+   "lang": "ko",
+   "age": 14.4,
+   "daily": 117841,
+   "eng": 0.66,
+   "perf": 76.93,
+   "subs": 22100,
+   "lenb": "1~4분",
+   "fresh": "8~30일",
+   "types": [
+    "숫자형",
+    "한/영 혼용"
+   ],
+   "rank": 9,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "AHBoggWwJ24",
+   "title": "전세계 오타쿠들이 한국 수능날만 기다리는 이유",
+   "channel": "이슈냥",
+   "channelId": "UCHgFchBJN_avV57E8MW9wng",
+   "published": "2026-11-19T11:25:39Z",
+   "pubKST": "Thu 20",
+   "sec": 62,
+   "views": 1573141,
+   "likes": 22037,
+   "comments": 706,
+   "tags": [],
+   "cat": "25",
+   "lang": "ko",
+   "age": 15.4,
+   "daily": 102129,
+   "eng": 1.45,
+   "perf": 644.73,
+   "subs": 2440,
+   "lenb": "1~4분",
+   "fresh": "8~30일",
+   "types": [],
+   "rank": 10,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "FGS6triUNpw",
+   "title": "영어보다 한국어가 편한 조나단 TOP4 ㅋㅋㅋ",
+   "channel": "한입만",
+   "channelId": "UCuhZp4QFA7fZmKWpx5mlJKQ",
+   "published": "2026-11-13T09:00:36Z",
+   "pubKST": "Fri 18",
+   "sec": 88,
+   "views": 1423746,
+   "likes": 11279,
+   "comments": 102,
+   "tags": [],
+   "cat": "24",
+   "lang": "ko",
+   "age": 21.5,
+   "daily": 66208,
+   "eng": 0.8,
+   "perf": 68.12,
+   "subs": 20900,
+   "lenb": "1~4분",
+   "fresh": "8~30일",
+   "types": [
+    "숫자형",
+    "비교형",
+    "한/영 혼용"
+   ],
+   "rank": 11,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "wyYfl6HrYYM",
+   "title": "[프렌즈 리스닝] 이게 바로 미드 무자막 듣기의 정수!",
+   "channel": "에스텔잉글리쉬EstellEnglish",
+   "channelId": "UC0Wy2BjhsQP3gk2iuksCudw",
+   "published": "2026-11-08T22:00:31Z",
+   "pubKST": "Mon 07",
+   "sec": 1110,
+   "views": 1319515,
+   "likes": 5089,
+   "comments": 187,
+   "tags": [
+    "영어",
+    "에스텔잉글리쉬",
+    "영어무료강의",
+    "영어공부혼자하기",
+    "영어유튜브",
+    "영어유튜브추천",
+    "에스텔쌤",
+    "영어말하기",
+    "영어공부",
+    "영어회화",
+    "영어스피킹"
+   ],
+   "cat": "27",
+   "lang": "en-US",
+   "age": 26.0,
+   "daily": 50824,
+   "eng": 0.4,
+   "perf": 1.89,
+   "subs": 700000,
+   "lenb": "10~20분",
+   "fresh": "8~30일",
+   "types": [
+    "괄호"
+   ],
+   "rank": 12,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "ixm1eJruwFk",
+   "title": "한국어와 영어로 질문받을 때 뇌 구조가 완전히 달라지는 이유",
+   "channel": "세컷만봐",
+   "channelId": "UCbkZ0GjVwMGTa4r7cebnxZg",
+   "published": "2026-11-19T01:15:01Z",
+   "pubKST": "Thu 10",
+   "sec": 79,
+   "views": 1249784,
+   "likes": 12302,
+   "comments": 256,
+   "tags": [
+    "존박",
+    "문화차이",
+    "영어회화",
+    "존박영어",
+    "외국인반응",
+    "영어",
+    "뇌구조",
+    "자기소개영어"
+   ],
+   "cat": "24",
+   "lang": "ko",
+   "age": 15.8,
+   "daily": 78962,
+   "eng": 1.0,
+   "perf": 3280.27,
+   "subs": 381,
+   "lenb": "1~4분",
+   "fresh": "8~30일",
+   "types": [],
+   "rank": 13,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "wOHrMYlkk10",
+   "title": "45 minutes of British English practice",
+   "channel": "English with Evie",
+   "channelId": "UC0y5KsJPqgkH-yeuJBJQOKg",
+   "published": "2026-11-06T07:15:24Z",
+   "pubKST": "Fri 16",
+   "sec": 2636,
+   "views": 1133696,
+   "likes": 19518,
+   "comments": 801,
+   "tags": [],
+   "cat": "22",
+   "lang": "en-GB",
+   "age": 28.6,
+   "daily": 39671,
+   "eng": 1.79,
+   "perf": 2.58,
+   "subs": 440000,
+   "lenb": "20분+",
+   "fresh": "8~30일",
+   "types": [
+    "숫자형"
+   ],
+   "rank": 14,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "ty2a33JCzFI",
+   "title": "수능 영어 40번 다들 3번 찍었지?",
+   "channel": "아싸이드",
+   "channelId": "UCm7RTaAux9u_070UAnpNE5Q",
+   "published": "2026-11-23T06:00:05Z",
+   "pubKST": "Mon 15",
+   "sec": 63,
+   "views": 802512,
+   "likes": 5756,
+   "comments": 209,
+   "tags": [
+    "수능영어",
+    "40번",
+    "찍기",
+    "미미미누",
+    "수능",
+    "수능 영어",
+    "영어 40번",
+    "수능 영어 40번",
+    "2027 수능",
+    "수능 영어 리뷰",
+    "오답률 5위",
+    "요약문 빈칸",
+    "exploratory purchase",
+    "맛보기 구매",
+    "영어 1등급",
+    "수능 해설"
+   ],
+   "cat": "22",
+   "lang": "ko",
+   "age": 11.6,
+   "daily": 69006,
+   "eng": 0.74,
+   "perf": 219.27,
+   "subs": 3660,
+   "lenb": "1~4분",
+   "fresh": "8~30일",
+   "types": [
+    "숫자형",
+    "질문형"
+   ],
+   "rank": 15,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "x0GuUXA_ql0",
+   "title": "자네, 미스터 빈 닮은꼴 해볼 생각 없나?! #영어공부 #영어듣기 #토크쇼",
+   "channel": "리핏어게인",
+   "channelId": "UCn_GeYFqvx2xpXx7cJtN15A",
+   "published": "2026-11-06T23:02:23Z",
+   "pubKST": "Sat 08",
+   "sec": 69,
+   "views": 567671,
+   "likes": 6531,
+   "comments": 201,
+   "tags": [
+    "영어회화",
+    "기초영어",
+    "영어쉐도잉",
+    "영어공부",
+    "매일영어",
+    "1일1영",
+    "영화영어",
+    "스피킹",
+    "리스닝",
+    "리딩",
+    "english",
+    "영어",
+    "초보영어",
+    "영어독학",
+    "영어연습",
+    "영어말하기",
+    "영어듣기",
+    "영어발음",
+    "여행영어",
+    "영어명언",
+    "영어명대사",
+    "생활영어",
+    "비즈니스영어",
+    "일상영어",
+    "영국영어",
+    "원어민영어"
+   ],
+   "cat": "27",
+   "lang": "ko",
+   "age": 27.9,
+   "daily": 20332,
+   "eng": 1.19,
+   "perf": 2.67,
+   "subs": 213000,
+   "lenb": "1~4분",
+   "fresh": "8~30일",
+   "types": [
+    "질문형"
+   ],
+   "rank": 16,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "n7Cn63r2yDc",
+   "title": "[오답률 1위 예상] 2027학년도 수능 영어 34번 빈칸 당일 해설",
+   "channel": "윤또쌤 yoonddoT",
+   "channelId": "UCdBe_p4_a3J3M9UySDNYrrQ",
+   "published": "2026-11-19T14:33:09Z",
+   "pubKST": "Thu 23",
+   "sec": 789,
+   "views": 471600,
+   "likes": 2811,
+   "comments": 845,
+   "tags": [
+    "영어",
+    "수능",
+    "빈칸",
+    "입시",
+    "영어강사",
+    "영어학원",
+    "영어내신",
+    "영어공부"
+   ],
+   "cat": "27",
+   "lang": "en",
+   "age": 15.3,
+   "daily": 30877,
+   "eng": 0.78,
+   "perf": 22.14,
+   "subs": 21300,
+   "lenb": "10~20분",
+   "fresh": "8~30일",
+   "types": [
+    "숫자형",
+    "뉴스·업데이트형",
+    "괄호"
+   ],
+   "rank": 17,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "ESjitN3lVMU",
+   "title": "원리를 알면 영어가 쉬워요 l 헷갈리는 would should could 구분하기",
+   "channel": "마리쌤의 마리되는영어",
+   "channelId": "UCQukypXvEdUA9USw0dlCmTA",
+   "published": "2026-11-24T11:15:17Z",
+   "pubKST": "Tue 20",
+   "sec": 1006,
+   "views": 465749,
+   "likes": 3841,
+   "comments": 64,
+   "tags": [
+    "영어공부",
+    "영어회화",
+    "would should could",
+    "기초영어",
+    "생활영어",
+    "조동사",
+    "영어독학",
+    "마리쌤의마리되는영어",
+    "마리쌤"
+   ],
+   "cat": "27",
+   "lang": "zxx",
+   "age": 10.4,
+   "daily": 44737,
+   "eng": 0.84,
+   "perf": 23.29,
+   "subs": 20000,
+   "lenb": "10~20분",
+   "fresh": "8~30일",
+   "types": [
+    "한/영 혼용"
+   ],
+   "rank": 18,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "FGXa9Z2BlOE",
+   "title": "영어 수업이 예능이 되는 존박 TOP5 ㅋㅋㅋ",
+   "channel": "한입만",
+   "channelId": "UCuhZp4QFA7fZmKWpx5mlJKQ",
+   "published": "2026-11-25T20:30:36Z",
+   "pubKST": "Thu 05",
+   "sec": 94,
+   "views": 431022,
+   "likes": 2237,
+   "comments": 33,
+   "tags": [],
+   "cat": "24",
+   "lang": "ko",
+   "age": 9.0,
+   "daily": 47758,
+   "eng": 0.53,
+   "perf": 20.62,
+   "subs": 20900,
+   "lenb": "1~4분",
+   "fresh": "8~30일",
+   "types": [
+    "숫자형",
+    "한/영 혼용"
+   ],
+   "rank": 19,
+   "vs_prev": "신규"
+  },
+  {
+   "id": "FGMdCFGdFTE",
+   "title": "아리아나 그란데를 인터뷰한(!) 암기력 천재 재재의 영어 공부법🔥 | 아는 형님 스페셜 | JTBC 241130 방송",
+   "channel": "아는형님 Knowingbros",
+   "channelId": "UCOHM2N1YQdb-cHWxJxwBMLQ",
+   "published": "2026-11-25T09:00:38Z",
+   "pubKST": "Wed 18",
+   "sec": 2052,
+   "views": 418563,
+   "likes": 1124,
+   "comments": 31,
+   "tags": [
+    "Knowing bros",
+    "아는형님",
+    "jtbc",
+    "heechul",
+    "재재",
+    "승헌쓰",
+    "가비",
+    "재쓰비",
+    "강호동",
+    "이수근",
+    "서장훈",
+    "김희철",
+    "신동",
+    "김영철",
+    "이상민",
+    "아는형님재재",
+    "아는형님승헌쓰",
+    "아는형님가비",
+    "아는형님재쓰비",
+    "데블스플랜",
+    "데블스플랜재재",
+    "재재천재",
+    "재재암기력",
+    "재재인터뷰",
+    "재재예능",
+    "영어공부",
+    "영어",
+    "영어인터뷰",
+    "아리아나그란데",
+    "배네딕트컴버배치",
+    "재재영어",
+    "해외인터뷰",
+    "JAEJAE",
+    "feellikefeel",
+    "GABEE",
+    "JAESSBEE",
+    "아는형님하이라이트",
+    "아는형님다시보기",
+    "아는형님명장면",
+    "아는형님레전드",
+    "아는형님461회",
+    "아는형님461하이라이트",
+    "아는형님461회다시보기",
+    "아는형님461회명장면",
+    "Kim Heechul",
+    "Kang ho dong",
+    "Seo Jang hoon",
+    "Lee Soo geun",
+    "Kim young chul",
+    "Lee Sang min",
+    "SHINDONG",
+    "SUPER JUNIOR",
+    "Buzz"
+   ],
+   "cat": "24",
+   "lang": "ko",
+   "age": 9.5,
+   "daily": 44040,
+   "eng": 0.28,
+   "perf": 0.16,
+   "subs": 2550000,
+   "lenb": "20분+",
+   "fresh": "8~30일",
+   "types": [
+    "숫자형",
+    "튜토리얼형",
+    "한/영 혼용",
+    "이모지",
+    "괄호",
+    "대문자"
+   ],
+   "rank": 20,
+   "vs_prev": "신규"
+  }
+ ],
+ "type_tbl": [
+  {
+   "type": "한/영 혼용",
+   "n": 8,
+   "avg_views": 1600854,
+   "avg_eng": 0.61
+  },
+  {
+   "type": "숫자형",
+   "n": 8,
+   "avg_views": 1113766,
+   "avg_eng": 0.74
+  },
+  {
+   "type": "괄호",
+   "n": 4,
+   "avg_views": 1184641,
+   "avg_eng": 0.45
+  },
+  {
+   "type": "대문자",
+   "n": 3,
+   "avg_views": 1923535,
+   "avg_eng": 0.36
+  },
+  {
+   "type": "이모지",
+   "n": 3,
+   "avg_views": 1759301,
+   "avg_eng": 1.04
+  },
+  {
+   "type": "질문형",
+   "n": 2,
+   "avg_views": 685091,
+   "avg_eng": 0.96
+  },
+  {
+   "type": "비교형",
+   "n": 1,
+   "avg_views": 1423746,
+   "avg_eng": 0.8
+  },
+  {
+   "type": "뉴스·업데이트형",
+   "n": 1,
+   "avg_views": 471600,
+   "avg_eng": 0.78
+  },
+  {
+   "type": "튜토리얼형",
+   "n": 1,
+   "avg_views": 418563,
+   "avg_eng": 0.28
+  }
+ ],
+ "len_tbl": {
+  "21~35자": {
+   "n": 12,
+   "median": 1901544
+  },
+  "51자+": {
+   "n": 3,
+   "median": 2528886
+  },
+  "36~50자": {
+   "n": 4,
+   "median": 519635
+  },
+  "~20자": {
+   "n": 1,
+   "median": 802512
+  }
+ },
+ "first3": [
+  [
+   "이게 AI가 아니었다니",
+   3015605
+  ],
+  [
+   "김영철이 영어로 되묻자",
+   2862329
+  ],
+  [
+   "리트만점자를 꿰뚫어본 백지연의",
+   2823157
+  ],
+  [
+   "영어가 무섭던 제자가",
+   2602951
+  ],
+  [
+   "(NEW) 50일간 매일",
+   2528886
+  ]
+ ],
+ "top_words": [
+  [
+   "수능",
+   3
+  ],
+  [
+   "이유",
+   3
+  ],
+  [
+   "이게",
+   2
+  ],
+  [
+   "영어로",
+   2
+  ],
+  [
+   "영어가",
+   2
+  ],
+  [
+   "AI가",
+   1
+  ],
+  [
+   "아니었다니",
+   1
+  ],
+  [
+   "레전드",
+   1
+  ],
+  [
+   "성우",
+   1
+  ],
+  [
+   "모먼트",
+   1
+  ]
+ ],
+ "desc": {
+  "첫2줄 링크": 5,
+  "타임스탬프": 1,
+  "자료/PDF": 1,
+  "강의/상품 홍보": 1,
+  "첫2줄 해시태그": 1
+ },
+ "tags": [
+  [
+   "영어공부",
+   58
+  ],
+  [
+   "영어회화",
+   55
+  ],
+  [
+   "영어",
+   44
+  ],
+  [
+   "영어듣기",
+   37
+  ],
+  [
+   "기초영어",
+   31
+  ],
+  [
+   "영어독학",
+   24
+  ],
+  [
+   "생활영어",
+   24
+  ],
+  [
+   "왕초보영어",
+   22
+  ],
+  [
+   "쉬운영어",
+   18
+  ],
+  [
+   "영어쉐도잉",
+   17
+  ],
+  [
+   "영어단어",
+   15
+  ],
+  [
+   "english",
+   14
+  ],
+  [
+   "영어발음",
+   13
+  ],
+  [
+   "영어 듣기",
+   13
+  ],
+  [
+   "영어기초",
+   12
+  ]
+ ],
+ "len_perf": {
+  "20분+": {
+   "n": 77,
+   "avg_views": 62603,
+   "median": 31679,
+   "avg_eng": 1.73,
+   "avg_daily": 5639
+  },
+  "10~20분": {
+   "n": 34,
+   "avg_views": 221436,
+   "median": 69529,
+   "avg_eng": 1.15,
+   "avg_daily": 12446
+  },
+  "1~4분": {
+   "n": 42,
+   "avg_views": 655133,
+   "median": 94687,
+   "avg_eng": 1.97,
+   "avg_daily": 40841
+  },
+  "4~10분": {
+   "n": 12,
+   "avg_views": 95381,
+   "median": 53120,
+   "avg_eng": 1.46,
+   "avg_daily": 4920
+  }
+ },
+ "weekday": {
+  "Sun": 2,
+  "Thu": 7,
+  "Tue": 3,
+  "Sat": 2,
+  "Fri": 3,
+  "Mon": 2,
+  "Wed": 1
+ },
+ "hour3": {
+  "3": 1,
+  "6": 2,
+  "9": 2,
+  "12": 3,
+  "15": 4,
+  "18": 7,
+  "21": 1
+ },
+ "ch_tbl": [
+  {
+   "channel": "랭킹스낵",
+   "subs": 37500,
+   "n_topic": 1,
+   "n_top20": 1,
+   "avg_perf": 80.42
+  },
+  {
+   "channel": "하이라이스",
+   "subs": 7750,
+   "n_topic": 1,
+   "n_top20": 1,
+   "avg_perf": 369.33
+  },
+  {
+   "channel": "치얼업",
+   "subs": 1750,
+   "n_topic": 1,
+   "n_top20": 1,
+   "avg_perf": 1613.23
+  },
+  {
+   "channel": "이게왜",
+   "subs": 20800,
+   "n_topic": 1,
+   "n_top20": 1,
+   "avg_perf": 125.14
+  },
+  {
+   "channel": "디글 :Diggle",
+   "subs": 4320000,
+   "n_topic": 1,
+   "n_top20": 1,
+   "avg_perf": 0.59
+  },
+  {
+   "channel": "라잌셀럽 ",
+   "subs": 22100,
+   "n_topic": 2,
+   "n_top20": 2,
+   "avg_perf": 93.06
+  },
+  {
+   "channel": "코믹한영어",
+   "subs": 229000,
+   "n_topic": 3,
+   "n_top20": 1,
+   "avg_perf": 3.9
+  },
+  {
+   "channel": "왜요쌤?",
+   "subs": 7760,
+   "n_topic": 1,
+   "n_top20": 1,
+   "avg_perf": 271.0
+  },
+  {
+   "channel": "이슈냥",
+   "subs": 2440,
+   "n_topic": 1,
+   "n_top20": 1,
+   "avg_perf": 644.73
+  },
+  {
+   "channel": "한입만",
+   "subs": 20900,
+   "n_topic": 2,
+   "n_top20": 2,
+   "avg_perf": 44.37
+  },
+  {
+   "channel": "에스텔잉글리쉬EstellEnglish",
+   "subs": 700000,
+   "n_topic": 1,
+   "n_top20": 1,
+   "avg_perf": 1.89
+  },
+  {
+   "channel": "세컷만봐",
+   "subs": 381,
+   "n_topic": 2,
+   "n_top20": 1,
+   "avg_perf": 1752.66
+  },
+  {
+   "channel": "English with Evie",
+   "subs": 440000,
+   "n_topic": 1,
+   "n_top20": 1,
+   "avg_perf": 2.58
+  },
+  {
+   "channel": "아싸이드",
+   "subs": 3660,
+   "n_topic": 1,
+   "n_top20": 1,
+   "avg_perf": 219.27
+  },
+  {
+   "channel": "리핏어게인",
+   "subs": 213000,
+   "n_topic": 1,
+   "n_top20": 1,
+   "avg_perf": 2.67
+  },
+  {
+   "channel": "윤또쌤 yoonddoT",
+   "subs": 21300,
+   "n_topic": 1,
+   "n_top20": 1,
+   "avg_perf": 22.14
+  },
+  {
+   "channel": "마리쌤의 마리되는영어",
+   "subs": 20000,
+   "n_topic": 4,
+   "n_top20": 1,
+   "avg_perf": 7.92
+  },
+  {
+   "channel": "아는형님 Knowingbros",
+   "subs": 2550000,
+   "n_topic": 1,
+   "n_top20": 1,
+   "avg_perf": 0.16
+  }
+ ],
+ "emerging": [
+  {
+   "channel": "세컷만봐",
+   "subs": 381,
+   "perf": 3280.27,
+   "views": 1249784,
+   "title": "한국어와 영어로 질문받을 때 뇌 구조가 완전히 달라지는 이유"
+  },
+  {
+   "channel": "치얼업",
+   "subs": 1750,
+   "perf": 1613.23,
+   "views": 2823157,
+   "title": "리트만점자를 꿰뚫어본 백지연의 통찰력 ㄷㄷ #LEET #이진우 #리트냥이 #리트만점자 #수능 #AI안경 #AI"
+  },
+  {
+   "channel": "이슈냥",
+   "subs": 2440,
+   "perf": 644.73,
+   "views": 1573141,
+   "title": "전세계 오타쿠들이 한국 수능날만 기다리는 이유"
+  },
+  {
+   "channel": "하이라이스",
+   "subs": 7750,
+   "perf": 369.33,
+   "views": 2862329,
+   "title": "김영철이 영어로 되묻자 김구라가 끼어든 한마디"
+  },
+  {
+   "channel": "왜요쌤?",
+   "subs": 7760,
+   "perf": 271.0,
+   "views": 2102981,
+   "title": "갱에서 키우는 치와와 딘딘 슬랭 영어 모음 ㅋㅋ"
+  },
+  {
+   "channel": "아싸이드",
+   "subs": 3660,
+   "perf": 219.27,
+   "views": 802512,
+   "title": "수능 영어 40번 다들 3번 찍었지?"
+  },
+  {
+   "channel": "고등영어의 모든 것 (고영모)",
+   "subs": 414,
+   "perf": 156.51,
+   "views": 64796,
+   "title": "아무도 모르는 수능영어 찍기 특강 2탄 (2026년 버전) 오픈합니다!!"
+  },
+  {
+   "channel": "바계슬",
+   "subs": 3980,
+   "perf": 57.5,
+   "views": 228866,
+   "title": "중학교 전과목 내신 공부법 | 중간, 기말고사 대비 | 노트필기, 단권화, 빈칸테스트 | 비법 방출"
+  },
+  {
+   "channel": "정원밖",
+   "subs": 2710,
+   "perf": 55.8,
+   "views": 151216,
+   "title": "비싼 수업 안들어도 됩니다 영어 독학 이것만 죽어라 해보세요"
+  },
+  {
+   "channel": "딱붙영어 - 입에 딱붙는 영어",
+   "subs": 5830,
+   "perf": 41.81,
+   "views": 243776,
+   "title": "EBS로 영어 회화 성공하세요 | 사교육 끊게 만드는 영어 공부법 | EBS영어 | 영어독학"
+  },
+  {
+   "channel": "브레인글리시_영어뇌 만들기",
+   "subs": 2890,
+   "perf": 39.45,
+   "views": 113997,
+   "title": "10년 공부해도 안되던 영어듣기, 이렇게 하니까 드디어 들립니다"
+  },
+  {
+   "channel": "건강한 영어듣기",
+   "subs": 2550,
+   "perf": 9.92,
+   "views": 25296,
+   "title": "2027학년도 대학수학능력시험 영어 영어듣기 (2026년 11월 시행 수능시험)"
+  },
+  {
+   "channel": "랭스쿨 영어",
+   "subs": 9720,
+   "perf": 9.07,
+   "views": 88203,
+   "title": "영어회화가 절실하다면 이 ‘기본동사 16개’부터 제대로 쓰세요.｜평생 써먹는 기본동사 활용법 총정리"
+  },
+  {
+   "channel": "오인아 Ina Oh",
+   "subs": 266,
+   "perf": 7.14,
+   "views": 1899,
+   "title": "썰풀때 say 대신 쓰는 원어민 표현🎁#영어 #토크 #원어민영어 #공부 #영어회화"
+  },
+  {
+   "channel": "바로쓰는 생활영어",
+   "subs": 29,
+   "perf": 5.66,
+   "views": 164,
+   "title": "059 Gonna vs going to l 이제 정말 원어민 표현 알고 가세요"
+  },
+  {
+   "channel": "영어시험연구소-토익",
+   "subs": 5560,
+   "perf": 5.08,
+   "views": 28242,
+   "title": "[토익 LC] Part 1–4 실전 듣기 연습 35분"
+  }
+ ],
+ "top3_share_all": 24.4,
+ "top3_all": [
+  [
+   "라잌셀럽 ",
+   4113198
+  ],
+  [
+   "랭킹스낵",
+   3015605
+  ],
+  [
+   "하이라이스",
+   2862329
+  ]
+ ],
+ "surge": [
+  {
+   "id": "GN3QbSAF4FI",
+   "title": "영어를 길게 말하는 방법 #영어회화 #원어민영어 #영어구조",
+   "channel": "영어 키위새",
+   "channelId": "UCv3aqvZYZM6FUMLqhMO9l6Q",
+   "published": "2026-11-29T08:38:36Z",
+   "pubKST": "Sun 17",
+   "sec": 122,
+   "views": 317413,
+   "likes": 6181,
+   "comments": 77,
+   "tags": [],
+   "cat": "27",
+   "lang": "ko",
+   "age": 5.5,
+   "daily": 57507,
+   "eng": 1.97,
+   "perf": 1.22,
+   "subs": 261000,
+   "lenb": "1~4분",
+   "fresh": "7일 이내"
+  },
+  {
+   "id": "FEewfctrKhA",
+   "title": "이 영어회화 책, 사놓고만 있었다면?｜200% 활용하는 5단계 공부법 (구독자 이벤트)",
+   "channel": "Your English Roadmap (잉글리쉬로드맵)",
+   "channelId": "UCHW8YcfjmtlOXYcgJlkP99w",
+   "published": "2026-11-28T01:30:04Z",
+   "pubKST": "Sat 10",
+   "sec": 753,
+   "views": 168972,
+   "likes": 1430,
+   "comments": 228,
+   "tags": [],
+   "cat": "27",
+   "lang": "ko",
+   "age": 6.8,
+   "daily": 24786,
+   "eng": 0.98,
+   "perf": 7.86,
+   "subs": 21500,
+   "lenb": "10~20분",
+   "fresh": "7일 이내"
+  },
+  {
+   "id": "fZFizaVhWng",
+   "title": "자막 없이 영어가 들리는 과정 (feat. 나의 한국어 독학 경험담)",
+   "channel": "트랭디",
+   "channelId": "UCXVT5aG7md2dis1xiIE9qyA",
+   "published": "2026-12-02T09:00:27Z",
+   "pubKST": "Wed 18",
+   "sec": 1431,
+   "views": 58646,
+   "likes": 640,
+   "comments": 36,
+   "tags": [
+    "영어회화",
+    "영어표현",
+    "영어공부",
+    "영어독학",
+    "영어듣기",
+    "영어작문",
+    "영어독해",
+    "미국영어",
+    "미국영어발음",
+    "미국발음",
+    "미국인영어",
+    "원어민영어",
+    "네이티브영어",
+    "영어어휘",
+    "원어민표현",
+    "네이티브표현",
+    "슬랭",
+    "영어슬랭",
+    "slang",
+    "genZ",
+    "genZwords",
+    "네이티브영어회화",
+    "원어민영어회화",
+    "영어회화연습",
+    "영어학습법",
+    "영어공부법",
+    "온라인영어회화",
+    "온라인영어",
+    "회화공부",
+    "듣기공부",
+    "듣기연습",
+    "전화영어",
+    "트랭디",
+    "랭디",
+    "영어asmr",
+    "영어흘려듣기",
+    "영어듣기1시간",
+    "englishlistening",
+    "listening",
+    "english",
+    "englishpractice",
+    "langdy",
+    "실전영어듣기",
+    "원어민발음",
+    "원어민대화속도",
+    "한국어하는외국인",
+    "바이링구얼",
+    "bilingual",
+    "팟캐스트",
+    "영어 팟캐스트",
+    "podcast",
+    "english podcast",
+    "영어 흘려듣기",
+    "흘려듣기",
+    "영어쉐도잉",
+    "일상영어",
+    "일상영어회화",
+    "영어팟캐스트",
+    "실전 영어",
+    "실전영어회화",
+    "영어속도체감",
+    "워홀",
+    "워킹홀리데이",
+    "워홀영어",
+    "워홀준비",
+    "해외취업",
+    "해외취업영어",
+    "실전회화",
+    "일상회화",
+    "영어초보",
+    "초급영어",
+    "랭디톡",
+    "영어자막",
+    "무자막영어",
+    "자막없이 영어"
+   ],
+   "cat": "27",
+   "lang": "ko",
+   "age": 2.5,
+   "daily": 23418,
+   "eng": 1.15,
+   "perf": 0.12,
+   "subs": 488000,
+   "lenb": "20분+",
+   "fresh": "7일 이내"
+  },
+  {
+   "id": "Ka3cb8_GKcs",
+   "title": "왕초보를 위해 친절하게 머릿속 생각 영어로 바로 말하는 법 알려드려요 2",
+   "channel": "친절한 대학",
+   "channelId": "UClPWDge6kFVESzlzcuXKJfw",
+   "published": "2026-12-02T23:00:21Z",
+   "pubKST": "Thu 08",
+   "sec": 2806,
+   "views": 44608,
+   "likes": 985,
+   "comments": 77,
+   "tags": [],
+   "cat": "27",
+   "lang": "zxx",
+   "age": 1.9,
+   "daily": 23220,
+   "eng": 2.38,
+   "perf": 0.04,
+   "subs": 1230000,
+   "lenb": "20분+",
+   "fresh": "7일 이내"
+  },
+  {
+   "id": "GakMLBiYkR0",
+   "title": "통째로 외우세요 l 하루종일 영어 써먹는 핵심 영어 100문장",
+   "channel": "마리쌤의 마리되는영어",
+   "channelId": "UCQukypXvEdUA9USw0dlCmTA",
+   "published": "2026-12-03T11:15:02Z",
+   "pubKST": "Thu 20",
+   "sec": 1510,
+   "views": 30722,
+   "likes": 644,
+   "comments": 15,
+   "tags": [
+    "기초영어회화",
+    "영어공부",
+    "기초영어",
+    "생활영어",
+    "영어회화",
+    "아침부터 저녁까지 영어",
+    "마리쌤의 마리되는영어"
+   ],
+   "cat": "27",
+   "lang": "zxx",
+   "age": 1.4,
+   "daily": 21775,
+   "eng": 2.15,
+   "perf": 1.54,
+   "subs": 20000,
+   "lenb": "20분+",
+   "fresh": "7일 이내"
+  },
+  {
+   "id": "LMXFvmojD8o",
+   "title": "해외여행 가서 뭐든 할 수 있는 마법의 영어 패턴 3가지!",
+   "channel": "가브리엘의 원어민 영어",
+   "channelId": "UCqV3Z9kMVQ6efcyfXoX3ljQ",
+   "published": "2026-12-03T09:00:24Z",
+   "pubKST": "Thu 18",
+   "sec": 1477,
+   "views": 29080,
+   "likes": 453,
+   "comments": 9,
+   "tags": [],
+   "cat": "22",
+   "lang": "ko",
+   "age": 1.5,
+   "daily": 19330,
+   "eng": 1.59,
+   "perf": 0.27,
+   "subs": 107000,
+   "lenb": "20분+",
+   "fresh": "7일 이내"
+  },
+  {
+   "id": "yKF5OB3lwTo",
+   "title": "영어 길게 말할때 이게 헷갈린다면? #영어회화 #원어민영어 #영어구조",
+   "channel": "영어 키위새",
+   "channelId": "UCv3aqvZYZM6FUMLqhMO9l6Q",
+   "published": "2026-12-03T22:04:34Z",
+   "pubKST": "Fri 07",
+   "sec": 118,
+   "views": 16278,
+   "likes": 283,
+   "comments": 12,
+   "tags": [],
+   "cat": "27",
+   "lang": "ko",
+   "age": 1.0,
+   "daily": 16278,
+   "eng": 1.81,
+   "perf": 0.06,
+   "subs": 261000,
+   "lenb": "1~4분",
+   "fresh": "7일 이내"
+  },
+  {
+   "id": "iAYavCeLTEo",
+   "title": "영어는 이게 전부입니다 l 이거 하나만 외우면 영어의 80%가 해결되요",
+   "channel": "마리쌤의 마리되는영어",
+   "channelId": "UCQukypXvEdUA9USw0dlCmTA",
+   "published": "2026-11-29T11:15:09Z",
+   "pubKST": "Sun 20",
+   "sec": 3039,
+   "views": 85129,
+   "likes": 1468,
+   "comments": 19,
+   "tags": [
+    "기초영어",
+    "영어회화",
+    "영어공부",
+    "영어독학",
+    "필수동사",
+    "영어동사",
+    "영어공부혼자하기",
+    "자리영어",
+    "마리되는영어",
+    "마리쌤",
+    "마리쌤의"
+   ],
+   "cat": "27",
+   "lang": "zxx",
+   "age": 5.4,
+   "daily": 15733,
+   "eng": 1.75,
+   "perf": 4.26,
+   "subs": 20000,
+   "lenb": "20분+",
+   "fresh": "7일 이내"
+  }
+ ],
+ "comment_picks": [
+  "hjnXq_xtMRU",
+  "t6O7_5Gqy4U",
+  "FGMdCFGdFTE",
+  "zR8ZShoP4JY",
+  "R96Iv5pb714",
+  "FGXa9Z2BlOE",
+  "Cut19wiY-dA",
+  "AhwTXQt55wU",
+  "ty2a33JCzFI",
+  "GN3QbSAF4FI",
+  "FEewfctrKhA",
+  "iAYavCeLTEo"
+ ],
+ "prev_overlap": 0,
+ "slack": {
+  "channel": "#morning-briefing",
+  "status": "sent",
+  "ts": "1796418541.559339"
+ },
+ "comment_summary": {
+  "videos": 12,
+  "comments": 225,
+  "sentiment_pct": {
+   "pos": 26,
+   "neu": 64,
+   "neg": 10
+  },
+  "note": "키워드 기반 대략치, 원문·작성자 미저장"
+ },
+ "keywords": {
+  "main": [
+   "영어",
+   "영어회화",
+   "영어 공부법",
+   "영어 스피킹"
+  ],
+  "sub": [
+   "영어 듣기",
+   "영어 발음",
+   "영어 독학",
+   "원어민 표현",
+   "영어 문법"
+  ],
+  "exclude": [
+   "shorts",
+   "밈",
+   "ASMR",
+   "노래"
+  ],
+  "payload_keywords": []
+ }
+}
